@@ -7,7 +7,7 @@ $line-height-base: 1.65;
 
 $body-bg: #ffffff;
 $body-color: #1f2933;
-$primary: #1d5f8a;          // single calm accent: deep blue
+$primary: #7d6540;          // warm brown-gold accent
 $link-color: $primary;
 $text-muted: #5f6b76;
 $border-color: #e5e8eb;
@@ -21,6 +21,11 @@ $footer-fg: #5f6b76;
 
 $headings-font-weight: 650;
 $headings-color: #111820;
+
+$gold: #d4b06a;
+$brown-text: #5c4a32;
+$band-bg: #f5f1ea;
+$brown-band: #8a7556;
 
 /*-- scss:rules --*/
 // Layout rules shared by theme-light.scss and theme-dark.scss.
@@ -108,3 +113,122 @@ main img {
   }
   .quarto-about-trestles .about-entity .about-link { width: auto !important; flex: 0 0 auto; }
 }
+
+// ================= Homepage in "landing page" style =================
+$serif: "Merriweather", Georgia, "Times New Roman", serif;
+h1, h2, h3, .navbar-title { font-family: $serif; }
+
+.hero-banner {
+  position: relative;
+  background: #000 url("/files/img/front_page/brain_spatial_cover.jpg") center / contain no-repeat;
+  min-height: 440px;
+  display: flex; align-items: center; justify-content: center;
+  margin-top: calc(-1rem - 30px); margin-bottom: 2.5rem;
+}
+.hero-banner::before {            // darken the cover so the name is readable
+  content: ""; position: absolute; inset: 0;
+  background: radial-gradient(ellipse at center, rgba(0,0,0,.70) 0%, rgba(0,0,0,.45) 55%, rgba(0,0,0,.25) 100%);
+}
+.hero-inner { position: relative; text-align: center; padding: 2rem 1rem; }
+.hero-name {
+  font-family: $serif; font-style: italic; font-weight: 700;
+  color: $gold; font-size: clamp(2.1rem, 5.5vw, 3.6rem);
+  border: 0 !important; margin: 0; text-shadow: 0 2px 14px rgba(0,0,0,.8);
+}
+.hero-bar { width: 96px; height: 5px; background: $gold; margin: 1.1rem auto 1.2rem; border-radius: 2px; }
+.hero-sub { text-align: center !important; max-width: none !important; color: #fff; font-family: $serif; font-weight: 700; font-size: 1.1rem; margin: 0; text-shadow: 0 1px 8px rgba(0,0,0,.8); }
+.hero-credit {
+  position: absolute; right: .8rem; bottom: .4rem; margin: 0;
+  font-size: .68rem; color: rgba(255,255,255,.55); max-width: 70%; text-align: right;
+}
+
+.intro-row {
+  display: grid; grid-template-columns: minmax(200px, 340px) 1fr; gap: 2.5rem;
+  max-width: 1100px; margin: 0 auto 1.5rem; align-items: start;
+}
+.intro-photo img { width: 100%; height: auto; border-radius: 4px; box-shadow: 0 6px 24px rgba(0,0,0,.12); }
+.intro-text h2 { border: 0; margin-top: 0; font-size: 2.2rem; color: $brown-text; }
+.intro-text p { max-width: none; }
+@media (max-width: 767.98px) {
+  .intro-row { grid-template-columns: 1fr; }
+  .intro-photo { max-width: 260px; margin: 0 auto; }
+  .hero-banner { min-height: 300px; background-size: cover; }
+  .hero-credit { display: none; }
+}
+
+.band { background: $band-bg; padding: 1.4rem 1rem; margin: 2.5rem 0 1.5rem; text-align: center; }
+.band-title { font-family: $serif; font-style: italic; color: $brown-text; border: 0 !important; margin: 0; font-size: 1.7rem; }
+
+.recent-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); gap: 1.6rem;
+  max-width: 1150px; margin: 0 auto 3rem; min-width: 0; width: 100%;
+}
+@media (max-width: 575.98px) {
+  .recent-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  .recent-card span { font-size: .82rem; }
+}
+.recent-card { text-decoration: none !important; color: $brown-text; display: block; }
+.recent-card img {
+  width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 30%; background: #fff;
+  border: 1px solid $border-color; max-height: none;
+}
+.recent-card span {
+  display: block; margin-top: .6rem; font-family: $serif; font-weight: 700; font-size: .95rem;
+  text-decoration: underline; text-underline-offset: 3px; line-height: 1.45;
+}
+.recent-card:hover img { opacity: .85; }
+.recent-tag { display: block; margin-top: .6rem; font-style: normal; font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: $text-muted; }
+.recent-tag + span { margin-top: .2rem; }
+
+.edu-item { display: flex; gap: 1.2rem; align-items: center; margin-bottom: 1.4rem; }
+.edu-item > img { max-height: 72px; width: auto; flex: 0 0 auto; }
+.edu-item p { margin: 0; }
+
+.keep-in-touch { background: $brown-band; margin-top: 3rem; margin-bottom: -2rem; }
+.kit-inner {
+  max-width: 1150px; margin: 0 auto; padding: 1.6rem 1rem;
+  display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between;
+}
+.kit-title { margin: 0; font-family: $serif; font-style: italic; font-weight: 700; font-size: 1.25rem; color: #111; }
+.kit-icons { display: flex; gap: .7rem; flex-wrap: wrap; }
+.kit-icons a {
+  width: 2.4rem; height: 2.4rem; border: 2px solid #111; border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center;
+  color: #111 !important; text-decoration: none !important; font-size: 1.05rem;
+}
+.kit-icons a:hover { background: rgba(0,0,0,.12); }
+.orcid-id { font-weight: 700; font-size: .9rem; }
+
+// ---- Homepage scrolling sections: readable width, sub-headings
+.edu-item, .about-section { max-width: 1000px; }
+#experience h2, .band + h2 { border: 0; }
+
+// ---- Academics: photo banner + alternating degree rows (Atiya-style)
+.photo-banner {
+  position: relative; min-height: 300px; margin: 2.5rem 0 0;
+  display: flex; align-items: center; justify-content: center;
+  background: #222 center / cover no-repeat;
+}
+.academics-banner { background-image: url("/files/img/academics/sust_main_entrance.jpg"); background-position: center 60%; }
+.photo-banner::before { content: ""; position: absolute; inset: 0; background: rgba(0,0,0,.50); }
+.photo-banner-inner { position: relative; text-align: center; padding: 2rem 1rem; }
+.photo-banner-title {
+  font-family: $serif; font-style: italic; font-weight: 700; color: #fff;
+  font-size: clamp(2.2rem, 5vw, 3.4rem); text-shadow: 0 2px 12px rgba(0,0,0,.7);
+}
+.degree-row { padding: 2.2rem 1rem; }
+.degree-row.alt { background: $band-bg; }
+.degree-inner {
+  max-width: 1100px; margin: 0 auto; display: flex; gap: 2rem;
+  align-items: center; justify-content: space-between;
+}
+.degree-title { font-family: $serif; font-style: italic; font-weight: 700; color: $brown-text; font-size: 1.45rem; margin-bottom: .4rem; }
+.degree-text p { margin: 0; max-width: none; }
+.degree-logo { width: 130px !important; height: auto; flex: 0 0 auto; }
+@media (max-width: 575.98px) {
+  .degree-inner { flex-direction: column-reverse; align-items: flex-start; }
+  .degree-logo { width: 90px !important; }
+  .photo-banner { min-height: 200px; }
+}
+
+.hero-credit a { color: inherit !important; }

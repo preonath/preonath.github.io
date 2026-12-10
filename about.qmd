@@ -1,66 +1,168 @@
 ---
 pagetitle: "Home | Preonath Chondrow Dev"
-title: "Preonath Chondrow Dev"
-subtitle: "Research Officer and Bioinformatician"
+description: "Preonath Chondrow Dev, Research Officer and Bioinformatician at the Child Health Research Foundation, Dhaka."
 page-layout: full
-image: files/profiles/preonath.jpg
-about:
-  id: hero-heading
-  template: trestles
-  image-shape: rounded
-  image-width: 15em
-  links:
-    - icon: linkedin
-      href: https://www.linkedin.com/in/preonath-shuvo-26aa1416b/
-    - icon: github
-      href: https://github.com/preonath
-    - icon: twitter
-      href: https://twitter.com/PreonathShuvo
-    - icon: envelope 
-      href: mailto:preonath2838@gmail.com
+image: files/profiles/preonath_profile.jpg
+title-block-style: none
 ---
+
+::: {.column-screen .hero-banner}
+```{=html}
+<div class="hero-inner">
+  <div class="hero-name" role="heading" aria-level="1">Preonath Chondrow Dev</div>
+  <div class="hero-bar"></div>
+  <p class="hero-sub">Research Officer and Bioinformatician</p>
+</div>
+<p class="hero-credit">Cover: spatial transcriptomics of a mouse brain (10x Genomics Visium sagittal sections, CC BY 4.0), clustered with Scanpy</p>
+```
+:::
+
+::: {.intro-row}
+<div class="intro-photo">
+  <img src="files/profiles/preonath_profile.jpg" alt="Preonath Chondrow Dev">
+</div>
+
+<div class="intro-text">
+
+## Hi!
 
 I am a **Bioinformatician** at the [Child Health Research Foundation](https://chrfbd.org/) specializing in genomics and single-cell genomics. I also work to develop deep learning models using pediatric X-Ray samples to advance child health through computational analysis. By combining my expertise in biochemistry, molecular biology, and computer science, I aim to better understand disease genomics.
 
-::: panel-tabset
-
-<!-- # Research Interests -->
-
-<!-- - **Public Health:** Monte Carlo simulations have been used extensively in medical research to evaluate the possible effects of RSV (Respiratory Syncytial Virus) vaccinations. Their work explores the complex dynamics of vaccination efficacy and its ramifications, thanks to the perceptive examination of Mohammad Abul Hasnat, Farhan Rahman Niloy, Arafat Islam Ashik, Mahedi Hasan, Preonath Chondrow Dev, Sharmin Sultana Panna, Md. Waseque Mia, and Zafrul Hasan. In the meanwhile, they continue to explore the complex terrain of diabetes, concentrating on the incidence of hyperlipidemia in patients with type 2 diabetes who are under control as well as those who are not. This dual emphasis highlights the interdisciplinary character of modern medical research, where clinical nuances and quantitative modelling collide to promote a comprehensive understanding of public health issues. -->
-
-<!-- - **Genomics:** Gene Expression,Epigenomics,Evolutionary Genomics,Comparative Genomic Hybridization (CGH),Pharmacogenomics,Metagenomics,Cancer Genomics,Structural Genomics,Synthetic Genomics,Nutrigenomics,Single-Cell Genomics,Ancient DNA (aDNA),Ethical, Legal, and Social Implications (ELSI) of Genomics. -->
-
-<!-- - **Metagenomics:** Vir metagenomics,Functional Metagenomics,Environmental Monitoring,Host-Microbiome Interactions,Antibiotic Resistance Surveillance,Ecofunctional Profiling,Extreme Environments,Community Dynamics,Biogeochemical Cycling,Bioinformatics and Computational Tools. -->
-
-<!-- - **AI for Public Health(AI4PH):** AI for Public Health is an interdisciplinary research field that aims to address a range of public health concerns by utilising machine learning and artificial intelligence methods. Innovating approaches to analysing massive datasets, enhancing decision-making processes in the public health sector, developing diagnostic tools, optimising healthcare delivery, and predicting health trends are all explored by researchers in this subject. Utilising AI's potential to improve population-wide health outcomes, prevent sickness, and foster well-being is the ultimate objective.. -->
-
-<!-- - **Integrated Multi-Omics Data:** Integrating multi-omics data sets—genomics, transcriptomics, proteomics, and other fields—is a major area of interest for me. With this all-encompassing approach, I am able to obtain a thorough understanding of the molecular terrain of cancer. I work to find new biomarkers, therapeutic targets, and pathways that can have a big influence on cancer diagnosis and therapy by examining many layers of biological data. -->
-
-
-
-
-# Education
-
-<div style="position: relative; padding-right: 100px;"> <!-- Add padding to account for logo -->
-    **Master of Science (2019 - 2021)**  
-    Institution: [Shahjalal University of Science and Technology(SUST), Sylhet, Bangladesh](https://www.sust.edu/)  
-    School of Life Sciences  
-    Major: Biochemistry and Molecular Biology  
-    <img src="sust.jpg" alt="SUST Logo" style="max-height: 80px; position: absolute; right: 0; top: 50%; transform: translateY(-50%);">
 </div>
+:::
 
-<br> <!-- Adjust breaks as needed -->
+::: {.column-screen .band}
+<h2 class="band-title">Most Recent</h2>
+:::
 
-<div style="position: relative; padding-right: 100px;"> <!-- Add padding to account for logo -->
-    **Bachelor of Science (2015 - 2019)**  
-    Institution: [Shahjalal University of Science and Technology(SUST), Sylhet, Bangladesh](https://www.sust.edu/)  
-    School of Life Sciences  
-    Major: Biochemistry and Molecular Biology  
-    <img src="sust.jpg" alt="SUST Logo" style="max-height: 80px; position: absolute; right: 0; top: 50%; transform: translateY(-50%);">
+```{=html}
+<div class="recent-grid column-page">
+<a class="recent-card" href="conferences/single_cell_atlas_RSV_and_SARS_CoV_2/index.html">
+  <img src="conferences/single_cell_atlas_RSV_and_SARS_CoV_2/HCA_2025_13.jpeg" alt="Single-cell atlas of the nasopharyngeal mucosa in RSV and SARS-CoV-2" loading="lazy">
+  <em class="recent-tag">HCA 2025 · Poster</em>
+  <span>Single-cell atlas of the nasopharyngeal mucosa in RSV and SARS-CoV-2</span>
+</a>
+<a class="recent-card" href="conferences/PCV_single_cell/index.html">
+  <img src="conferences/PCV_single_cell/HCA_2025_11.jpeg" alt="Impact of PCV-10 vaccination on immune cells of pre-term infants" loading="lazy">
+  <em class="recent-tag">HCA 2025 · Poster</em>
+  <span>Impact of PCV-10 vaccination on immune cells of pre-term infants</span>
+</a>
+<a class="recent-card" href="conferences/single_cell_atlas/index.html">
+  <img src="conferences/single_cell_atlas/hca.jpeg" alt="Single-cell atlas of the nasopharyngeal mucosa in SARS-CoV-2" loading="lazy">
+  <em class="recent-tag">HCA 2024 · Poster</em>
+  <span>Single-cell atlas of the nasopharyngeal mucosa in SARS-CoV-2</span>
+</a>
+<a class="recent-card" href="training/HCA_Single_Cell_Omics_in_person_Computational_and_Experimental_Design_Workshop/index.html">
+  <img src="files/img/front_page/HCA_2.jpeg" alt="Discussing my work with Prof. Alex K. Shalek" loading="lazy">
+  <em class="recent-tag">HCA workshop</em>
+  <span>Discussing my work with Prof. Alex K. Shalek</span>
+</a>
+<a class="recent-card" href="teaching/Bacterial_Genomics_%26_Antimicrobial_Resistance_Workshop/index.html">
+  <img src="teaching/Bacterial_Genomics_&amp;_Antimicrobial_Resistance_Workshop/teaching_ngs.jpeg" alt="Bacterial Genomics &amp; Antimicrobial Resistance Workshop" loading="lazy">
+  <em class="recent-tag">2024 · Teaching</em>
+  <span>Bacterial Genomics &amp; Antimicrobial Resistance Workshop</span>
+</a>
+<a class="recent-card" href="conferences/Paratyphi_B/index.html">
+  <img src="conferences/Paratyphi_B/cat.jpeg" alt="Genomic epidemiology of Salmonella Paratyphi B in Bangladesh" loading="lazy">
+  <em class="recent-tag">CAT 2023 · Poster</em>
+  <span>Genomic epidemiology of Salmonella Paratyphi B in Bangladesh</span>
+</a>
+<a class="recent-card" href="teaching/AI_in_Public_Health/index.html">
+  <img src="teaching/AI_in_Public_Health/ai_teaching.jpeg" alt="AI in Public Health Workshop" loading="lazy">
+  <em class="recent-tag">2023 · Teaching</em>
+  <span>AI in Public Health Workshop</span>
+</a>
+<a class="recent-card" href="training/Advanced_Bioinformatics_Training_Sanger_Institute/index.html">
+  <img src="training/Advanced_Bioinformatics_Training_Sanger_Institute/Workshop_India.jpeg" alt="Advanced Bioinformatics Training, Wellcome Sanger Institute" loading="lazy">
+  <em class="recent-tag">2023 · Training</em>
+  <span>Advanced Bioinformatics Training, Wellcome Sanger Institute</span>
+</a>
 </div>
+```
 
+::: {.column-screen .photo-banner .academics-banner}
+```{=html}
+<div class="photo-banner-inner">
+  <div class="photo-banner-title" role="heading" aria-level="2">Academics</div>
+  <div class="hero-bar"></div>
+</div>
+<p class="hero-credit">Photo: SUST main entrance, by Rocky Masum, <a href="https://commons.wikimedia.org/wiki/File:West_side_of_main_entrance,_SUST.jpg">Wikimedia Commons</a>, CC BY-SA 4.0</p>
+```
+:::
 
-## In the lab and in the field
+::: {.column-screen .degree-row}
+```{=html}
+<div class="degree-inner">
+  <div class="degree-text">
+    <div class="degree-title">Master of Science (2019 - 2021)</div>
+    <p>Institution: <a href="https://www.sust.edu/">Shahjalal University of Science and Technology (SUST), Sylhet, Bangladesh</a><br>
+    School of Life Sciences<br>
+    Major: <em>Biochemistry and Molecular Biology</em></p>
+  </div>
+  <img class="degree-logo" src="sust.jpg" alt="SUST logo">
+</div>
+```
+:::
+
+::: {.column-screen .degree-row .alt}
+```{=html}
+<div class="degree-inner">
+  <div class="degree-text">
+    <div class="degree-title">Bachelor of Science (2015 - 2019)</div>
+    <p>Institution: <a href="https://www.sust.edu/">Shahjalal University of Science and Technology (SUST), Sylhet, Bangladesh</a><br>
+    School of Life Sciences<br>
+    Major: <em>Biochemistry and Molecular Biology</em></p>
+  </div>
+  <img class="degree-logo" src="sust.jpg" alt="SUST logo">
+</div>
+```
+:::
+
+::: {.column-screen .band}
+<h2 class="band-title">Experience</h2>
+:::
+
+## Research Experience
+**National Gene Bank, National Institute of Biotechnology** | Dhaka, Bangladesh |  (5 Sept 2021 ‑ 30 June 2022)
+
+- Thesis Project: Development of a disease detection tool from metagenomic sequence data utilizing k‑mer frequency based algorithms: A gut microbiome study
+- Revealing the Disease complexity and Population Structure of Human Gut Microbiota from Diverse Cohort of Bangladesh Population
+- Deep learning model based tools development, metagenomic analysis, vaccine trial in the mouse model
+- RNA seq data analysis and molecular dynamic simulation
+- Wet Lab: Sample preparation, and DNA extraction‑related activities
+
+**Research Officer (previously Bioinformatician)**, Child Health Research Foundation | Dhaka, Bangladesh \| (01 Aug 2022 ‑ Present)
+
+- Develop and apply bioinformatics tools to process, analyze, and interpret high throughput datasets, including bacterial genome sequencing, viral genome sequencing, and unbiased metagenomic sequencing
+- Apply biological and statistical knowledge to draw rigorous, actionable conclusions from complex data sets. Discuss findings with colleagues and supervisors
+- Collaborate with groups across the institution to support research projects
+- Participate in the preparation of written reports and oral presentations summarizing data analysis results, including a detailed description of bioinformatics methods, analysis of results, and synthesis of conclusions from summary tables.
+- Take the initiative to acquire new bioinformatics, statistical, or programming skills as needed.
+
+## Volunteering
+**Academic Team Member** <br>
+Bangladesh Mathematical Olympiad | Dhaka, Bangladesh | (2021)
+
+Engaged in evaluating examination papers and overseeing exam hall activities to ensure a smooth conduct of the Olympiad.
+
+**Academic Team Member** <br>
+Bangladesh Physics Olympiad | Dhaka, Bangladesh | (2021)
+
+Played a crucial role in monitoring examination procedures and providing assistance to participants throughout the event.
+
+**Enzyme** <br>
+Bangladesh Biology Olympiad | Dhaka, Bangladesh | (2021)
+
+Assisted in the evaluation process and managed the exam hall logistics to facilitate a fair and efficient Olympiad.
+
+**Mentor** <br>
+Bioinformatics School | Dhaka, Bangladesh | (2021)
+
+Provided guidance and solved various bioinformatics-related problems for the group members.
+
+::: {.column-screen .band}
+<h2 class="band-title">In the lab and in the field</h2>
+:::
 
 <div class="photo-grid">
 <figure><img src="files/img/front_page/Microscopy.jpg" alt="HIVE microscopy" loading="lazy"><figcaption>HIVE microscopy</figcaption></figure>
@@ -78,58 +180,18 @@ I am a **Bioinformatician** at the [Child Health Research Foundation](https://ch
 </div>
 
 
-
-
-# Experience
-
-## Research Experience 
-**National Gene Bank, National Institute of Biotechnology** | Dhaka, Bangladesh |  (5 Sept 2021 ‑ 30 June 2022)
-- Thesis Project: Development of a disease detection tool from metagenomic sequence data utilizing k‑mer frequency based algorithms: A gut microbiome study
-- Revealing the Disease complexity and Population Structure of Human Gut Microbiota from Diverse Cohort of Bangladesh Population
-- Deep learning model based tools development, metagenomic analysis, vaccine trial in the mouse model
-- RNA seq data analysis and molecular dynamic simulation
-- Wet Lab: Sample preparation, and DNA extraction‑related activities
-
-**Research Officer (previously Bioinformatician)**, Child Health Research Foundation | Dhaka, Bangladesh \| (01 Aug 2022 ‑ Present)
-- Develop and apply bioinformatics tools to process, analyze, and interpret high throughput datasets, including bacterial genome sequencing, viral genome sequencing, and unbiased metagenomic sequencing
-- Apply biological and statistical knowledge to draw rigorous, actionable conclusions from complex data sets. Discuss findings with colleagues and supervisors
-- Collaborate with groups across the institution to support research projects
-- Participate in the preparation of written reports and oral presentations summarizing data analysis results, including a detailed description of bioinformatics methods, analysis of results, and synthesis of conclusions from summary tables.
-- Take the initiative to acquire new bioinformatics, statistical, or programming skills as needed.
-
-<!-- **Research Intern** \| Health Systems and Population Health Studies Division |  [International Centre for Diarrhoeal Disease Research, Bangladesh)](https://www.icddrb.org/) \|  Dhaka, Bangladesh \| (February 2022 - June 2022) -->
-<!-- **Center for Health Innovation, Research, Action, and Learning ‑ Bangladesh** | Dhaka, Bangladesh \| (Nov 2023 ‑ Present) -->
-
-<!-- - Design and develop bioinformatics courses for undergraduates and professionals -->
-<!-- - Design and implement bioinformatics solutions for biologists -->
-<!-- - Lead the omics team to design and implement multi‑omics projects -->
-
-
-
-
-## Volunteering 
-**Academic Team Member** <br> 
-Bangladesh Mathematical Olympiad | Dhaka, Bangladesh | (2021)
-
-Engaged in evaluating examination papers and overseeing exam hall activities to ensure a smooth conduct of the Olympiad.
-
-**Academic Team Member** <br> 
-Bangladesh Physics Olympiad | Dhaka, Bangladesh | (2021)
-
-Played a crucial role in monitoring examination procedures and providing assistance to participants throughout the event.
-
-**Enzyme** <br> 
-Bangladesh Biology Olympiad | Dhaka, Bangladesh | (2021)
-
-Assisted in the evaluation process and managed the exam hall logistics to facilitate a fair and efficient Olympiad.
-
-**Mentor** <br> 
-Bioinformatics School | Dhaka, Bangladesh | (2021)
-
-Provided guidance and solved various bioinformatics-related problems for the group members.
-
-
-
-
+::: {.column-screen .keep-in-touch}
+```{=html}
+<div class="kit-inner">
+  <p class="kit-title">Keep in touch…</p>
+  <div class="kit-icons">
+    <a href="mailto:preonath2838@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
+    <a href="https://www.linkedin.com/in/preonath-shuvo-26aa1416b/" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+    <a href="https://github.com/preonath" aria-label="GitHub"><i class="bi bi-github"></i></a>
+    <a href="https://twitter.com/PreonathShuvo" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+    <a href="https://orcid.org/0000-0001-9323-4997" aria-label="ORCID"><span class="orcid-id">iD</span></a>
+    <a href="https://www.youtube.com/@preonath" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+  </div>
+</div>
+```
 :::
-
