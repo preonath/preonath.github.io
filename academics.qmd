@@ -47,3 +47,17 @@ comments: false
 </div>
 ```
 :::
+
+::: {.column-screen .degree-row}
+```{=html}
+<div class="degree-inner">
+  <div class="degree-text">
+    <div class="degree-title">Higher Secondary Certificate (2013 - 2015)</div>
+    <p><strong>GPA: 5.00 out of 5.00</strong></p>
+    <p>Institution: Bogura Cantonment Public School and College, Bogura, Bangladesh<br>
+    Major: <em>Science</em></p>
+  </div>
+  <img class="degree-logo" src="bcpsc.png" alt="Bogura Cantonment Public School and College logo">
+</div>
+```
+:::
