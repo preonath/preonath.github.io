@@ -64,6 +64,8 @@ website:
     right:
       - text: "Home"
         file: about.qmd
+      - text: "Academics"
+        file: academics.qmd
       - text: "Research"
         file: research.qmd
       - text: "Publications"

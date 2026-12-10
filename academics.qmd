@@ -1,0 +1,44 @@
+---
+pagetitle: "Academics | Preonath Chondrow Dev"
+page-layout: full
+title-block-style: none
+comments: false
+---
+
+::: {.column-screen .photo-banner .academics-banner .page-top-banner}
+```{=html}
+<div class="photo-banner-inner">
+  <div class="photo-banner-title" role="heading" aria-level="1">Academics</div>
+  <div class="hero-bar"></div>
+</div>
+<p class="hero-credit">Photo: SUST main entrance, by Rocky Masum, <a href="https://commons.wikimedia.org/wiki/File:West_side_of_main_entrance,_SUST.jpg">Wikimedia Commons</a>, CC BY-SA 4.0</p>
+```
+:::
+
+::: {.column-screen .degree-row}
+```{=html}
+<div class="degree-inner">
+  <div class="degree-text">
+    <div class="degree-title">Master of Science (2019 - 2021)</div>
+    <p>Institution: <a href="https://www.sust.edu/">Shahjalal University of Science and Technology (SUST), Sylhet, Bangladesh</a><br>
+    School of Life Sciences<br>
+    Major: <em>Biochemistry and Molecular Biology</em></p>
+  </div>
+  <img class="degree-logo" src="sust.jpg" alt="SUST logo">
+</div>
+```
+:::
+
+::: {.column-screen .degree-row .alt}
+```{=html}
+<div class="degree-inner">
+  <div class="degree-text">
+    <div class="degree-title">Bachelor of Science (2015 - 2019)</div>
+    <p>Institution: <a href="https://www.sust.edu/">Shahjalal University of Science and Technology (SUST), Sylhet, Bangladesh</a><br>
+    School of Life Sciences<br>
+    Major: <em>Biochemistry and Molecular Biology</em></p>
+  </div>
+  <img class="degree-logo" src="sust.jpg" alt="SUST logo">
+</div>
+```
+:::

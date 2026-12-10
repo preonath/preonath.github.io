@@ -300,3 +300,15 @@ body.has-banner .photo-banner-inner, body.has-banner .hero-inner { padding-top: 
 }
 .nav-footer-right .nav-link .bi { font-size: 1rem; }
 .nav-footer-right .nav-link:hover { background: rgba(0,0,0,.12); }
+
+// No name in the top-left of the menu (user preference); site title still used for tab/SEO
+.navbar-brand .navbar-title { display: none !important; }
+body.has-banner:not(.scrolled) #quarto-header .quarto-navbar-tools,
+body.has-banner:not(.scrolled) #quarto-header .quarto-navbar-tools *,
+body.has-banner:not(.scrolled) #quarto-header #quarto-search,
+body.has-banner:not(.scrolled) #quarto-header #quarto-search * { color: #fff !important; }
+body.has-banner:not(.scrolled) #quarto-header #quarto-search svg { fill: #fff !important; }
+body.has-banner:not(.scrolled) #quarto-header .quarto-color-scheme-toggle .bi::before { filter: invert(1); }
+
+// Academics as its own page: banner starts at the very top, under the transparent menu
+body.has-banner .page-top-banner { margin-top: calc(-1rem - 30px) !important; min-height: 340px; }
