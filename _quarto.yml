@@ -63,7 +63,7 @@ website:
     # logo: /files/logo.png
     right:
       - text: "Home"
-        file: about.qmd
+        file: index.qmd
       - text: "Academics"
         file: academics.qmd
       - text: "Experience"

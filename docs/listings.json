@@ -23,6 +23,13 @@
     ]
   },
   {
+    "listing": "/blog.html",
+    "items": [
+      "/blog/multi-omics-data-integration/index.html",
+      "/blog/welcome/index.html"
+    ]
+  },
+  {
     "listing": "/conference.html",
     "items": [
       "/conferences/single_cell_atlas_RSV_and_SARS_CoV_2/index.html",
@@ -31,13 +38,6 @@
       "/conferences/CZI_NP_Swab_single_cell/index.html",
       "/conferences/PCV_single_cell/index.html",
       "/conferences/Paratyphi_A/index.html"
-    ]
-  },
-  {
-    "listing": "/blog.html",
-    "items": [
-      "/blog/multi-omics-data-integration/index.html",
-      "/blog/welcome/index.html"
     ]
   },
   {

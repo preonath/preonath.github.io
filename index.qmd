@@ -4,6 +4,8 @@ description: "Preonath Chondrow Dev, Research Officer and Bioinformatician at th
 page-layout: full
 image: files/profiles/preonath_profile.jpg
 title-block-style: none
+aliases:
+  - about.html
 ---
 
 ::: {.column-screen .hero-banner title="Cover: 10x Genomics Visium mouse brain sagittal sections (CC BY 4.0), clustered with Scanpy"}
