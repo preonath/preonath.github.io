@@ -63,27 +63,6 @@ I am a **Bioinformatician** at the [Child Health Research Foundation](https://ch
 ```
 
 ::: {.column-screen .band}
-<h2 class="band-title">Experience</h2>
-:::
-
-## Research Experience
-**National Gene Bank, National Institute of Biotechnology** | Dhaka, Bangladesh |  (5 Sept 2021 ‑ 30 June 2022)
-
-- Thesis Project: Development of a disease detection tool from metagenomic sequence data utilizing k‑mer frequency based algorithms: A gut microbiome study
-- Revealing the Disease complexity and Population Structure of Human Gut Microbiota from Diverse Cohort of Bangladesh Population
-- Deep learning model based tools development, metagenomic analysis, vaccine trial in the mouse model
-- RNA seq data analysis and molecular dynamic simulation
-- Wet Lab: Sample preparation, and DNA extraction‑related activities
-
-**Research Officer (previously Bioinformatician)**, Child Health Research Foundation | Dhaka, Bangladesh \| (01 Aug 2022 ‑ Present)
-
-- Develop and apply bioinformatics tools to process, analyze, and interpret high throughput datasets, including bacterial genome sequencing, viral genome sequencing, and unbiased metagenomic sequencing
-- Apply biological and statistical knowledge to draw rigorous, actionable conclusions from complex data sets. Discuss findings with colleagues and supervisors
-- Collaborate with groups across the institution to support research projects
-- Participate in the preparation of written reports and oral presentations summarizing data analysis results, including a detailed description of bioinformatics methods, analysis of results, and synthesis of conclusions from summary tables.
-- Take the initiative to acquire new bioinformatics, statistical, or programming skills as needed.
-
-::: {.column-screen .band}
 <h2 class="band-title">In the lab and in the field</h2>
 :::
 

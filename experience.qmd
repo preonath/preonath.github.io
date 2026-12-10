@@ -1,0 +1,41 @@
+---
+pagetitle: "Experience | Preonath Chondrow Dev"
+page-layout: full
+title-block-style: none
+comments: false
+---
+
+::: {.column-screen .photo-banner .experience-banner .page-top-banner}
+```{=html}
+<div class="photo-banner-inner">
+  <div class="photo-banner-title" role="heading" aria-level="1">Experience</div>
+  <div class="hero-bar"></div>
+</div>
+```
+:::
+
+::: {.column-screen .degree-row}
+```{=html}
+<div class="degree-inner">
+  <div class="degree-text">
+    <div class="degree-title">Research Officer (previously Bioinformatician)</div>
+    <p>Child Health Research Foundation | Dhaka, Bangladesh | Aug 2022 – Present</p>
+    <ul><li>Develop and apply bioinformatics tools to process, analyze, and interpret high throughput datasets, including bacterial genome sequencing, viral genome sequencing, and unbiased metagenomic sequencing</li><li>Apply biological and statistical knowledge to draw rigorous, actionable conclusions from complex data sets. Discuss findings with colleagues and supervisors</li><li>Collaborate with groups across the institution to support research projects</li><li>Participate in the preparation of written reports and oral presentations summarizing data analysis results, including a detailed description of bioinformatics methods, analysis of results, and synthesis of conclusions from summary tables.</li><li>Take the initiative to acquire new bioinformatics, statistical, or programming skills as needed.</li></ul>
+  </div>
+  <img class="degree-logo" src="chrf.jpg" alt="logo">
+</div>
+```
+:::
+
+::: {.column-screen .degree-row .alt}
+```{=html}
+<div class="degree-inner">
+  <div class="degree-text">
+    <div class="degree-title">National Gene Bank, National Institute of Biotechnology</div>
+    <p>Dhaka, Bangladesh | Sep 2021 – Jun 2022</p>
+    <ul><li>Thesis Project: Development of a disease detection tool from metagenomic sequence data utilizing k‑mer frequency based algorithms: A gut microbiome study</li><li>Revealing the Disease complexity and Population Structure of Human Gut Microbiota from Diverse Cohort of Bangladesh Population</li><li>Deep learning model based tools development, metagenomic analysis, vaccine trial in the mouse model</li><li>RNA seq data analysis and molecular dynamic simulation</li><li>Wet Lab: Sample preparation, and DNA extraction‑related activities</li></ul>
+  </div>
+  <img class="degree-logo" src="nib.jpg" alt="logo">
+</div>
+```
+:::

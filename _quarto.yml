@@ -66,6 +66,8 @@ website:
         file: about.qmd
       - text: "Academics"
         file: academics.qmd
+      - text: "Experience"
+        file: experience.qmd
       - text: "Research"
         file: research.qmd
       - text: "Publications"
@@ -80,8 +82,6 @@ website:
         file: skill.qmd
       - text: "Achievements"
         file: achievements.qmd
-      - text: "CV"
-        file: cv/index.qmd
 
 format:
   html:
