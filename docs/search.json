@@ -287,46 +287,18 @@
     "text": "Multi-omics Data Integration for Cancer Research\n\n\n\nMulti-omics Data Integration\n\nCancer Research\n\nMachine Learning\n\nOmics Data Analysis\n\n\n\nExplore the power of multi-omics data integration in cancer research. Learn from real-world case studies and groundbreaking discoveries. Find out more about this cutting-edge approach.\n\n\n\n\n\nSep 2, 2023\n\n\nMd. Preonath\n\n\n\n\n\n\n\n\n\n\n\n\nUnlocking the Power of Data: Join the Journey on My Blog!\n\n\n\nNews\n\n\n\n\n\n\n\n\n\nOct 22, 2022\n\n\nMd. Preonath\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "about_template.html",
-    "href": "about_template.html",
-    "title": "About this template",
-    "section": "",
-    "text": "TipAbout this template\n\n\n\nThis page contains some elaborated background information about your workshop, or the instructors.\n\n\nThis is to demonstrate how to make a drop-down page from the navigation bar."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
+    "objectID": "academics.html",
+    "href": "academics.html",
     "title": "Preonath Chondrow Dev",
     "section": "",
-    "text": "Preonath Chondrow Dev\n  \n  Research Officer and Bioinformatician\n  Child Health Research Foundation, Bangladesh"
+    "text": "Academics\n  \n\nPhoto: SUST main entrance, by Rocky Masum, Wikimedia Commons, CC BY-SA 4.0\n\n\n\n  \n    Master of Science (2019 - 2021)\n    Institution: Shahjalal University of Science and Technology (SUST), Sylhet, Bangladesh\n    School of Life Sciences\n    Major: Biochemistry and Molecular Biology\n  \n  \n\n\n\n\n  \n    Bachelor of Science (2015 - 2019)\n    Institution: Shahjalal University of Science and Technology (SUST), Sylhet, Bangladesh\n    School of Life Sciences\n    Major: Biochemistry and Molecular Biology"
   },
   {
-    "objectID": "about.html#hi",
-    "href": "about.html#hi",
-    "title": "Preonath Chondrow Dev",
-    "section": "Hi!",
-    "text": "Hi!\nI am a Bioinformatician at the Child Health Research Foundation specializing in genomics and single-cell genomics. I also work to develop deep learning models using pediatric X-Ray samples to advance child health through computational analysis. By combining my expertise in biochemistry, molecular biology, and computer science, I aim to better understand disease genomics."
-  },
-  {
-    "objectID": "about.html#research-experience",
-    "href": "about.html#research-experience",
-    "title": "Preonath Chondrow Dev",
-    "section": "Research Experience",
-    "text": "Research Experience\nNational Gene Bank, National Institute of Biotechnology | Dhaka, Bangladesh | (5 Sept 2021 ‑ 30 June 2022)\n\nThesis Project: Development of a disease detection tool from metagenomic sequence data utilizing k‑mer frequency based algorithms: A gut microbiome study\nRevealing the Disease complexity and Population Structure of Human Gut Microbiota from Diverse Cohort of Bangladesh Population\nDeep learning model based tools development, metagenomic analysis, vaccine trial in the mouse model\nRNA seq data analysis and molecular dynamic simulation\nWet Lab: Sample preparation, and DNA extraction‑related activities\n\nResearch Officer (previously Bioinformatician), Child Health Research Foundation | Dhaka, Bangladesh | (01 Aug 2022 ‑ Present)\n\nDevelop and apply bioinformatics tools to process, analyze, and interpret high throughput datasets, including bacterial genome sequencing, viral genome sequencing, and unbiased metagenomic sequencing\nApply biological and statistical knowledge to draw rigorous, actionable conclusions from complex data sets. Discuss findings with colleagues and supervisors\nCollaborate with groups across the institution to support research projects\nParticipate in the preparation of written reports and oral presentations summarizing data analysis results, including a detailed description of bioinformatics methods, analysis of results, and synthesis of conclusions from summary tables.\nTake the initiative to acquire new bioinformatics, statistical, or programming skills as needed."
-  },
-  {
-    "objectID": "about.html#volunteering",
-    "href": "about.html#volunteering",
-    "title": "Preonath Chondrow Dev",
-    "section": "Volunteering",
-    "text": "Volunteering\nAcademic Team Member  Bangladesh Mathematical Olympiad | Dhaka, Bangladesh | (2021)\nEngaged in evaluating examination papers and overseeing exam hall activities to ensure a smooth conduct of the Olympiad.\nAcademic Team Member  Bangladesh Physics Olympiad | Dhaka, Bangladesh | (2021)\nPlayed a crucial role in monitoring examination procedures and providing assistance to participants throughout the event.\nEnzyme  Bangladesh Biology Olympiad | Dhaka, Bangladesh | (2021)\nAssisted in the evaluation process and managed the exam hall logistics to facilitate a fair and efficient Olympiad.\nMentor  Bioinformatics School | Dhaka, Bangladesh | (2021)\nProvided guidance and solved various bioinformatics-related problems for the group members.\n\n\nIn the lab and in the field\n\n\n\n\n\n\nHIVE microscopy\n\n\n\n\n\nHIVE team discussion\n\n\n\n\n\nHCA workshop with John Randell\n\n\n\n\n\nHCA workshop with Prof. Alex K. Shalek\n\n\n\n\n\nHCA workshop with my team\n\n\n\n\n\nGroup presentation at HCA\n\n\n\n\n\nAI in Public Health workshop\n\n\n\n\n\nTeaching bacterial genomics\n\n\n\n\n\nCAT Conference, Africa\n\n\n\n\n\nOxford Nanopore sequencing\n\n\n\n\n\nMicrobes in culture\n\n\n\n\n\nAwarded by Dr. Zafar Iqbal"
-  },
-  {
-    "objectID": "About_Section_of_Website/about_template_not.html",
-    "href": "About_Section_of_Website/about_template_not.html",
-    "title": "About this template",
+    "objectID": "about_1.html",
+    "href": "about_1.html",
+    "title": "\nAbout Me\n",
     "section": "",
-    "text": "TipAbout this template\n\n\n\nThis page contains some elaborated background information about your workshop, or the instructors.\n\n\nThis is to demonstrate how to make a drop-down page from the navigation bar."
+    "text": "Preonath Chondrow Dev\n\n\nResearch Officer and Bioinformatician\n\n\nI work at the Child Health Research Foundation in Dhaka, Bangladesh, improving child health through bioinformatics research.\n\n\n\n&lt;a href=\"https://www.linkedin.com/in/preonath-shuvo-26aa1416b/\" class=\"icon\"&gt;&lt;i class=\"fab fa-linkedin\"&gt;&lt;/i&gt;&lt;/a&gt;\n&lt;a href=\"https://github.com/preonath\" class=\"icon\"&gt;&lt;i class=\"fab fa-github\"&gt;&lt;/i&gt;&lt;/a&gt;\n&lt;a href=\"https://twitter.com/PreonathShuvo\" class=\"icon\"&gt;&lt;i class=\"fab fa-twitter\"&gt;&lt;/i&gt;&lt;/a&gt;\n&lt;a href=\"mailto:preonath2838@gmail.com\" class=\"icon\"&gt;&lt;i class=\"fas fa-envelope\"&gt;&lt;/i&gt;&lt;/a&gt;\n\n\n\n\n\n\nI am a Bioinformatician at the Child Health Research Foundation, combining biochemistry, molecular biology, and computer science to improve human health. I specialize in developing state-of-the-art computational methods to uncover the genomic complexities of diseases and collaborate with experts to deliver impactful solutions.\n\n\n\n\nEducation\n\n\n\n&lt;h3&gt;Master of Science (2020 - 2022)&lt;/h3&gt;\n&lt;p&gt;&lt;a href=\"https://www.sust.edu/\"&gt;Shahjalal University of Science and Technology (SUST)&lt;/a&gt;, Sylhet, Bangladesh&lt;br&gt; School of Life Sciences, Biochemistry and Molecular Biology&lt;/p&gt;\n&lt;img src=\"files/img/sust.jpg\" alt=\"SUST Logo\" style=\"max-width: 80px;\"&gt;\n\n\n\n&lt;h3&gt;Bachelor of Science (2016 - 2019)&lt;/h3&gt;\n&lt;p&gt;&lt;a href=\"https://www.sust.edu/\"&gt;Shahjalal University of Science and Technology (SUST)&lt;/a&gt;, Sylhet, Bangladesh&lt;br&gt; School of Life Sciences, Biochemistry and Molecular Biology&lt;/p&gt;\n&lt;img src=\"files/img/sust.jpg\" alt=\"SUST Logo\" style=\"max-width: 80px;\"&gt;\n\n\n\n\nExperience\n\n\n\nResearch Officer | Child Health Research Foundation\n\n\nDhaka, Bangladesh | (Aug 2022 - Present)\n\n\n\nDeveloped bioinformatics tools for bacterial and viral genome sequencing.\n\n\nAnalyzed high-throughput datasets for actionable research insights.\n\n\n\nResearcher | National Gene Bank\n\n\nDhaka, Bangladesh | (2021 - 2022)\n\n\n\nDeveloped a disease detection tool for gut microbiome studies using metagenomic data.\n\n\nLed a vaccine trial project and performed RNA seq data analysis.\n\n\n\n\n\nVolunteering\n\n\n\nAcademic Team Member | Bangladesh Physics Olympiad\n\n \n\nPlayed a crucial role in monitoring examination procedures and assisting participants throughout the event."
   },
   {
     "objectID": "About_Section_of_Website/about_will_not_use_now.html#research-experience",
@@ -350,18 +322,46 @@
     "text": "Volunteering\nACADEMiC TEAM MEMBER | [Bangladesh Mathematical Olympiad] | Dhaka, Bangladesh | (2021)\nEngaged in evaluating examination papers and overseeing exam hall activities to ensure a smooth conduct of the Olympiad\nACADEMiC TEAM MEMBER | [Bangladesh Physics Olympiad] | Dhaka, Bangladesh | (2021)\nPlayed a crucial role in monitoring examination procedures and providing assistance to participants throughout the event.\nACADEMiC TEAM MEMBER | [Bangladesh Physics Olympiad] | Dhaka, Bangladesh | (2021)\nTasked with the assessment of solutions and maintaining order among candidates during the Olympiad competitions\nENZYME | [Bangladesh Biology Olympiad ] | Dhaka, Bangladesh | (2021)\nAssisted in the evaluation process and managed the exam hall logistics to facilitate a fair and efficient Olympiad\nMENTOR | [Bioinformatics School ] | Dhaka, Bangladesh | (2021)\nSolve the different kinds of bioinformatics related problem of the group members"
   },
   {
-    "objectID": "about_1.html",
-    "href": "about_1.html",
-    "title": "\nAbout Me\n",
+    "objectID": "About_Section_of_Website/about_template_not.html",
+    "href": "About_Section_of_Website/about_template_not.html",
+    "title": "About this template",
     "section": "",
-    "text": "Preonath Chondrow Dev\n\n\nResearch Officer and Bioinformatician\n\n\nI work at the Child Health Research Foundation in Dhaka, Bangladesh, improving child health through bioinformatics research.\n\n\n\n&lt;a href=\"https://www.linkedin.com/in/preonath-shuvo-26aa1416b/\" class=\"icon\"&gt;&lt;i class=\"fab fa-linkedin\"&gt;&lt;/i&gt;&lt;/a&gt;\n&lt;a href=\"https://github.com/preonath\" class=\"icon\"&gt;&lt;i class=\"fab fa-github\"&gt;&lt;/i&gt;&lt;/a&gt;\n&lt;a href=\"https://twitter.com/PreonathShuvo\" class=\"icon\"&gt;&lt;i class=\"fab fa-twitter\"&gt;&lt;/i&gt;&lt;/a&gt;\n&lt;a href=\"mailto:preonath2838@gmail.com\" class=\"icon\"&gt;&lt;i class=\"fas fa-envelope\"&gt;&lt;/i&gt;&lt;/a&gt;\n\n\n\n\n\n\nI am a Bioinformatician at the Child Health Research Foundation, combining biochemistry, molecular biology, and computer science to improve human health. I specialize in developing state-of-the-art computational methods to uncover the genomic complexities of diseases and collaborate with experts to deliver impactful solutions.\n\n\n\n\nEducation\n\n\n\n&lt;h3&gt;Master of Science (2020 - 2022)&lt;/h3&gt;\n&lt;p&gt;&lt;a href=\"https://www.sust.edu/\"&gt;Shahjalal University of Science and Technology (SUST)&lt;/a&gt;, Sylhet, Bangladesh&lt;br&gt; School of Life Sciences, Biochemistry and Molecular Biology&lt;/p&gt;\n&lt;img src=\"files/img/sust.jpg\" alt=\"SUST Logo\" style=\"max-width: 80px;\"&gt;\n\n\n\n&lt;h3&gt;Bachelor of Science (2016 - 2019)&lt;/h3&gt;\n&lt;p&gt;&lt;a href=\"https://www.sust.edu/\"&gt;Shahjalal University of Science and Technology (SUST)&lt;/a&gt;, Sylhet, Bangladesh&lt;br&gt; School of Life Sciences, Biochemistry and Molecular Biology&lt;/p&gt;\n&lt;img src=\"files/img/sust.jpg\" alt=\"SUST Logo\" style=\"max-width: 80px;\"&gt;\n\n\n\n\nExperience\n\n\n\nResearch Officer | Child Health Research Foundation\n\n\nDhaka, Bangladesh | (Aug 2022 - Present)\n\n\n\nDeveloped bioinformatics tools for bacterial and viral genome sequencing.\n\n\nAnalyzed high-throughput datasets for actionable research insights.\n\n\n\nResearcher | National Gene Bank\n\n\nDhaka, Bangladesh | (2021 - 2022)\n\n\n\nDeveloped a disease detection tool for gut microbiome studies using metagenomic data.\n\n\nLed a vaccine trial project and performed RNA seq data analysis.\n\n\n\n\n\nVolunteering\n\n\n\nAcademic Team Member | Bangladesh Physics Olympiad\n\n \n\nPlayed a crucial role in monitoring examination procedures and assisting participants throughout the event."
+    "text": "TipAbout this template\n\n\n\nThis page contains some elaborated background information about your workshop, or the instructors.\n\n\nThis is to demonstrate how to make a drop-down page from the navigation bar."
   },
   {
-    "objectID": "academics.html",
-    "href": "academics.html",
+    "objectID": "about.html",
+    "href": "about.html",
     "title": "Preonath Chondrow Dev",
     "section": "",
-    "text": "Academics\n  \n\nPhoto: SUST main entrance, by Rocky Masum, Wikimedia Commons, CC BY-SA 4.0\n\n\n\n  \n    Master of Science (2019 - 2021)\n    Institution: Shahjalal University of Science and Technology (SUST), Sylhet, Bangladesh\n    School of Life Sciences\n    Major: Biochemistry and Molecular Biology\n  \n  \n\n\n\n\n  \n    Bachelor of Science (2015 - 2019)\n    Institution: Shahjalal University of Science and Technology (SUST), Sylhet, Bangladesh\n    School of Life Sciences\n    Major: Biochemistry and Molecular Biology"
+    "text": "Preonath Chondrow Dev\n  \n  Research Officer and Bioinformatician\n  Child Health Research Foundation, Bangladesh"
+  },
+  {
+    "objectID": "about.html#hi",
+    "href": "about.html#hi",
+    "title": "Preonath Chondrow Dev",
+    "section": "Hi!",
+    "text": "Hi!\nI am a Bioinformatician at the Child Health Research Foundation specializing in genomics and single-cell genomics. I also work to develop deep learning models using pediatric X-Ray samples to advance child health through computational analysis. By combining my expertise in biochemistry, molecular biology, and computer science, I aim to better understand disease genomics."
+  },
+  {
+    "objectID": "about.html#research-experience",
+    "href": "about.html#research-experience",
+    "title": "Preonath Chondrow Dev",
+    "section": "Research Experience",
+    "text": "Research Experience\nNational Gene Bank, National Institute of Biotechnology | Dhaka, Bangladesh | (5 Sept 2021 ‑ 30 June 2022)\n\nThesis Project: Development of a disease detection tool from metagenomic sequence data utilizing k‑mer frequency based algorithms: A gut microbiome study\nRevealing the Disease complexity and Population Structure of Human Gut Microbiota from Diverse Cohort of Bangladesh Population\nDeep learning model based tools development, metagenomic analysis, vaccine trial in the mouse model\nRNA seq data analysis and molecular dynamic simulation\nWet Lab: Sample preparation, and DNA extraction‑related activities\n\nResearch Officer (previously Bioinformatician), Child Health Research Foundation | Dhaka, Bangladesh | (01 Aug 2022 ‑ Present)\n\nDevelop and apply bioinformatics tools to process, analyze, and interpret high throughput datasets, including bacterial genome sequencing, viral genome sequencing, and unbiased metagenomic sequencing\nApply biological and statistical knowledge to draw rigorous, actionable conclusions from complex data sets. Discuss findings with colleagues and supervisors\nCollaborate with groups across the institution to support research projects\nParticipate in the preparation of written reports and oral presentations summarizing data analysis results, including a detailed description of bioinformatics methods, analysis of results, and synthesis of conclusions from summary tables.\nTake the initiative to acquire new bioinformatics, statistical, or programming skills as needed.\n\n\n\nIn the lab and in the field\n\n\n\n\n\n\nHIVE microscopy\n\n\n\n\n\nHIVE team discussion\n\n\n\n\n\nHCA workshop with John Randell\n\n\n\n\n\nHCA workshop with Prof. Alex K. Shalek\n\n\n\n\n\nHCA workshop with my team\n\n\n\n\n\nGroup presentation at HCA\n\n\n\n\n\nAI in Public Health workshop\n\n\n\n\n\nTeaching bacterial genomics\n\n\n\n\n\nCAT Conference, Africa\n\n\n\n\n\nOxford Nanopore sequencing\n\n\n\n\n\nMicrobes in culture"
+  },
+  {
+    "objectID": "about_template.html",
+    "href": "about_template.html",
+    "title": "About this template",
+    "section": "",
+    "text": "TipAbout this template\n\n\n\nThis page contains some elaborated background information about your workshop, or the instructors.\n\n\nThis is to demonstrate how to make a drop-down page from the navigation bar."
+  },
+  {
+    "objectID": "achievements.html",
+    "href": "achievements.html",
+    "title": "Preonath Chondrow Dev",
+    "section": "",
+    "text": "Achievements\n  \n\n\n\n\n  \n    Award from Dr. Zafar Iqbal\n    \n    \n  \n  \n\n\n\n\n  \n    Academic Team Member\n    Bangladesh Mathematical Olympiad | Dhaka, Bangladesh | 2021\n    Engaged in evaluating examination papers and overseeing exam hall activities to ensure a smooth conduct of the Olympiad.\n  \n  \n\n\n\n\n  \n    Academic Team Member\n    Bangladesh Physics Olympiad | Dhaka, Bangladesh | 2021\n    Played a crucial role in monitoring examination procedures and providing assistance to participants throughout the event.\n  \n  \n\n\n\n\n  \n    Enzyme\n    Bangladesh Biology Olympiad | Dhaka, Bangladesh | 2021\n    Assisted in the evaluation process and managed the exam hall logistics to facilitate a fair and efficient Olympiad.\n  \n  \n\n\n\n\n  \n    Mentor\n    Bioinformatics School | Dhaka, Bangladesh | 2021\n    Provided guidance and solved various bioinformatics-related problems for the group members."
   },
   {
     "objectID": "blog/multi-omics-data-integration/index.html",

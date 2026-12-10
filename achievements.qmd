@@ -1,0 +1,80 @@
+---
+pagetitle: "Achievements | Preonath Chondrow Dev"
+page-layout: full
+title-block-style: none
+comments: false
+---
+
+::: {.column-screen .photo-banner .achievements-banner .page-top-banner}
+```{=html}
+<div class="photo-banner-inner">
+  <div class="photo-banner-title" role="heading" aria-level="1">Achievements</div>
+  <div class="hero-bar"></div>
+</div>
+```
+:::
+
+::: {.column-screen .degree-row}
+```{=html}
+<div class="degree-inner">
+  <div class="degree-text">
+    <div class="degree-title">Award from Dr. Zafar Iqbal</div>
+    
+    
+  </div>
+  <a href="files/img/front_page/Awarwed_from_Zafor_Iqbal.jpg" class="lightbox" data-gallery="ach"><img class="ach-photo" src="files/img/front_page/Awarwed_from_Zafor_Iqbal.jpg" alt="Award from Dr. Zafar Iqbal" loading="lazy"></a>
+</div>
+```
+:::
+
+::: {.column-screen .degree-row .alt}
+```{=html}
+<div class="degree-inner">
+  <div class="degree-text">
+    <div class="degree-title">Academic Team Member</div>
+    <p>Bangladesh Mathematical Olympiad | Dhaka, Bangladesh | 2021</p>
+    <p>Engaged in evaluating examination papers and overseeing exam hall activities to ensure a smooth conduct of the Olympiad.</p>
+  </div>
+  <a href="files/img/math_olympiad/math.jpeg" class="lightbox" data-gallery="ach"><img class="ach-photo ach-logo" src="files/img/math_olympiad/math.jpeg" alt="Academic Team Member" loading="lazy"></a>
+</div>
+```
+:::
+
+::: {.column-screen .degree-row}
+```{=html}
+<div class="degree-inner">
+  <div class="degree-text">
+    <div class="degree-title">Academic Team Member</div>
+    <p>Bangladesh Physics Olympiad | Dhaka, Bangladesh | 2021</p>
+    <p>Played a crucial role in monitoring examination procedures and providing assistance to participants throughout the event.</p>
+  </div>
+  <a href="files/img/physics_olympiad/physics_olympiad_2.jpg" class="lightbox" data-gallery="ach"><img class="ach-photo" src="files/img/physics_olympiad/physics_olympiad_2.jpg" alt="Academic Team Member" loading="lazy"></a>
+</div>
+```
+:::
+
+::: {.column-screen .degree-row .alt}
+```{=html}
+<div class="degree-inner">
+  <div class="degree-text">
+    <div class="degree-title">Enzyme</div>
+    <p>Bangladesh Biology Olympiad | Dhaka, Bangladesh | 2021</p>
+    <p>Assisted in the evaluation process and managed the exam hall logistics to facilitate a fair and efficient Olympiad.</p>
+  </div>
+  <a href="files/img/biology_olympiad/biology_olympiad_1.jpg" class="lightbox" data-gallery="ach"><img class="ach-photo" src="files/img/biology_olympiad/biology_olympiad_1.jpg" alt="Enzyme" loading="lazy"></a>
+</div>
+```
+:::
+
+::: {.column-screen .degree-row}
+```{=html}
+<div class="degree-inner">
+  <div class="degree-text">
+    <div class="degree-title">Mentor</div>
+    <p>Bioinformatics School | Dhaka, Bangladesh | 2021</p>
+    <p>Provided guidance and solved various bioinformatics-related problems for the group members.</p>
+  </div>
+  
+</div>
+```
+:::

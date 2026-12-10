@@ -327,3 +327,10 @@ body.has-banner .page-top-banner { margin-top: calc(-1rem - 30px) !important; mi
 
 // Published figure (CC BY-NC-ND): show it whole, never cropped
 .recent-card-figure img { object-fit: contain !important; background: #fff; padding: .25rem; }
+
+// ---- Achievements page
+.achievements-banner { background-image: url("/files/img/physics_olympiad/physics_olympiad_1.jpg"); background-position: center 40%; }
+.ach-photo { width: 300px !important; max-width: 40vw; height: 200px !important; object-fit: cover; border-radius: 4px; box-shadow: 0 4px 16px rgba(0,0,0,.12); }
+.degree-text p + p { margin-top: .5rem; }
+@media (max-width: 575.98px) { .ach-photo { width: 100% !important; max-width: none; height: auto !important; } }
+.ach-logo { object-fit: contain !important; background: #fff; padding: .6rem; }

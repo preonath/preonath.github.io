@@ -83,27 +83,6 @@ I am a **Bioinformatician** at the [Child Health Research Foundation](https://ch
 - Participate in the preparation of written reports and oral presentations summarizing data analysis results, including a detailed description of bioinformatics methods, analysis of results, and synthesis of conclusions from summary tables.
 - Take the initiative to acquire new bioinformatics, statistical, or programming skills as needed.
 
-## Volunteering
-**Academic Team Member** <br>
-Bangladesh Mathematical Olympiad | Dhaka, Bangladesh | (2021)
-
-Engaged in evaluating examination papers and overseeing exam hall activities to ensure a smooth conduct of the Olympiad.
-
-**Academic Team Member** <br>
-Bangladesh Physics Olympiad | Dhaka, Bangladesh | (2021)
-
-Played a crucial role in monitoring examination procedures and providing assistance to participants throughout the event.
-
-**Enzyme** <br>
-Bangladesh Biology Olympiad | Dhaka, Bangladesh | (2021)
-
-Assisted in the evaluation process and managed the exam hall logistics to facilitate a fair and efficient Olympiad.
-
-**Mentor** <br>
-Bioinformatics School | Dhaka, Bangladesh | (2021)
-
-Provided guidance and solved various bioinformatics-related problems for the group members.
-
 ::: {.column-screen .band}
 <h2 class="band-title">In the lab and in the field</h2>
 :::
@@ -120,5 +99,4 @@ Provided guidance and solved various bioinformatics-related problems for the gro
 <figure><img src="files/img/front_page/cat_2.jpeg" alt="CAT Conference, Africa" loading="lazy"><figcaption>CAT Conference, Africa</figcaption></figure>
 <figure><img src="files/img/front_page/ont_1.jpg" alt="Oxford Nanopore sequencing" loading="lazy"><figcaption>Oxford Nanopore sequencing</figcaption></figure>
 <figure><img src="files/img/front_page/culture_1.jpeg" alt="Microbes in culture" loading="lazy"><figcaption>Microbes in culture</figcaption></figure>
-<figure><img src="files/img/front_page/Awarwed_from_Zafor_Iqbal.jpg" alt="Awarded by Dr. Zafar Iqbal" loading="lazy"><figcaption>Awarded by Dr. Zafar Iqbal</figcaption></figure>
 </div>
