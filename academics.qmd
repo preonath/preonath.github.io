@@ -5,13 +5,12 @@ title-block-style: none
 comments: false
 ---
 
-::: {.column-screen .photo-banner .academics-banner .page-top-banner}
+::: {.column-screen .photo-banner .academics-banner .page-top-banner title="Photo: SUST main entrance, by Rocky Masum, Wikimedia Commons, CC BY-SA 4.0"}
 ```{=html}
 <div class="photo-banner-inner">
   <div class="photo-banner-title" role="heading" aria-level="1">Academics</div>
   <div class="hero-bar"></div>
 </div>
-<p class="hero-credit">Photo: SUST main entrance, by Rocky Masum, <a href="https://commons.wikimedia.org/wiki/File:West_side_of_main_entrance,_SUST.jpg">Wikimedia Commons</a>, CC BY-SA 4.0</p>
 ```
 :::
 
