@@ -232,3 +232,33 @@ h1, h2, h3, .navbar-title { font-family: $serif; }
 }
 
 .hero-credit a { color: inherit !important; }
+
+// ---- Research page: banner, jump links, alternating project rows
+.research-banner { background-image: url("/files/img/research/research_banner_nextseq.jpg"); background-position: center 35%; margin-top: calc(-1rem - 30px); min-height: 320px; }
+.jump-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; margin: 1.6rem auto .4rem; }
+.jump-links a {
+  border: 1px solid $brown-band; color: $brown-text !important; text-decoration: none !important;
+  padding: .35rem 1rem; border-radius: 999px; font-family: $serif; font-style: italic; font-size: .95rem;
+}
+.jump-links a:hover { background: $band-bg; }
+.band { scroll-margin-top: 70px; }
+.theme-video { max-width: 340px; margin: 1.5rem auto; }
+.theme-video video { width: 100%; border-radius: 8px; }
+.proj-row { padding: 2.4rem 1rem; }
+.proj-row.alt { background: $band-bg; }
+.proj-inner {
+  max-width: 1150px; margin: 0 auto;
+  display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 2.5rem; align-items: start;
+}
+.proj-inner:not(:has(.proj-media)) { grid-template-columns: minmax(0, 1fr); max-width: 900px; }
+.proj-title { font-family: $serif; font-style: italic; font-weight: 700; color: $brown-text; font-size: 1.4rem; line-height: 1.35; margin-bottom: .8rem; }
+.proj-text p, .proj-text ul { max-width: none; }
+.proj-meta { font-size: .88rem; color: $text-muted; margin: .3rem 0; }
+.proj-figure { width: 100% !important; height: auto !important; max-height: 420px !important; object-fit: contain; background: #fff; border: 1px solid $border-color; border-radius: 6px; padding: .4rem; }
+.proj-thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: .5rem; margin-top: .6rem; }
+.proj-thumbs img { width: 100% !important; aspect-ratio: 1; object-fit: cover; background: #fff; border: 1px solid $border-color; border-radius: 4px; max-height: none !important; }
+.proj-media a:hover img { opacity: .85; }
+@media (max-width: 767.98px) {
+  .proj-inner { grid-template-columns: minmax(0, 1fr); gap: 1.2rem; }
+  .research-banner { min-height: 200px; }
+}
