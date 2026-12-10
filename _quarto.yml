@@ -28,11 +28,10 @@ website:
   page-navigation: true
   open-graph: true
   twitter-card: true
-  title: ""
+  title: "Preonath Chondrow Dev"
   favicon: /files/profiles/icon.png
 
   page-footer:
-    background: "#3182bd"
     border: false
     left: "&copy; 2026 Preonath Chondrow Dev"
     right:
@@ -54,7 +53,6 @@ website:
 
   navbar:
     pinned: true
-    background: "#3182bd"
     # logo: /files/logo.png
     left:
       - text: "About"
@@ -78,7 +76,13 @@ website:
 format:
   html:
     theme:
-      - journal
+      light: [cosmo, theme-light.scss]
+      dark: [cosmo, theme-dark.scss]
+    include-in-header:
+      text: |
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;650;700&display=swap" rel="stylesheet">
     page-layout: full
     toc: false
     code-link: true

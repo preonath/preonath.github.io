@@ -34,16 +34,20 @@ This report presents the near-complete genome sequences of 14 bacteriophages tha
 <div class="static-image">
   <img src="../../files/img/research/Genomics/Phages_phylogenetic_tree_1.png" alt="Phylogenetic Tree of Phages" style="width: 100%; height: auto; margin-top: 20px;">
 </div>
-## PARV4 detection in children with suspected meningitis is associated with high mortality.
+## Neuroinvasive Human Parvovirus 4 is associated with increased mortality in children: a multiyear retrospective observational study
 
-### Summary
-This study examines detection of human parvovirus 4 (PARV4) in children with suspected meningitis and its association with high mortality.
+### Abstract
+Infections of the central nervous system (CNS) in children remain a major cause of mortality and long-term disability globally, particularly in low- and middle-income countries (LMICs), where a high proportion of cases lack an identified pathogen. Sporadically, human parvovirus 4 (PARV4) has been detected in a small number of cerebrospinal fluid (CSF) from children with CNS infections, but its pathogenic role is unclear. We investigated the prevalence, clinical impact, and genomic characteristics of PARV4 in children with suspected meningitis.
 
-###### **Keywords:** PARV4, parvovirus, meningitis, children, viral genomics
+We retrospectively analyzed CSF samples collected from children with WHO-defined suspected meningitis at the largest pediatric hospital in Bangladesh between 2015–2022. Among 2,793 CSF samples with >9 WBC/µl, 526 (18·8%) were PARV4-positive. PARV4-positive cases were younger (median 4 vs 7 months, p<0·001) and had more co-infections (49·6% vs 16·4%). PARV4 positivity was independently associated with increased in-hospital mortality (adjusted odds ratio 2·09, 95% CI 1·46–2·96; p<0·001). Phylogenetic analysis indicated most strains belonged to genotype 2, with two sequences forming a distinct clade.
+
+PARV4 is frequently detected in the CSF of children with suspected meningitis and is associated with increased in-hospital mortality, highlighting the need to investigate PARV4 as an emerging CNS pathogen in LMICs.
+
+###### **Keywords:** PARV4, human parvovirus 4, meningitis, central nervous system infection, children, metagenomic sequencing, Bangladesh
+###### **Preprint:** [medRxiv (2026)](https://www.medrxiv.org/content/10.64898/2026.03.17.26348513v2)
 <div class="static-image">
   <img src="../../files/img/research/Genomics/PARV4_Phylogenetic_tree_1.png" alt="Phylogenetic Tree of PARV4" style="width: 100%; height: auto; margin-top: 20px;">
 </div>
-###### Manuscript under review
 
 <!-- ## Global Pneumococcal Sequencing Project — hidden until the summary is written -->
 

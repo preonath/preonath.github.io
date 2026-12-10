@@ -8,7 +8,7 @@ about:
   id: hero-heading
   template: trestles
   image-shape: rounded
-  image-width: 10cm
+  image-width: 15em
   links:
     - icon: linkedin
       href: https://www.linkedin.com/in/preonath-shuvo-26aa1416b/
@@ -60,95 +60,22 @@ I am a **Bioinformatician** at the [Child Health Research Foundation](https://ch
 </div>
 
 
-<div class="static-video" style="position: relative; width: 800px; height: 300px;">
-  <video id="fast-video" controls autoplay muted style="width: 100%; height: 100%; position: absolute; top: 0; left: 0;">
-    <source id="video-source" src="../../files/img/front_page/video_1.mp4" type="video/mp4">
-    Your browser does not support the video tag.
-  </video>
+## In the lab and in the field
 
-  <img id="slideshow" src="../../files/img/front_page/HCA_1.jpeg" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); display: none; width: 400px; height: 300px;">
+<div class="photo-grid">
+<figure><img src="files/img/front_page/Microscopy.jpg" alt="HIVE microscopy" loading="lazy"><figcaption>HIVE microscopy</figcaption></figure>
+<figure><img src="files/img/front_page/HIVE_2.jpg" alt="HIVE team discussion" loading="lazy"><figcaption>HIVE team discussion</figcaption></figure>
+<figure><img src="files/img/front_page/HCA_1.jpeg" alt="HCA workshop with John Randell" loading="lazy"><figcaption>HCA workshop with John Randell</figcaption></figure>
+<figure><img src="files/img/front_page/HCA_2.jpeg" alt="HCA workshop with Prof. Alex K. Shalek" loading="lazy"><figcaption>HCA workshop with Prof. Alex K. Shalek</figcaption></figure>
+<figure><img src="files/img/front_page/HCA_4.jpeg" alt="HCA workshop with my team" loading="lazy"><figcaption>HCA workshop with my team</figcaption></figure>
+<figure><img src="files/img/front_page/group_presentation.jpeg" alt="Group presentation at HCA" loading="lazy"><figcaption>Group presentation at HCA</figcaption></figure>
+<figure><img src="files/img/front_page/ai_in_public_health_1.jpeg" alt="AI in Public Health workshop" loading="lazy"><figcaption>AI in Public Health workshop</figcaption></figure>
+<figure><img src="files/img/front_page/bacterial_genomics_1.jpg" alt="Teaching bacterial genomics" loading="lazy"><figcaption>Teaching bacterial genomics</figcaption></figure>
+<figure><img src="files/img/front_page/cat_2.jpeg" alt="CAT Conference, Africa" loading="lazy"><figcaption>CAT Conference, Africa</figcaption></figure>
+<figure><img src="files/img/front_page/ont_1.jpg" alt="Oxford Nanopore sequencing" loading="lazy"><figcaption>Oxford Nanopore sequencing</figcaption></figure>
+<figure><img src="files/img/front_page/culture_1.jpeg" alt="Microbes in culture" loading="lazy"><figcaption>Microbes in culture</figcaption></figure>
+<figure><img src="files/img/front_page/Awarwed_from_Zafor_Iqbal.jpg" alt="Awarded by Dr. Zafar Iqbal" loading="lazy"><figcaption>Awarded by Dr. Zafar Iqbal</figcaption></figure>
 </div>
-
-<!-- Title below the media -->
-<p id="media-title" style="text-align: center; font-size: 18px; margin-top: 10px; font-weight: bold;"></p>
-
-<script>
-  const video = document.getElementById('fast-video');
-  const videoSource = document.getElementById('video-source');
-  const slideshow = document.getElementById('slideshow');
-  const mediaTitle = document.getElementById('media-title');
-
-  const mediaList = [
-    // --- Images ---
-    { type: "image", src: "../../files/img/front_page/Microscopy.jpg", title: "HIVE " },
-    { type: "image", src: "../../files/img/front_page/HIVE_1.jpg", title: "HIVE " },
-    { type: "image", src: "../../files/img/front_page/HIVE_2.jpg", title: "HIVE Team Discussion" },
-    { type: "image", src: "../../files/img/front_page/HCA_1.jpeg", title: "HCA Workshop with John Randell" },
-    { type: "image", src: "../../files/img/front_page/HCA_2.jpeg", title: "HCA Workshop with Prof. Alex K. Shalek" },
-    { type: "image", src: "../../files/img/front_page/HCA_4.jpeg", title: "HCA Workshop with My Team Member" },
-    { type: "image", src: "../../files/img/front_page/ai_in_public_health_1.jpeg", title: "AI in Public Health Workshop" },
-    { type: "image", src: "../../files/img/front_page/group_presentation.jpeg", title: "Group Presentation at HCA" },
-    { type: "image", src: "../../files/img/front_page/bacterial_genomics_1.jpg", title: "Teaching Bacterial Genomics" },
-    { type: "image", src: "../../files/img/front_page/cat_2.jpeg", title: "CAT Conference, Africa - 1" },
-    { type: "image", src: "../../files/img/front_page/cat_5.jpeg", title: "CAT Conference, Africa - 2" },
-    { type: "image", src: "../../files/img/front_page/ont_1.jpg", title: "Oxford Nanopore Sequencer in Action" },
-    { type: "image", src: "../../files/img/front_page/culture_1.jpeg", title: "Microbes in Culture Plate" },
-    { type: "image", src: "../../files/img/front_page/Awarwed_from_Zafor_Iqbal.jpg", title: "Awarded by Dr. Zafar Iqbal" },
-    { type: "video", src: "../../files/img/front_page/HIVE_3.mp4", title: "HIVE Lab Work" },
-    { type: "video", src: "../../files/img/front_page/Honeycomb_Vacuum_Pump.mp4", title: "Honeycomb Vacuum Pump" },
-    { type: "video", src: "../../files/img/front_page/video_1.mp4", title: "Genome Sequencing at NextSeq-2000 (1)" },
-    { type: "video", src: "../../files/img/front_page/video_2.mp4", title: "Genome Sequencing at NextSeq-2000 (2)" },
-    { type: "video", src: "../../files/img/front_page/video_3.mp4", title: "Genome Sequencing at NextSeq-2000 (3)" },
-    { type: "video", src: "../../files/img/front_page/Nanopore_Seq_Run_5.mp4", title: "Oxford Nanopore Sequencing" },
-    { type: "video", src: "../../files/img/front_page/honeycomb.mp4", title: "Single-Cell Honeycomb Method" },
-    { type: "video", src: "../../files/img/front_page/nib_research_1.mp4", title: "Rota Vaccine Trial - 1" },
-    { type: "video", src: "../../files/img/front_page/nib_research_2.mp4", title: "Rota Vaccine Trial - 2" },
-    { type: "video", src: "../../files/img/front_page/video_4.mp4", title: "Genome Sequencing at iSeq-100 (1)" },
-    { type: "video", src: "../../files/img/front_page/video_5.mp4", title: "Genome Sequencing at iSeq-100 (2)" },
-    { type: "video", src: "../../files/img/front_page/video_6.mp4", title: "Nucleotide Extraction on MagBead" }
-  ];
-
-  let mediaIndex = 0;
-
-  function playNextMedia() {
-    if (mediaIndex >= mediaList.length) {
-      mediaIndex = 0; // Restart loop
-    }
-
-    const current = mediaList[mediaIndex];
-    mediaTitle.innerText = current.title;
-
-    if (current.type === "image") {
-      video.style.display = "none";
-      slideshow.style.display = "block";
-      slideshow.src = current.src;
-
-      setTimeout(() => {
-        mediaIndex++;
-        playNextMedia();
-      }, 3000); // Image duration
-    } else if (current.type === "video") {
-      slideshow.style.display = "none";
-      video.style.display = "block";
-      videoSource.src = current.src;
-      video.load();
-
-      video.onloadedmetadata = () => {
-        const playbackSpeed = video.duration / 3;
-        video.playbackRate = playbackSpeed;
-        video.play();
-
-        setTimeout(() => {
-          mediaIndex++;
-          playNextMedia();
-        }, 3000); // Video duration
-      };
-    }
-  }
-
-  // Start the media sequence
-  playNextMedia();
-</script>
 
 
 
@@ -163,7 +90,7 @@ I am a **Bioinformatician** at the [Child Health Research Foundation](https://ch
 - RNA seq data analysis and molecular dynamic simulation
 - Wet Lab: Sample preparation, and DNA extraction‑related activities
 
-**Child Health Research Foundation** | Dhaka, Bangladesh \| (01 Aug 2022 ‑ Present)
+**Research Officer (previously Bioinformatician)**, Child Health Research Foundation | Dhaka, Bangladesh \| (01 Aug 2022 ‑ Present)
 - Develop and apply bioinformatics tools to process, analyze, and interpret high throughput datasets, including bacterial genome sequencing, viral genome sequencing, and unbiased metagenomic sequencing
 - Apply biological and statistical knowledge to draw rigorous, actionable conclusions from complex data sets. Discuss findings with colleagues and supervisors
 - Collaborate with groups across the institution to support research projects
@@ -190,11 +117,6 @@ Engaged in evaluating examination papers and overseeing exam hall activities to 
 Bangladesh Physics Olympiad | Dhaka, Bangladesh | (2021)
 
 Played a crucial role in monitoring examination procedures and providing assistance to participants throughout the event.
-
-**Academic Team Member** <br> 
-Bangladesh Physics Olympiad | Dhaka, Bangladesh | (2021)
-
-Tasked with the assessment of solutions and maintaining order among candidates during the Olympiad competitions.
 
 **Enzyme** <br> 
 Bangladesh Biology Olympiad | Dhaka, Bangladesh | (2021)

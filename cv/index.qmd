@@ -1,41 +1,34 @@
 ---
 pagetitle: "CV | Preonath Chondrow Dev"
-layout: page
-excerpt: My current CV
+title: "Curriculum Vitae"
 comments: false
-execute:
-  freeze: true  # never re-render during project render
-engine: knitr 
-cv:
-  pdf: "CV_DevPNS.pdf"
 ---
 
-```{css echo=FALSE}
-.embed-container {
-    position: relative;
-    padding-bottom: 129%;
-    height: 0;
-    overflow: hidden;
-    max-width: 100%;
-}
-.embed-container iframe,
-.embed-container object,
-.embed-container embed {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-}
-```
+::: {.callout-note appearance="simple" icon=false}
+**My full CV is available on request.** Please email me at
+<preonath2838@gmail.com> and I will be happy to share it.
+:::
 
-```{=html}
-<p class="text-center">
-  <a class="btn btn-primary btn-lg cv-download" href="`r rmarkdown::metadata$cv$pdf`" target="_blank">
-    <i class="fa-solid fa-file-arrow-down"></i>&ensp;Download current CV
-  </a>
-</p>
-<div class="embed-container">
-  <iframe src="`r rmarkdown::metadata$cv$pdf`" style="border: 0.5px"></iframe>
-</div>
-```
+## Current position
+
+**Research Officer** (previously Bioinformatician), [Child Health Research Foundation](https://chrfbd.org/), Dhaka, Bangladesh (Aug 2022 – present)
+
+## Previous experience
+
+**National Gene Bank, National Institute of Biotechnology**, Dhaka, Bangladesh (Sep 2021 – Jun 2022)
+
+## Education
+
+**MSc, Biochemistry and Molecular Biology** (2019 – 2021)
+Shahjalal University of Science and Technology (SUST), Sylhet, Bangladesh
+
+**BSc, Biochemistry and Molecular Biology** (2015 – 2019)
+Shahjalal University of Science and Technology (SUST), Sylhet, Bangladesh
+
+## More about my work
+
+- [Research projects](../research.qmd)
+- [Publications](../publications.qmd)
+- [Teaching](../teaching.qmd)
+- [Training](../training.qmd)
+- [ORCID: 0000-0001-9323-4997](https://orcid.org/0000-0001-9323-4997)

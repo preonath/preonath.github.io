@@ -8,7 +8,7 @@
 
 <meta name="description" content="Personal Website for Preonath Chondrow Dev (Bioinformatician, Data Analyst)">
 
-<title>Research | Preonath</title>
+<title>Research | Preonath – Preonath Chondrow Dev</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -40,10 +40,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-de63f62b328812d8e578a4d74e282472.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-de63f62b328812d8e578a4d74e282472.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-6b6957c917596b414ec0b78690761e87.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-de63f62b328812d8e578a4d74e282472.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-e7d396b0f27f5b660292fe4c5e774e98.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-e694e4d300a060d836bdc189c9d65fe4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-bb5b65c242075819dcbf3dc1d14aeb70.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-e694e4d300a060d836bdc189c9d65fe4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -71,10 +75,14 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;650;700&amp;display=swap" rel="stylesheet">
 
 
 <meta property="og:title" content="Research | Preonath">
 <meta property="og:image" content="https://preonath.github.io/../../files/img/research/Genomics/Phages_phylogenetic_tree_1.png">
+<meta property="og:site_name" content="Preonath Chondrow Dev">
 <meta property="og:image:alt" content="Phylogenetic Tree of Phages">
 <meta name="twitter:title" content="Research | Preonath">
 <meta name="twitter:image" content="https://preonath.github.io/../../files/img/research/Genomics/Phages_phylogenetic_tree_1.png">
@@ -82,12 +90,179 @@ ul.task-list li input[type="checkbox"] {
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Preonath Chondrow Dev</span>
+    </a>
+  </div>
             <div id="quarto-search" class="" title="Search"></div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
@@ -131,6 +306,7 @@ ul.task-list li input[type="checkbox"] {
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
 </div>
       </div> <!-- /container-fluid -->
     </nav>
@@ -142,6 +318,7 @@ ul.task-list li input[type="checkbox"] {
     
 <!-- main -->
 <main class="content column-page" id="quarto-document-content">
+
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -196,19 +373,21 @@ ul.task-list li input[type="checkbox"] {
 </section>
 </section>
 </section>
-<section id="parv4-detection-in-children-with-suspected-meningitis-is-associated-with-high-mortality." class="level2">
-<h2 class="anchored" data-anchor-id="parv4-detection-in-children-with-suspected-meningitis-is-associated-with-high-mortality.">PARV4 detection in children with suspected meningitis is associated with high mortality.</h2>
-<section id="summary" class="level3">
-<h3 class="anchored" data-anchor-id="summary">Summary</h3>
-<p>This study examines detection of human parvovirus 4 (PARV4) in children with suspected meningitis and its association with high mortality.</p>
-<section id="keywords-parv4-parvovirus-meningitis-children-viral-genomics" class="level6">
-<h6 class="anchored" data-anchor-id="keywords-parv4-parvovirus-meningitis-children-viral-genomics"><strong>Keywords:</strong> PARV4, parvovirus, meningitis, children, viral genomics</h6>
+<section id="neuroinvasive-human-parvovirus-4-is-associated-with-increased-mortality-in-children-a-multiyear-retrospective-observational-study" class="level2">
+<h2 class="anchored" data-anchor-id="neuroinvasive-human-parvovirus-4-is-associated-with-increased-mortality-in-children-a-multiyear-retrospective-observational-study">Neuroinvasive Human Parvovirus 4 is associated with increased mortality in children: a multiyear retrospective observational study</h2>
+<section id="abstract-1" class="level3">
+<h3 class="anchored" data-anchor-id="abstract-1">Abstract</h3>
+<p>Infections of the central nervous system (CNS) in children remain a major cause of mortality and long-term disability globally, particularly in low- and middle-income countries (LMICs), where a high proportion of cases lack an identified pathogen. Sporadically, human parvovirus 4 (PARV4) has been detected in a small number of cerebrospinal fluid (CSF) from children with CNS infections, but its pathogenic role is unclear. We investigated the prevalence, clinical impact, and genomic characteristics of PARV4 in children with suspected meningitis.</p>
+<p>We retrospectively analyzed CSF samples collected from children with WHO-defined suspected meningitis at the largest pediatric hospital in Bangladesh between 2015–2022. Among 2,793 CSF samples with &gt;9 WBC/µl, 526 (18·8%) were PARV4-positive. PARV4-positive cases were younger (median 4 vs 7 months, p&lt;0·001) and had more co-infections (49·6% vs 16·4%). PARV4 positivity was independently associated with increased in-hospital mortality (adjusted odds ratio 2·09, 95% CI 1·46–2·96; p&lt;0·001). Phylogenetic analysis indicated most strains belonged to genotype 2, with two sequences forming a distinct clade.</p>
+<p>PARV4 is frequently detected in the CSF of children with suspected meningitis and is associated with increased in-hospital mortality, highlighting the need to investigate PARV4 as an emerging CNS pathogen in LMICs.</p>
+<section id="keywords-parv4-human-parvovirus-4-meningitis-central-nervous-system-infection-children-metagenomic-sequencing-bangladesh" class="level6">
+<h6 class="anchored" data-anchor-id="keywords-parv4-human-parvovirus-4-meningitis-central-nervous-system-infection-children-metagenomic-sequencing-bangladesh"><strong>Keywords:</strong> PARV4, human parvovirus 4, meningitis, central nervous system infection, children, metagenomic sequencing, Bangladesh</h6>
+</section>
+<section id="preprint-medrxiv-2026" class="level6">
+<h6 class="anchored" data-anchor-id="preprint-medrxiv-2026"><strong>Preprint:</strong> <a href="https://www.medrxiv.org/content/10.64898/2026.03.17.26348513v2">medRxiv (2026)</a></h6>
 <div class="static-image">
 <p><img src="../../files/img/research/Genomics/PARV4_Phylogenetic_tree_1.png" alt="Phylogenetic Tree of PARV4" style="width: 100%; height: auto; margin-top: 20px;"></p>
 </div>
-</section>
-<section id="manuscript-under-review" class="level6">
-<h6 class="anchored" data-anchor-id="manuscript-under-review">Manuscript under review</h6>
 <!-- ## Global Pneumococcal Sequencing Project — hidden until the summary is written -->
 </section>
 </section>
@@ -222,8 +401,8 @@ p {
     text-align: justify;
 }
 </style>
-<section id="abstract-1" class="level3">
-<h3 class="anchored" data-anchor-id="abstract-1">Abstract</h3>
+<section id="abstract-2" class="level3">
+<h3 class="anchored" data-anchor-id="abstract-2">Abstract</h3>
 <p>Transcriptomic biomarker discovery has been a challenge due to variation in datasets and platforms, complexity in statistical and computational methods, integration of multiple programming languages, and intricacy of ML workflow to evaluate biomarkers. Standard workflows necessitate several stages (quality control, normalization, differential expression), typically executed in R or Python, resulting in bottlenecks for non-experts. Existing platforms have alleviated certain challenges by offering graphical interfaces for data loading, normalization, differential gene expression analysis, and functional analysis; nevertheless, they typically do not incorporate integrated machine learning procedures for biomarker selection.</p>
 <section id="keywords-gui-dge-degs-lfc-fdr-padj-pca-umap-t-sne-ml-lr-et-rf-xgb-gb-ab-acc-bacc-prec-rec-f1-auroc-auprc-mcc-kappa-logloss-mpox-mpxv-geo" class="level6">
 <h6 class="anchored" data-anchor-id="keywords-gui-dge-degs-lfc-fdr-padj-pca-umap-t-sne-ml-lr-et-rf-xgb-gb-ab-acc-bacc-prec-rec-f1-auroc-auprc-mcc-kappa-logloss-mpox-mpxv-geo">Keywords: GUI, DGE, DEGs, LFC, FDR, Padj, PCA, UMAP, t-SNE, ML, LR, ET, RF, XGB, GB, AB, ACC, BACC, PREC, REC, F1, AUROC, AUPRC, MCC, KAPPA, LOGLOSS, Mpox, MPXV, GEO</h6>
@@ -240,8 +419,8 @@ p {
     text-align: justify;
 }
 </style>
-<section id="abstract-2" class="level3">
-<h3 class="anchored" data-anchor-id="abstract-2">Abstract</h3>
+<section id="abstract-3" class="level3">
+<h3 class="anchored" data-anchor-id="abstract-3">Abstract</h3>
 <p>Monkeypox virus (MPXV), a zoonotic pathogen, resurged in 2022 with the Clade IIb variant, raising global health concerns due to its unprecedented spread in non-endemic regions. Recent studies revealed that Clade IIb (2022 MPXV) is characterized by unique genomic mutations and epidemiological behaviors, suggesting variations in host-virus interactions. This study aimed to identify differentially expressed genes (DEGs) induced by the 2022 MPXV infection through comprehensive bioinformatics analyses of microarray and RNA-Seq datasets from post-infected cell lines across different MPXV clades. Gene expression network analyses pinpointed key DEGs, followed by candidate drug assessment using the Drug SIGnatures DataBase (DSigDB) and validation by multiple machine learning models. Comparative differential gene expression (DGE) analysis revealed 798 DEGs exclusive to the 2022 MPXV invasion in skin cell lines (keratinocytes and fibroblasts). Intriguingly, 13 key DEGs were identified across hubs and clusters, highlighting their aberrant expression in cell cycle regulation, immune responses, and cancer pathways. Biomarker screening via a Random Forest (RF) model (selected with PyCaret from multiple models) and validation through t-distributed stochastic neighbor embedding (t-SNE) algorithm, principal component analysis (PCA), and ROC curve analysis employing Logistic Regression and Random Forest identified 6 key DEGs (TXNRD1, CCNB1, BUB1, CDC20, BUB1B, and CCNA2) as promising biomarkers (AUC &gt; 0.7) for Clade IIb infection. This study anticipates that further investigation and clinical trials will catalyze the development of novel detection and therapeutic options to combat the 2022 MPXV infection in humans.</p>
 <section id="keywords-mpox-monkeypox-2022-mpxv-clade-iib-degs-machine-learning-ml-models-biomarker-candidate-drugs" class="level6">
 <h6 class="anchored" data-anchor-id="keywords-mpox-monkeypox-2022-mpxv-clade-iib-degs-machine-learning-ml-models-biomarker-candidate-drugs">Keywords: Mpox (monkeypox), 2022 MPXV (Clade IIb), DEGs, machine learning (ML) models, biomarker, candidate drugs</h6>
@@ -258,8 +437,8 @@ p {
     text-align: justify;
 }
 </style>
-<section id="abstract-3" class="level3">
-<h3 class="anchored" data-anchor-id="abstract-3">Abstract</h3>
+<section id="abstract-4" class="level3">
+<h3 class="anchored" data-anchor-id="abstract-4">Abstract</h3>
 <p>Classification of viruses into their taxonomic ranks (e.g., order, family, and genus) provides a framework to organize the vast population of viruses. Next-generation metagenomic sequencing technologies have led to a rapid increase in viral sequencing data, necessitating the development of bioinformatics tools to analyze viral taxonomy. While many metagenomic taxonomy classifiers have been created to study microbiomes, classifying the diverse range of virus sequences remains a significant challenge. There is a growing demand for specialized methods optimized for the classification of viral sequences into their respective taxa. To address this, we developed VirusTaxo, a tool for the taxonomic classification of viruses from metagenomic sequences, utilizing a diverse set of viral genera (e.g., 402 DNA and 280 RNA genera). VirusTaxo achieves an average accuracy of 93% at the genus level in predicting DNA and RNA viruses. The tool outperforms existing virus taxonomic classifiers by assigning taxonomy to a larger fraction of metagenomic contigs compared to other methods. Benchmarking VirusTaxo on a collection of SARS-CoV-2 sequencing libraries and metavirome datasets demonstrates that it can accurately characterize viral taxonomy from highly diverse contigs, providing reliable decisions on viral taxonomy.</p>
 <section id="keywords-virus-taxonomy-hierarchical-classification-k-mer-genome" class="level6">
 <h6 class="anchored" data-anchor-id="keywords-virus-taxonomy-hierarchical-classification-k-mer-genome">Keywords: Virus, Taxonomy, Hierarchical classification, k-mer, Genome</h6>
@@ -276,8 +455,8 @@ p {
     text-align: justify;
 }
 </style>
-<section id="abstract-4" class="level3">
-<h3 class="anchored" data-anchor-id="abstract-4">Abstract</h3>
+<section id="abstract-5" class="level3">
+<h3 class="anchored" data-anchor-id="abstract-5">Abstract</h3>
 <p>Human gut microbiome composition can be influenced by various factors, including dietary habits, lifestyle, ethnicity, geographic location, and many others. The gut microbiome plays a critical role in the development of various Non-Communicable Diseases (NCDs). Prediction of NCDs can be achieved by analyzing the gut microbiota. Using data from metagenomic sequencing in a multi-layered approach, it is possible to forecast a patient’s current state of health. Deep learning, a powerful form of machine learning, has been successfully applied in numerous biological fields by researchers. In this study, we developed a disease detection tool called the Metagenomic Disease-specific Classifier (MetaDSC), which employs algorithms based on the frequency of k-mers. MetaDSC was trained using whole genome shotgun sequencing data from different health conditions. When it comes to distinguishing between sick and healthy samples, MetaDSC achieves an accuracy rate that averages up to 92 percent. MetaDSC outperformed several existing tools in this regard. Specifically, MetaDSC can recognize Healthy, Type 2 Diabetes Mellitus (T2D), Non-Alcoholic Fatty Liver Disease (NAFLD), Inflammatory Bowel Disease (IBD), and Obesity from metagenomics sequences with 92.8%, 92.8%, 88.22%, 100%, and 90.0% accuracy respectively. MetaDSC has the potential to be utilized for accurate diagnosis across a wide variety of diseases, provided that new datasets are consistently incorporated into the tool.</p>
 <section id="keywords-gut-microbiome-non-communicable-diseases-metagenomic-machine-learning-deep-learning-k-mer-metadsc." class="level6">
 <h6 class="anchored" data-anchor-id="keywords-gut-microbiome-non-communicable-diseases-metagenomic-machine-learning-deep-learning-k-mer-metadsc.">Keywords: Gut Microbiome, Non-Communicable Diseases, Metagenomic, Machine learning , Deep learning, k-mer, MetaDSC.</h6>
@@ -294,8 +473,8 @@ p {
     text-align: justify;
 }
 </style>
-<section id="abstract-5" class="level3">
-<h3 class="anchored" data-anchor-id="abstract-5">Abstract</h3>
+<section id="abstract-6" class="level3">
+<h3 class="anchored" data-anchor-id="abstract-6">Abstract</h3>
 <p>In low- and middle-income countries, pneumonia remains the leading cause of illness and death in children under 5 years. The recommended diagnostic tool for pediatric pneumonia is chest X-ray image interpretation, which is challenging to standardize and requires trained clinicians or radiologists. Current automated computational tools predominantly focus on assessing adult pneumonia and have been trained on images evaluated by a single specialist. This study aims to develop a computational tool using a deep learning approach to diagnose pediatric pneumonia from X-ray images assessed by multiple specialists trained by the WHO expert X-ray image reading panel.</p>
 <section id="ongoing-extending-this-work" class="level6">
 <h6 class="anchored" data-anchor-id="ongoing-extending-this-work">Ongoing: extending this work</h6>
@@ -312,8 +491,8 @@ p {
     text-align: justify;
 }
 </style>
-<section id="abstract-6" class="level3">
-<h3 class="anchored" data-anchor-id="abstract-6">Abstract</h3>
+<section id="abstract-7" class="level3">
+<h3 class="anchored" data-anchor-id="abstract-7">Abstract</h3>
 <p>Mosquito-borne dengue fever is a disease found in tropical and subtropical regions of the world. In mild cases, fever, rash, and sore muscles and joints resemble flu symptoms. Serious dengue fever can result in hypotension, serious bleeding, and even death.</p>
 <p>Dengue transmission dynamics are influenced by climate variables like temperature and precipitation since the virus is spread by mosquitoes. Despite the complexity of the relationship, an increasing number of scientists contend that changes in distribution brought about by climate change would likely have a major impact on public health globally.</p>
 <p>Dengue fever has been increasing in recent years. Southeast Asia and the Pacific islands have historically had the highest rates of the illness.</p>
@@ -329,8 +508,8 @@ p {
     text-align: justify;
 }
 </style>
-<section id="abstract-7" class="level3">
-<h3 class="anchored" data-anchor-id="abstract-7">Abstract</h3>
+<section id="abstract-8" class="level3">
+<h3 class="anchored" data-anchor-id="abstract-8">Abstract</h3>
 <p>One important epigenetic alteration that is essential for controlling gene expression and other biological functions is DNA methylation. One effective method for single-base resolution DNA methylation profiling is Whole Genome Bisulfite Sequencing (WGBS). However, missing methylation values in WGBS datasets are frequently the consequence of technical difficulties and experimental limitations. It is imperative to address these absent values in order to gain a thorough understanding of the epigenetic landscape. In this work, we suggest a novel method for predicting missing DNA methylation values in WGBS data, which is based on K-Nearest Neighbours (KNN). Our approach accurately imputes missing values by utilising the methylation data’s inherent structure and patterns.</p>
 <div class="static-image">
 <p><img src="../../files/img/research/AI_for_Healthcare/CpG/CpG_1.png" alt="thesis" style="width: 100%; height: auto; height: 300px; width: 500px; margin-top: 10px;"> <img src="../../files/img/research/AI_for_Healthcare/CpG/CpG_2.png" alt="thesis" style="width: 100%; height: auto; height: 300px; width: 500px; margin-top: 10px;"> <img src="../../files/img/research/AI_for_Healthcare/CpG/CpG_3.png" alt="thesis" style="width: 100%; height: auto; height: 300px; width: 500px; margin-top: 10px;"> <img src="../../files/img/research/AI_for_Healthcare/CpG/CpG_4.png" alt="thesis" style="width: 100%; height: auto; height: 300px; width: 500px; margin-top: 10px;"> <img src="../../files/img/research/AI_for_Healthcare/CpG/CpG_5.png" alt="thesis" style="width: 100%; height: auto; height: 300px; width: 500px; margin-top: 10px;"> <img src="../../files/img/research/AI_for_Healthcare/CpG/CpG_6.png" alt="thesis" style="width: 100%; height: auto; height: 300px; width: 500px; margin-top: 10px;"></p>
@@ -349,8 +528,8 @@ p {
     text-align: justify;
 }
 </style>
-<section id="abstract-8" class="level3">
-<h3 class="anchored" data-anchor-id="abstract-8">Abstract</h3>
+<section id="abstract-9" class="level3">
+<h3 class="anchored" data-anchor-id="abstract-9">Abstract</h3>
 <p>The nasopharyngeal and oral mucosa represent the initial sites of interaction with many environmental agents and microbes. Recent single-cell studies have revealed a rich diversity of epithelial and immune cell types and states within nasopharyngeal epithelium in diseases of global significance, including allergic inflammation and viral infection. Yet, beyond an accessible window into disease biology, minimally-invasive sampling of the nose and mouth in children represents a truly unique opportunity to characterize healthy mucosal epithelial and immune function worldwide. However, a comprehensive map of epithelial and immune system development across diverse ancestries and environments is lacking. To more broadly investigate the nasal and oral mucosa and understand how the normal variation present in healthy children maintains health or may inform disease, we have assembled an interdisciplinary team: unifying experts in 7 cities in 5 countries who are deeply invested in understanding the single-cell biology of the nasopharyngeal and oral mucosa in children living within our communities. Our plan aims to generate scientific and community engagement in all phases of our research to establish the foundation in Years 1 and 2 that will enable us to carefully and considerately analyze 80 pediatric participants at each site (560 total) across the age range from 1-month to 18-years of age in the next phase of our network (potential Year 3 and beyond). Our team will pilot and analyze single-cell data jointly with scientists from all locations, and share important lessons in global science, protocols and resultant data openly with the community. Ultimately, our global single-cell based characterization of the developing nasopharyngeal mucosa will reveal principles of epithelial and immune system development that will facilitate the equitable development of novel therapies for diseases of the aerodigestive tracts.</p>
 <div class="static-image">
 <p><img src="../../files/img/research/Single_Cell_Genomics/CZI/Coarse_annotation_with_subcluster.png" alt="thesis" style="width: 100%; height: auto; height: 450px; width: 1000px; margin-top: 10px;"></p>
@@ -359,8 +538,8 @@ p {
 </section>
 <section id="building-a-singlecell-atlas-of-the-nasopharyngeal-mucosa-to-investigate-sarscov2-infection" class="level2">
 <h2 class="anchored" data-anchor-id="building-a-singlecell-atlas-of-the-nasopharyngeal-mucosa-to-investigate-sarscov2-infection">Building a Single‑Cell Atlas of the Nasopharyngeal Mucosa to Investigate SARS‑CoV‑2 Infection</h2>
-<section id="abstract-9" class="level3">
-<h3 class="anchored" data-anchor-id="abstract-9">Abstract</h3>
+<section id="abstract-10" class="level3">
+<h3 class="anchored" data-anchor-id="abstract-10">Abstract</h3>
 <p>Steps in Building the Atlas: <br> - <strong>Dataset Selection</strong>: Tissues related to the respiratory system, focusing on the nasopharynx.<br> - <strong>Integration of Datasets</strong>: From studies by Yoshida, Ziegler, and Ren, using Harmony to combine over 245,000 cells.<br> - <strong>Clustering Analysis</strong>: Of the integrated dataset to define distinct cell types in the nasopharyngeal tissue.<br> - <strong>Identification of Cell-Type Clusters</strong>: With the integrated dataset and visualization of immune cell subtypes.<br> - <strong>SARS‑CoV‑2 Expression Assessment</strong>: In the nasopharynx. <br> - <strong>Reannotation of Cell Types</strong>: To identify novel or other subtypes. <br> - <strong>Demographic Analysis</strong>: Analyze the dataset with demographic details like age, SARS-CoV-2 status, and more.<br> - <strong>Comparative Analysis</strong>: Compare findings from the Bangladesh cohort with the global integrated dataset. <br></p>
 <div class="static-image">
 <p><img src="../../files/img/research/Single_Cell_Genomics/Integration/umap_plot_by_authors_v1.png" alt="thesis" style="width: 100%; height: auto; height: 300px; width: 1000px; margin-top: 10px;"></p>
@@ -369,8 +548,8 @@ p {
 </section>
 <section id="pcv-effectiveness-study-via-singlecell-analysis-of-infant-immune-responses" class="level2">
 <h2 class="anchored" data-anchor-id="pcv-effectiveness-study-via-singlecell-analysis-of-infant-immune-responses">PCV effectiveness study via single‑cell analysis of infant immune responses</h2>
-<section id="abstract-10" class="level3">
-<h3 class="anchored" data-anchor-id="abstract-10">Abstract</h3>
+<section id="abstract-11" class="level3">
+<h3 class="anchored" data-anchor-id="abstract-11">Abstract</h3>
 <p>A single-cell analytics platform to track the immune responses of babies before and after receiving a pneumococcal conjugate vaccine to determine the impact of various factors, including nutritional status and seasonality, on vaccine efficacy. Vaccines have successfully reduced childhood morbidity and mortality; however, their efficacy can be influenced by host factors and extrinsic factors through unknown cellular mechanisms. They will recruit 50 newborns in a rural district north of Dhaka and collect blood and nasopharyngeal swabs before, during and after a routine vaccination series. They will extract peripheral blood mononuclear cells and use them to perform single-cell RNA sequencing to identify cell subtypes and link differential vaccine responses to factors including gestational age, nutritional status and sex.</p>
 <!-- # Public Health / RSV Vaccine Impact Monte Carlo Simulation — hidden until the summary is written -->
 <style>
@@ -431,6 +610,19 @@ function showSlides() {
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
     const anchorJS = new window.AnchorJS();
     anchorJS.options = {

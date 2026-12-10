@@ -8,7 +8,7 @@
 
 <meta name="description" content="Personal Website for Preonath Chondrow Dev (Bioinformatician, Data Analyst)">
 
-<title>Home | Preonath Chondrow Dev</title>
+<title>Home | Preonath Chondrow Dev – Preonath Chondrow Dev</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -39,10 +39,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-de63f62b328812d8e578a4d74e282472.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-de63f62b328812d8e578a4d74e282472.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-6b6957c917596b414ec0b78690761e87.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-de63f62b328812d8e578a4d74e282472.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-e7d396b0f27f5b660292fe4c5e774e98.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-e694e4d300a060d836bdc189c9d65fe4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-bb5b65c242075819dcbf3dc1d14aeb70.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-e694e4d300a060d836bdc189c9d65fe4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -70,23 +74,194 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;650;700&amp;display=swap" rel="stylesheet">
 
 
 <meta property="og:title" content="Home | Preonath Chondrow Dev">
 <meta property="og:description" content="Research Officer and Bioinformatician">
 <meta property="og:image" content="https://preonath.github.io/files/profiles/preonath.jpg">
+<meta property="og:site_name" content="Preonath Chondrow Dev">
 <meta name="twitter:title" content="Home | Preonath Chondrow Dev">
 <meta name="twitter:description" content="Research Officer and Bioinformatician">
 <meta name="twitter:image" content="https://preonath.github.io/files/profiles/preonath.jpg">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Preonath Chondrow Dev</span>
+    </a>
+  </div>
             <div id="quarto-search" class="" title="Search"></div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
@@ -130,6 +305,7 @@ ul.task-list li input[type="checkbox"] {
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
 </div>
       </div> <!-- /container-fluid -->
     </nav>
@@ -143,7 +319,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-about-trestles column-page">
   <div class="about-entity">
     <img src="files/profiles/preonath.jpg" class="about-image
-  rounded " style="width: 10cm;">
+  rounded " style="width: 15em;">
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Preonath Chondrow Dev</h1>
@@ -172,6 +348,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
   </div>
   <div class="about-contents"><main class="content column-page" id="quarto-document-content">
+
 <p>I am a <strong>Bioinformatician</strong> at the <a href="https://chrfbd.org/">Child Health Research Foundation</a> specializing in genomics and single-cell genomics. I also work to develop deep learning models using pediatric X-Ray samples to advance child health through computational analysis. By combining my expertise in biochemistry, molecular biology, and computer science, I aim to better understand disease genomics.</p>
 <div class="tabset-margin-container"></div><div class="panel-tabset">
 <ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href="">Education</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href="">Experience</a></li></ul>
@@ -192,87 +369,89 @@ School of Life Sciences<br>
 Major: Biochemistry and Molecular Biology<br>
 <img src="sust.jpg" alt="SUST Logo" style="max-height: 80px; position: absolute; right: 0; top: 50%; transform: translateY(-50%);"></p>
 </div>
-<div class="static-video" style="position: relative; width: 800px; height: 300px;">
-<p><video id="fast-video" controls="" autoplay="" muted="" style="width: 100%; height: 100%; position: absolute; top: 0; left: 0;"> <source id="video-source" src="../../files/img/front_page/video_1.mp4" type="video/mp4"> Your browser does not support the video tag. </video></p>
-<p><img id="slideshow" src="../../files/img/front_page/HCA_1.jpeg" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); display: none; width: 400px; height: 300px;"></p>
+<section id="in-the-lab-and-in-the-field" class="level2">
+<h2 data-anchor-id="in-the-lab-and-in-the-field">In the lab and in the field</h2>
+<div class="photo-grid">
+<figure class="figure">
+<img src="files/img/front_page/Microscopy.jpg" alt="HIVE microscopy" loading="lazy" class="figure-img">
+<figcaption>
+HIVE microscopy
+</figcaption>
+</figure>
+<figure class="figure">
+<img src="files/img/front_page/HIVE_2.jpg" alt="HIVE team discussion" loading="lazy" class="figure-img">
+<figcaption>
+HIVE team discussion
+</figcaption>
+</figure>
+<figure class="figure">
+<img src="files/img/front_page/HCA_1.jpeg" alt="HCA workshop with John Randell" loading="lazy" class="figure-img">
+<figcaption>
+HCA workshop with John Randell
+</figcaption>
+</figure>
+<figure class="figure">
+<img src="files/img/front_page/HCA_2.jpeg" alt="HCA workshop with Prof. Alex K. Shalek" loading="lazy" class="figure-img">
+<figcaption>
+HCA workshop with Prof.&nbsp;Alex K. Shalek
+</figcaption>
+</figure>
+<figure class="figure">
+<img src="files/img/front_page/HCA_4.jpeg" alt="HCA workshop with my team" loading="lazy" class="figure-img">
+<figcaption>
+HCA workshop with my team
+</figcaption>
+</figure>
+<figure class="figure">
+<img src="files/img/front_page/group_presentation.jpeg" alt="Group presentation at HCA" loading="lazy" class="figure-img">
+<figcaption>
+Group presentation at HCA
+</figcaption>
+</figure>
+<figure class="figure">
+<img src="files/img/front_page/ai_in_public_health_1.jpeg" alt="AI in Public Health workshop" loading="lazy" class="figure-img">
+<figcaption>
+AI in Public Health workshop
+</figcaption>
+</figure>
+<figure class="figure">
+<img src="files/img/front_page/bacterial_genomics_1.jpg" alt="Teaching bacterial genomics" loading="lazy" class="figure-img">
+<figcaption>
+Teaching bacterial genomics
+</figcaption>
+</figure>
+<figure class="figure">
+<img src="files/img/front_page/cat_2.jpeg" alt="CAT Conference, Africa" loading="lazy" class="figure-img">
+<figcaption>
+CAT Conference, Africa
+</figcaption>
+</figure>
+<figure class="figure">
+<img src="files/img/front_page/ont_1.jpg" alt="Oxford Nanopore sequencing" loading="lazy" class="figure-img">
+<figcaption>
+Oxford Nanopore sequencing
+</figcaption>
+</figure>
+<figure class="figure">
+<img src="files/img/front_page/culture_1.jpeg" alt="Microbes in culture" loading="lazy" class="figure-img">
+<figcaption>
+Microbes in culture
+</figcaption>
+</figure>
+<figure class="figure">
+<img src="files/img/front_page/Awarwed_from_Zafor_Iqbal.jpg" alt="Awarded by Dr. Zafar Iqbal" loading="lazy" class="figure-img">
+<figcaption>
+Awarded by Dr.&nbsp;Zafar Iqbal
+</figcaption>
+</figure>
 </div>
-<!-- Title below the media -->
-<p id="media-title" style="text-align: center; font-size: 18px; margin-top: 10px; font-weight: bold;">
-</p>
-<script>
-  const video = document.getElementById('fast-video');
-  const videoSource = document.getElementById('video-source');
-  const slideshow = document.getElementById('slideshow');
-  const mediaTitle = document.getElementById('media-title');
-  const mediaList = [
-    // --- Images ---
-    { type: "image", src: "../../files/img/front_page/Microscopy.jpg", title: "HIVE " },
-    { type: "image", src: "../../files/img/front_page/HIVE_1.jpg", title: "HIVE " },
-    { type: "image", src: "../../files/img/front_page/HIVE_2.jpg", title: "HIVE Team Discussion" },
-    { type: "image", src: "../../files/img/front_page/HCA_1.jpeg", title: "HCA Workshop with John Randell" },
-    { type: "image", src: "../../files/img/front_page/HCA_2.jpeg", title: "HCA Workshop with Prof. Alex K. Shalek" },
-    { type: "image", src: "../../files/img/front_page/HCA_4.jpeg", title: "HCA Workshop with My Team Member" },
-    { type: "image", src: "../../files/img/front_page/ai_in_public_health_1.jpeg", title: "AI in Public Health Workshop" },
-    { type: "image", src: "../../files/img/front_page/group_presentation.jpeg", title: "Group Presentation at HCA" },
-    { type: "image", src: "../../files/img/front_page/bacterial_genomics_1.jpg", title: "Teaching Bacterial Genomics" },
-    { type: "image", src: "../../files/img/front_page/cat_2.jpeg", title: "CAT Conference, Africa - 1" },
-    { type: "image", src: "../../files/img/front_page/cat_5.jpeg", title: "CAT Conference, Africa - 2" },
-    { type: "image", src: "../../files/img/front_page/ont_1.jpg", title: "Oxford Nanopore Sequencer in Action" },
-    { type: "image", src: "../../files/img/front_page/culture_1.jpeg", title: "Microbes in Culture Plate" },
-    { type: "image", src: "../../files/img/front_page/Awarwed_from_Zafor_Iqbal.jpg", title: "Awarded by Dr. Zafar Iqbal" },
-    { type: "video", src: "../../files/img/front_page/HIVE_3.mp4", title: "HIVE Lab Work" },
-    { type: "video", src: "../../files/img/front_page/Honeycomb_Vacuum_Pump.mp4", title: "Honeycomb Vacuum Pump" },
-    { type: "video", src: "../../files/img/front_page/video_1.mp4", title: "Genome Sequencing at NextSeq-2000 (1)" },
-    { type: "video", src: "../../files/img/front_page/video_2.mp4", title: "Genome Sequencing at NextSeq-2000 (2)" },
-    { type: "video", src: "../../files/img/front_page/video_3.mp4", title: "Genome Sequencing at NextSeq-2000 (3)" },
-    { type: "video", src: "../../files/img/front_page/Nanopore_Seq_Run_5.mp4", title: "Oxford Nanopore Sequencing" },
-    { type: "video", src: "../../files/img/front_page/honeycomb.mp4", title: "Single-Cell Honeycomb Method" },
-    { type: "video", src: "../../files/img/front_page/nib_research_1.mp4", title: "Rota Vaccine Trial - 1" },
-    { type: "video", src: "../../files/img/front_page/nib_research_2.mp4", title: "Rota Vaccine Trial - 2" },
-    { type: "video", src: "../../files/img/front_page/video_4.mp4", title: "Genome Sequencing at iSeq-100 (1)" },
-    { type: "video", src: "../../files/img/front_page/video_5.mp4", title: "Genome Sequencing at iSeq-100 (2)" },
-    { type: "video", src: "../../files/img/front_page/video_6.mp4", title: "Nucleotide Extraction on MagBead" }
-  ];
-  let mediaIndex = 0;
-  function playNextMedia() {
-    if (mediaIndex >= mediaList.length) {
-      mediaIndex = 0; // Restart loop
-    }
-    const current = mediaList[mediaIndex];
-    mediaTitle.innerText = current.title;
-    if (current.type === "image") {
-      video.style.display = "none";
-      slideshow.style.display = "block";
-      slideshow.src = current.src;
-      setTimeout(() => {
-        mediaIndex++;
-        playNextMedia();
-      }, 3000); // Image duration
-    } else if (current.type === "video") {
-      slideshow.style.display = "none";
-      video.style.display = "block";
-      videoSource.src = current.src;
-      video.load();
-      video.onloadedmetadata = () => {
-        const playbackSpeed = video.duration / 3;
-        video.playbackRate = playbackSpeed;
-        video.play();
-        setTimeout(() => {
-          mediaIndex++;
-          playNextMedia();
-        }, 3000); // Video duration
-      };
-    }
-  }
-  // Start the media sequence
-  playNextMedia();
-</script>
+</section>
 </div>
 <div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
 <section id="research-experience" class="level2">
 <h2 data-anchor-id="research-experience">Research Experience</h2>
 <p><strong>National Gene Bank, National Institute of Biotechnology</strong> | Dhaka, Bangladesh | (5 Sept 2021 ‑ 30 June 2022) - Thesis Project: Development of a disease detection tool from metagenomic sequence data utilizing k‑mer frequency based algorithms: A gut microbiome study - Revealing the Disease complexity and Population Structure of Human Gut Microbiota from Diverse Cohort of Bangladesh Population - Deep learning model based tools development, metagenomic analysis, vaccine trial in the mouse model - RNA seq data analysis and molecular dynamic simulation - Wet Lab: Sample preparation, and DNA extraction‑related activities</p>
-<p><strong>Child Health Research Foundation</strong> | Dhaka, Bangladesh | (01 Aug 2022 ‑ Present) - Develop and apply bioinformatics tools to process, analyze, and interpret high throughput datasets, including bacterial genome sequencing, viral genome sequencing, and unbiased metagenomic sequencing - Apply biological and statistical knowledge to draw rigorous, actionable conclusions from complex data sets. Discuss findings with colleagues and supervisors - Collaborate with groups across the institution to support research projects - Participate in the preparation of written reports and oral presentations summarizing data analysis results, including a detailed description of bioinformatics methods, analysis of results, and synthesis of conclusions from summary tables. - Take the initiative to acquire new bioinformatics, statistical, or programming skills as needed.</p>
+<p><strong>Research Officer (previously Bioinformatician)</strong>, Child Health Research Foundation | Dhaka, Bangladesh | (01 Aug 2022 ‑ Present) - Develop and apply bioinformatics tools to process, analyze, and interpret high throughput datasets, including bacterial genome sequencing, viral genome sequencing, and unbiased metagenomic sequencing - Apply biological and statistical knowledge to draw rigorous, actionable conclusions from complex data sets. Discuss findings with colleagues and supervisors - Collaborate with groups across the institution to support research projects - Participate in the preparation of written reports and oral presentations summarizing data analysis results, including a detailed description of bioinformatics methods, analysis of results, and synthesis of conclusions from summary tables. - Take the initiative to acquire new bioinformatics, statistical, or programming skills as needed.</p>
 <!-- **Research Intern** \| Health Systems and Population Health Studies Division |  [International Centre for Diarrhoeal Disease Research, Bangladesh)](https://www.icddrb.org/) \|  Dhaka, Bangladesh \| (February 2022 - June 2022) -->
 <!-- **Center for Health Innovation, Research, Action, and Learning ‑ Bangladesh** | Dhaka, Bangladesh \| (Nov 2023 ‑ Present) -->
 <!-- - Design and develop bioinformatics courses for undergraduates and professionals -->
@@ -285,8 +464,6 @@ Major: Biochemistry and Molecular Biology<br>
 <p>Engaged in evaluating examination papers and overseeing exam hall activities to ensure a smooth conduct of the Olympiad.</p>
 <p><strong>Academic Team Member</strong> <br> Bangladesh Physics Olympiad | Dhaka, Bangladesh | (2021)</p>
 <p>Played a crucial role in monitoring examination procedures and providing assistance to participants throughout the event.</p>
-<p><strong>Academic Team Member</strong> <br> Bangladesh Physics Olympiad | Dhaka, Bangladesh | (2021)</p>
-<p>Tasked with the assessment of solutions and maintaining order among candidates during the Olympiad competitions.</p>
 <p><strong>Enzyme</strong> <br> Bangladesh Biology Olympiad | Dhaka, Bangladesh | (2021)</p>
 <p>Assisted in the evaluation process and managed the exam hall logistics to facilitate a fair and efficient Olympiad.</p>
 <p><strong>Mentor</strong> <br> Bioinformatics School | Dhaka, Bangladesh | (2021)</p>
@@ -302,6 +479,19 @@ Major: Biochemistry and Molecular Biology<br>
  <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
