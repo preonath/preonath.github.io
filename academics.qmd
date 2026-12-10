@@ -36,9 +36,9 @@ comments: false
   <div class="degree-text">
     <div class="degree-title">Master of Science (2019 - 2021)</div>
     <p><strong>CGPA: 3.56 out of 4</strong></p>
-    <p>Institution: <a href="https://www.sust.edu/">Shahjalal University of Science and Technology (SUST), Sylhet, Bangladesh</a><br>
+    <p>Major: <em><a href="https://www.sust.edu/departments/bmb">Biochemistry and Molecular Biology</a></em><br>
     School of Life Sciences<br>
-    Major: <em><a href="https://www.sust.edu/departments/bmb">Biochemistry and Molecular Biology</a></em></p>
+    Institution: <a href="https://www.sust.edu/">Shahjalal University of Science and Technology, Sylhet, Bangladesh</a></p>
   </div>
   <div class="degree-logos">
     <img class="degree-logo" src="sust.jpg" alt="SUST logo">
@@ -53,9 +53,9 @@ comments: false
   <div class="degree-text">
     <div class="degree-title">Bachelor of Science (2015 - 2019)</div>
     <p><strong>CGPA: 3.36 out of 4</strong></p>
-    <p>Institution: <a href="https://www.sust.edu/">Shahjalal University of Science and Technology (SUST), Sylhet, Bangladesh</a><br>
+    <p>Major: <em><a href="https://www.sust.edu/departments/bmb">Biochemistry and Molecular Biology</a></em><br>
     School of Life Sciences<br>
-    Major: <em><a href="https://www.sust.edu/departments/bmb">Biochemistry and Molecular Biology</a></em></p>
+    Institution: <a href="https://www.sust.edu/">Shahjalal University of Science and Technology, Sylhet, Bangladesh</a></p>
   </div>
   <div class="degree-logos">
     <img class="degree-logo" src="sust.jpg" alt="SUST logo">

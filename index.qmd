@@ -41,9 +41,9 @@ I am a **Bioinformatician** at the [Child Health Research Foundation](https://ch
 
 ```{=html}
 <div class="recent-grid column-page">
-<a class="recent-card" href="training.html">
+<a class="recent-card recent-card-shalek" href="training.html">
   <img src="files/img/front_page/shalek_team_training_2026.jpeg" alt="Card game night with the Shalek Lab team" loading="lazy">
-  <em class="recent-tag">With Team Members of Shalek Lab</em>
+  <em class="recent-tag">With Team Members of Shalek Lab, MIT</em>
   <span>From Single-Cell to Card Games with the Shalek Lab</span>
 </a>
 <a class="recent-card recent-card-figure" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13131565/" target="_blank" rel="noopener">
