@@ -178,20 +178,3 @@ Provided guidance and solved various bioinformatics-related problems for the gro
 <figure><img src="files/img/front_page/culture_1.jpeg" alt="Microbes in culture" loading="lazy"><figcaption>Microbes in culture</figcaption></figure>
 <figure><img src="files/img/front_page/Awarwed_from_Zafor_Iqbal.jpg" alt="Awarded by Dr. Zafar Iqbal" loading="lazy"><figcaption>Awarded by Dr. Zafar Iqbal</figcaption></figure>
 </div>
-
-
-::: {.column-screen .keep-in-touch}
-```{=html}
-<div class="kit-inner">
-  <p class="kit-title">Keep in touch…</p>
-  <div class="kit-icons">
-    <a href="mailto:preonath2838@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
-    <a href="https://www.linkedin.com/in/preonath-shuvo-26aa1416b/" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-    <a href="https://github.com/preonath" aria-label="GitHub"><i class="bi bi-github"></i></a>
-    <a href="https://twitter.com/PreonathShuvo" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
-    <a href="https://orcid.org/0000-0001-9323-4997" aria-label="ORCID"><span class="orcid-id">iD</span></a>
-    <a href="https://www.youtube.com/@preonath" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
-  </div>
-</div>
-```
-:::

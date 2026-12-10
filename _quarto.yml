@@ -33,29 +33,36 @@ website:
 
   page-footer:
     border: false
-    left: "&copy; 2026 Preonath Chondrow Dev"
+    left: "<span class='kit-title'>Keep in touch…</span>"
     right:
+      - icon: envelope
+        aria-label: email
+        href: mailto:preonath2838@gmail.com
       - icon: twitter
         aria-label: twitter
         href: https://twitter.com/PreonathShuvo
         rel: me
+      - icon: linkedin
+        aria-label: linkedin
+        href: https://www.linkedin.com/in/preonath-shuvo-26aa1416b/
       - icon: github
         aria-label: github
         href: https://github.com/preonath
         rel: me
+      - text: "iD"
+        aria-label: ORCID
+        href: https://orcid.org/0000-0001-9323-4997
       - icon: youtube
         aria-label: youtube
         href: https://www.youtube.com/@preonath
         rel: me
-      - icon: linkedin
-        aria-label: linkedin
-        href: https://www.linkedin.com/in/preonath-shuvo-26aa1416b/
+    center: "<span class='footer-copy'>Copyright &copy; 2026 <em>Preonath Chondrow Dev</em> | All Rights Reserved</span>"
 
   navbar:
     pinned: true
     # logo: /files/logo.png
-    left:
-      - text: "About"
+    right:
+      - text: "Home"
         file: about.qmd
       - text: "Research"
         file: research.qmd
@@ -71,7 +78,6 @@ website:
         file: skill.qmd
       - text: "CV"
         file: cv/index.qmd
-    right: []  # This makes the right section of the navbar empty
 
 format:
   html:
@@ -83,6 +89,21 @@ format:
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;650;700&family=Merriweather:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/css/glightbox.min.css">
+    include-after-body:
+      text: |
+        <script src="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/js/glightbox.min.js"></script>
+        <script>
+          // click-to-enlarge figures
+          if (window.GLightbox) GLightbox({ selector: '.lightbox', loop: true });
+          // Atiya-style header: transparent over the cover photo, solid after scrolling
+          (function () {
+            if (!document.querySelector('.hero-banner, .photo-banner')) return;
+            document.body.classList.add('has-banner');
+            var onScroll = function () { document.body.classList.toggle('scrolled', window.scrollY > 40); };
+            window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+          })();
+        </script>
     page-layout: full
     toc: false
     code-link: true

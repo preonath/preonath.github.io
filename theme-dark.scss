@@ -1,8 +1,8 @@
 /*-- scss:defaults --*/
 // Clean academic theme (dark). Shared layout rules live in theme-common.scss.
 
-$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-$font-size-root: 17px;
+$font-family-sans-serif: "Merriweather", Georgia, "Times New Roman", serif;   // serif everywhere, like Atiya's site
+$font-size-root: 16px;
 $line-height-base: 1.65;
 
 $body-bg: #12161b;
@@ -16,8 +16,8 @@ $navbar-bg: #12161b;
 $navbar-fg: #dde3e8;
 $navbar-hl: $primary;
 
-$footer-bg: #0d1014;
-$footer-fg: #9aa6b1;
+$footer-bg: #8a7556;
+$footer-fg: #111111;
 
 $headings-font-weight: 650;
 $headings-color: #f2f5f7;
@@ -262,3 +262,41 @@ h1, h2, h3, .navbar-title { font-family: $serif; }
   .proj-inner { grid-template-columns: minmax(0, 1fr); gap: 1.2rem; }
   .research-banner { min-height: 200px; }
 }
+
+
+// ================= Atiya-style header and footer (site-wide) =================
+// Menu on the right with "·" separators
+.navbar .navbar-nav .nav-item + .nav-item::before {
+  content: "·"; position: absolute; left: -.2rem; top: 50%; transform: translateY(-50%); opacity: .7;
+}
+.navbar .navbar-nav .nav-item { position: relative; }
+@media (max-width: 991.98px) { .navbar .navbar-nav .nav-item + .nav-item::before { content: none; } }
+
+// Pages with a cover photo: header sits transparently on the photo, turns solid when scrolling
+body.has-banner { padding-top: 0 !important; }
+body.has-banner #quarto-header .navbar { background: transparent !important; border-bottom: 0 !important; transition: background .25s ease; }
+body.has-banner #quarto-header .navbar .navbar-title,
+body.has-banner #quarto-header .navbar .nav-link,
+body.has-banner #quarto-header .navbar .bi,
+body.has-banner #quarto-header .navbar .quarto-color-scheme-toggle,
+body.has-banner #quarto-header .navbar .aa-DetachedSearchButtonIcon { color: #fff !important; }
+body.has-banner #quarto-header .navbar .nav-link.active { color: $gold !important; }
+body.has-banner #quarto-header .navbar .navbar-toggler-icon { filter: invert(1); }
+body.has-banner.scrolled #quarto-header .navbar,
+body.has-banner #quarto-header .navbar:has(.navbar-collapse.show) { background: rgba(28, 22, 16, .94) !important; }
+body.has-banner .hero-banner, body.has-banner .research-banner { margin-top: calc(-1rem - 30px) !important; }
+body.has-banner .hero-banner { min-height: 520px; }
+body.has-banner .photo-banner-inner, body.has-banner .hero-inner { padding-top: 5rem; }
+
+// Footer = brown "Keep in touch" band with round icons, on every page
+.nav-footer { border-top: 0 !important; padding: 1.4rem 1.5rem; min-height: auto; }
+.nav-footer .kit-title { font-family: $serif; font-style: italic; font-weight: 700; font-size: 1.15rem; color: #111; }
+.nav-footer .footer-copy { font-size: .8rem; color: #2b2116; }
+.nav-footer .footer-copy em { font-style: italic; }
+.nav-footer-right .nav-link {
+  width: 2.3rem; height: 2.3rem; border: 2px solid #111; border-radius: 50%;
+  display: inline-flex !important; align-items: center; justify-content: center; padding: 0 !important;
+  color: #111 !important; margin-left: .45rem; font-weight: 700; font-size: .85rem;
+}
+.nav-footer-right .nav-link .bi { font-size: 1rem; }
+.nav-footer-right .nav-link:hover { background: rgba(0,0,0,.12); }

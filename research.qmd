@@ -3,16 +3,6 @@ pagetitle: "Research | Preonath Chondrow Dev"
 page-layout: full
 title-block-style: none
 comments: false
-include-in-header:
-  text: |
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;650;700&family=Merriweather:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/css/glightbox.min.css">
-include-after-body:
-  text: |
-    <script src="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/js/glightbox.min.js"></script>
-    <script>GLightbox({ selector: '.lightbox', loop: true });</script>
 ---
 
 ::: {.column-screen .photo-banner .research-banner}
