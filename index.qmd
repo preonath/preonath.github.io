@@ -13,8 +13,8 @@ aliases:
 <div class="hero-inner">
   <div class="hero-name" role="heading" aria-level="1">Preonath Chondrow Dev</div>
   <div class="hero-bar"></div>
-  <p class="hero-sub">Research Officer and Bioinformatician</p>
-  <p class="hero-sub hero-org">Child Health Research Foundation, Bangladesh</p>
+  <p class="hero-sub">Research Officer<br>and<br>ex-Bioinformatician</p>
+  <p class="hero-sub hero-org"><a href="https://chrfbd.org/" target="_blank" rel="noopener">Child Health Research Foundation, Bangladesh</a></p>
 </div>
 
 ```
