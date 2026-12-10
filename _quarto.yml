@@ -24,6 +24,7 @@ description-meta: "Personal Website for Preonath Chondrow Dev (Bioinformatician,
 engine: knitr
 
 website:
+  site-url: https://preonath.github.io
   page-navigation: true
   open-graph: true
   twitter-card: true
@@ -33,7 +34,7 @@ website:
   page-footer:
     background: "#3182bd"
     border: false
-    left: "&copy; Copyright 2023, Preonath Chondrow Dev"
+    left: "&copy; 2026 Preonath Chondrow Dev"
     right:
       - icon: twitter
         aria-label: twitter

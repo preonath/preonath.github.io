@@ -1,13 +1,13 @@
 ---
 title: "omicML: An Integrative Bioinformatics and Machine Learning Framework for Transcriptomic Biomarker Identification"
-type: "Journal Article"
+type: "Preprint"
 author: "Joy Prokash Debnath, Kabir Hossen, Md. Sayeam Khandaker, Shawon Majid, Md Mehrajul Islam, Siam Arefin, Preonath Chondrow Dev, Saifuddin Sarker, Tanvir Hossain"
 year: "2025"
 publication: "bioRxiv"
 # volume: "114"
 # issue: "4"
 # article_number: "110414"
-doi: " https://doi.org/10.1101/2025.10.25.684517"
+doi: "https://doi.org/10.1101/2025.10.25.684517"
 materials: "publications/conference/OmicML.pdf"
 toc: false
 categories:

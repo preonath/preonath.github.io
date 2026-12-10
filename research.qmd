@@ -29,33 +29,23 @@ callout-icon: false
 ### Abstract 
 This report presents the near-complete genome sequences of 14 bacteriophages that infect Salmonella Typhi, identified through environmental surveillance in Bangladesh between August 2021 and June 2022. The bacteriophages, belonging to the genera Kayfunavirus, Macdonaldcampvirus, and Teseptimavirus, share evolutionarily ties with previously documented Typhi bacteriophages.
 
-###### **Keyword:** 
+###### **Keywords:** Salmonella Typhi, bacteriophages, typhoid, genomics
 ###### **Funding:** This study was funded by the Bill and Melinda Gates Foundation (INV-003717) .
 <div class="static-image">
   <img src="../../files/img/research/Genomics/Phages_phylogenetic_tree_1.png" alt="Phylogenetic Tree of Phages" style="width: 100%; height: auto; margin-top: 20px;">
 </div>
-## Parv4 detection in children with suspected meningitis is associated with high mortality.
+## PARV4 detection in children with suspected meningitis is associated with high mortality.
 
-### Abstract 
-Bacteriophages (or phages) are viruses that infect bacteria and regulate their abundance, phenotypic characteristics, and long-term evolutionary trajectory. Recently, our group has shown that Typhi-specific phages are abundant in surface water collected from high typhoid burden settings in Bangladesh and phage abundance correlates with typhoid burden. However, no information is available regarding the infecting mechanisms of Typhi-phages and the role these phages play in the evolution and dynamics of Salmonella Typhi in the environment. In this study, we used a combination of whole genome sequencing and bacterial killing assays against a diverse panel of Salmonella Typhi isolates to characterize the Typhi-phages present in Bangladesh.
+### Summary
+This study examines detection of human parvovirus 4 (PARV4) in children with suspected meningitis and its association with high mortality.
 
-###### **Keyword:** Water-borne diseases, factors, vibrio cholerae, public health, health impacts, calamities, water.
+###### **Keywords:** PARV4, parvovirus, meningitis, children, viral genomics
 <div class="static-image">
   <img src="../../files/img/research/Genomics/PARV4_Phylogenetic_tree_1.png" alt="Phylogenetic Tree of PARV4" style="width: 100%; height: auto; margin-top: 20px;">
 </div>
-###### On review
+###### Manuscript under review
 
-## Global Pneumococcal Sequencing Project.
-
-<style>
-p {
-    text-align: justify;
-}
-</style>
-### Abstract 
-
-
-#####
+<!-- ## Global Pneumococcal Sequencing Project — hidden until the summary is written -->
 
 
 # AI for Healthcare  
@@ -142,7 +132,7 @@ p {
 ### Abstract 
 In low- and middle-income countries, pneumonia remains the leading cause of illness and death in children under 5 years. The recommended diagnostic tool for pediatric pneumonia is chest X-ray image interpretation, which is challenging to standardize and requires trained clinicians or radiologists. Current automated computational tools predominantly focus on assessing adult pneumonia and have been trained on images evaluated by a single specialist. This study aims to develop a computational tool using a deep learning approach to diagnose pediatric pneumonia from X-ray images assessed by multiple specialists trained by the WHO expert X-ray image reading panel.
 
-###### Workingg to the previous extended project 
+###### Ongoing: extending this work
 <div class="static-image">
   <img src="../../files/img/research/AI_for_Healthcare/Xray/xray_1.png" alt="thesis" style="width: 100%; height: auto; height: 300px; width: 500px; margin-top: 10px;">
   <img src="../../files/img/research/AI_for_Healthcare/Xray/xray_2.png" alt="thesis" style="width: 100%; height: auto; height: 300px; width: 500px; margin-top: 10px;">
@@ -162,7 +152,7 @@ p {
 </style>
 
 ### Abstract 
-Mosquito-borne dengue fever is a disease found in tropical and subtropical regions of the world. In mild cases, fever, rash, and sore muscles and joints resemble flu symptoms. serious dengue fever can result in hypotension, serious bleeding, and even death.
+Mosquito-borne dengue fever is a disease found in tropical and subtropical regions of the world. In mild cases, fever, rash, and sore muscles and joints resemble flu symptoms. Serious dengue fever can result in hypotension, serious bleeding, and even death.
 
 Dengue transmission dynamics are influenced by climate variables like temperature and precipitation since the virus is spread by mosquitoes. Despite the complexity of the relationship, an increasing number of scientists contend that changes in distribution brought about by climate change would likely have a major impact on public health globally.
 
@@ -176,7 +166,7 @@ Dengue fever has been increasing in recent years. Southeast Asia and the Pacific
 </div>
 
 
-## Prediction of Missing DNA Methylation fromWhole Genome Bisulfite Data Using KNN
+## Prediction of Missing DNA Methylation from Whole Genome Bisulfite Data Using KNN
 <style>
 p {
     text-align: justify;
@@ -184,7 +174,7 @@ p {
 </style>
 
 ### Abstract 
-One important epigenetic alteration that is essential for controlling gene expression and other biological functions is DNA methylation. One effective method for single-base resolution DNA methylation profiling is Whole Genome Bisulfite Sequencing (WGBS). However, missing methylation values in WGBS datasets are frequently the consequence of technical difficulties and experimental limitations. It is imperative to address these absent values in order to gain a thorough understanding of the epigenetic landscape. In this work, we suggest a novel method for predicting missing DNA methylation values in WGBS data, which is based on K-Nearest Neighbours (KNN). Our approach accurately imputes missing values by utilising the methylation data's inherent structure and patterns. KNN, an instance-based, non-parametric machine learning algorithm, is used to find comparable methylation profiles for each
+One important epigenetic alteration that is essential for controlling gene expression and other biological functions is DNA methylation. One effective method for single-base resolution DNA methylation profiling is Whole Genome Bisulfite Sequencing (WGBS). However, missing methylation values in WGBS datasets are frequently the consequence of technical difficulties and experimental limitations. It is imperative to address these absent values in order to gain a thorough understanding of the epigenetic landscape. In this work, we suggest a novel method for predicting missing DNA methylation values in WGBS data, which is based on K-Nearest Neighbours (KNN). Our approach accurately imputes missing values by utilising the methylation data's inherent structure and patterns.
 
 <div class="static-image">
   <img src="../../files/img/research/AI_for_Healthcare/CpG/CpG_1.png" alt="thesis" style="width: 100%; height: auto; height: 300px; width: 500px; margin-top: 10px;">
@@ -204,9 +194,6 @@ One important epigenetic alteration that is essential for controlling gene expre
     <source src="../../files/img/research/Single_Cell_Genomics/video_1.mp4" type="video/mp4">
     Your browser does not support the video tag.
   </video>
-  <p style="font-size: 18px; font-weight: bold; text-align: center; margin-top: 10px;">
-    Title of the Video Goes Here
-  </p>
 </div>
 
 
@@ -247,20 +234,11 @@ Steps in Building the Atlas: <br>
 
 
 
-## PCV effectiveness study via single‑cell analysis of pregnant women.
+## PCV effectiveness study via single‑cell analysis of infant immune responses
 ### Abstract 
 A single-cell analytics platform to track the immune responses of babies before and after receiving a pneumococcal conjugate vaccine to determine the impact of various factors, including nutritional status and seasonality, on vaccine efficacy. Vaccines have successfully reduced childhood morbidity and mortality; however, their efficacy can be influenced by host factors and extrinsic factors through unknown cellular mechanisms. They will recruit 50 newborns in a rural district north of Dhaka and collect blood and nasopharyngeal swabs before, during and after a routine vaccination series. They will extract peripheral blood mononuclear cells and use them to perform single-cell RNA sequencing to identify cell subtypes and link differential vaccine responses to factors including gestational age, nutritional status and sex.
 
-# Public Health
-## RSV Vaccine Impact Monte Carlo Simulation 
-<style>
-p {
-    text-align: justify;
-}
-</style>
-### Abstract 
-Updating
-
+<!-- # Public Health / RSV Vaccine Impact Monte Carlo Simulation — hidden until the summary is written -->
 
 <style>
 /* Slideshow container styling */

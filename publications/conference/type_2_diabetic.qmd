@@ -7,7 +7,7 @@ publication: "Journal of Advanced Biotechnology and Experimental Therapeutics"
 volume: "5"
 issue: "1"
 pages: "247-256"
-doi: "10.5455/jabet.2022.d112"
+doi: "https://doi.org/10.5455/jabet.2022.d112"
 materials: "publications/conference/type_2_diabetic.pdf"
 toc: false
 categories:
@@ -22,18 +22,14 @@ Patients with type-2 diabetes mellitus (T2DM) are known to suffer from hyperlipi
 **Keywords**: Uncontrolled, Duration, Controlled, Hyperlipidemia, Diabetes
 
 ## Results:
-### Classification of taxonomic ranks of viruses using VirusTaxo
+### Glycemic control and age distribution
 
-
-![](/files/img/publication/type_2_diabetic/1.png "(A) The score of HbA1c between controlled and uncontrolled diabetic patients, which is significant using student t-test, p<0.0001. (B) Appearance of diabetes mellitus in several age groups.")
+![](/files/img/publication/type_2_diabetic/1.png "(A) HbA1c in controlled vs. uncontrolled diabetic patients (Student's t-test, p<0.0001). (B) Appearance of diabetes mellitus across age groups.")
 <br>
 
-### Accuracy of VirusTaxo for order, family, and genus level classification in the pilot dataset.
-![](/files/img/publication/type_2_diabetic/2.png "Accuracy of VirusTaxo for order, family, and genus level classification in the pilot dataset. a) Changes of accuracies at
-different k-mers. For DNA and RNA datasets, 21 and 17 k-mer lengths provided the highest accuracy which are highlighted in gray dotted lines. b) Accuracies with different minimum frequency thresholds (MFT) at k-mer length of 21 bp and 17 bp in DNA and RNA viruses respectively. c) Accuracies of VirusTaxo for 10 rounds of testing of DNA and RNA models. For each iteration of hierarchical testing, one species genome per genus was randomly selected from the DNA and RNA datasets.")
+### Dyslipidemia and lipid profiles in controlled vs. uncontrolled patients
+![](/files/img/publication/type_2_diabetic/2.png "Frequency of hypercholesterolemia, hypertriglyceridemia, hyper LDL-cholesterolemia and hypo HDL-cholesterolemia in controlled and uncontrolled diabetic patients, and comparison of (A) cholesterol, (B) triglyceride, (C) LDL and (D) HDL levels between the two groups.")
 <br>
 
-### Benchmarking of VirusTaxo for SARS-CoV-2 genomes
-![](/files/img/publication/type_2_diabetic/3.png "Benchmarking of VirusTaxo for SARS-CoV-2 genomes includes: a) Schematic representation of hierarchical prediction of taxonomic ranks of SARS-CoV-2 genome using VirusTaxo, classifying the order, family, and genus, highlighted in red; b) Ranking by Softmax probability at genus level for the SRR10971381 assembly; c) Distribution of the fraction of genome assembled in 5793 assemblies of SARS-CoV-2 genome; d) Screenshot of the VirusTaxo web interface (https://omics-lab.com/virustaxo). (For interpretation of the references to color in this figure legend, the reader is referred to the web version of this article.)")
-
-
+### Lipid profiles by duration of diabetes
+![](/files/img/publication/type_2_diabetic/3.png "(A) Cholesterol, (B) triglyceride, (C) LDL and (D) HDL levels in patients grouped by duration of diabetes (6, 7, 8 and 9-year cut-offs). NS: not significant; *p<0.05; **p<0.01.")

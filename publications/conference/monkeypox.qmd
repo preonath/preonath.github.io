@@ -11,10 +11,9 @@ acceptance_date: "2024-11-19"
 publication_date: "2025-01-23"
 submission_id: "d89818e8-d058-4458-be49-a7df9916d775"
 doi: "https://doi.org/10.1038/s41598-024-80519-7"
-materials: "publications/journal/mpox_biomarkers.pdf"
+materials: "publications/conference/mpox.pdf"
 
 corresponding_author: "Preonath Chondrow Dev"
-contact_email: "email@example.com"
 journal:
   name: "Scientific Reports"
   publisher: "Nature Publishing Group"

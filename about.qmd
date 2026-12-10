@@ -163,7 +163,7 @@ I am a **Bioinformatician** at the [Child Health Research Foundation](https://ch
 - RNA seq data analysis and molecular dynamic simulation
 - Wet Lab: Sample preparation, and DNA extraction‑related activities
 
-**Child Health Research Foundation ** | Dhaka, Bangladesh \| (01 Aug 2022 ‑ Present)
+**Child Health Research Foundation** | Dhaka, Bangladesh \| (01 Aug 2022 ‑ Present)
 - Develop and apply bioinformatics tools to process, analyze, and interpret high throughput datasets, including bacterial genome sequencing, viral genome sequencing, and unbiased metagenomic sequencing
 - Apply biological and statistical knowledge to draw rigorous, actionable conclusions from complex data sets. Discuss findings with colleagues and supervisors
 - Collaborate with groups across the institution to support research projects
@@ -182,32 +182,30 @@ I am a **Bioinformatician** at the [Child Health Research Foundation](https://ch
 
 ## Volunteering 
 **Academic Team Member** <br> 
-[Bangladesh Mathematical Olympiad] | Dhaka, Bangladesh | (2021)
+Bangladesh Mathematical Olympiad | Dhaka, Bangladesh | (2021)
 
 Engaged in evaluating examination papers and overseeing exam hall activities to ensure a smooth conduct of the Olympiad.
 
 **Academic Team Member** <br> 
-[Bangladesh Physics Olympiad] | Dhaka, Bangladesh | (2021)
+Bangladesh Physics Olympiad | Dhaka, Bangladesh | (2021)
 
 Played a crucial role in monitoring examination procedures and providing assistance to participants throughout the event.
 
 **Academic Team Member** <br> 
-[Bangladesh Physics Olympiad] | Dhaka, Bangladesh | (2021)
+Bangladesh Physics Olympiad | Dhaka, Bangladesh | (2021)
 
 Tasked with the assessment of solutions and maintaining order among candidates during the Olympiad competitions.
 
 **Enzyme** <br> 
-Bangladesh Biology Olympiad] | Dhaka, Bangladesh | (2021)
+Bangladesh Biology Olympiad | Dhaka, Bangladesh | (2021)
 
 Assisted in the evaluation process and managed the exam hall logistics to facilitate a fair and efficient Olympiad.
 
 **Mentor** <br> 
-[Bioinformatics School] | Dhaka, Bangladesh | (2021)
+Bioinformatics School | Dhaka, Bangladesh | (2021)
 
 Provided guidance and solved various bioinformatics-related problems for the group members.
 
-
-Solve the different kinds of bioinformatics related problem of the group members
 
 
 
