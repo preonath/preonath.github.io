@@ -63,21 +63,3 @@ I am a **Bioinformatician** at the [Child Health Research Foundation](https://ch
 </a>
 </div>
 ```
-
-::: {.column-screen .band}
-<h2 class="band-title">In the lab and in the field</h2>
-:::
-
-<div class="photo-grid">
-<figure><img src="files/img/front_page/Microscopy.jpg" alt="HIVE microscopy" loading="lazy"><figcaption>HIVE microscopy</figcaption></figure>
-<figure><img src="files/img/front_page/HIVE_2.jpg" alt="HIVE team discussion" loading="lazy"><figcaption>HIVE team discussion</figcaption></figure>
-<figure><img src="files/img/front_page/HCA_1.jpeg" alt="HCA workshop with John Randell" loading="lazy"><figcaption>HCA workshop with John Randell</figcaption></figure>
-<figure><img src="files/img/front_page/HCA_2.jpeg" alt="HCA workshop with Prof. Alex K. Shalek" loading="lazy"><figcaption>HCA workshop with Prof. Alex K. Shalek</figcaption></figure>
-<figure><img src="files/img/front_page/HCA_4.jpeg" alt="HCA workshop with my team" loading="lazy"><figcaption>HCA workshop with my team</figcaption></figure>
-<figure><img src="files/img/front_page/group_presentation.jpeg" alt="Group presentation at HCA" loading="lazy"><figcaption>Group presentation at HCA</figcaption></figure>
-<figure><img src="files/img/front_page/ai_in_public_health_1.jpeg" alt="AI in Public Health workshop" loading="lazy"><figcaption>AI in Public Health workshop</figcaption></figure>
-<figure><img src="files/img/front_page/bacterial_genomics_1.jpg" alt="Teaching bacterial genomics" loading="lazy"><figcaption>Teaching bacterial genomics</figcaption></figure>
-<figure><img src="files/img/front_page/cat_2.jpeg" alt="CAT Conference, Africa" loading="lazy"><figcaption>CAT Conference, Africa</figcaption></figure>
-<figure><img src="files/img/front_page/ont_1.jpg" alt="Oxford Nanopore sequencing" loading="lazy"><figcaption>Oxford Nanopore sequencing</figcaption></figure>
-<figure><img src="files/img/front_page/culture_1.jpeg" alt="Microbes in culture" loading="lazy"><figcaption>Microbes in culture</figcaption></figure>
-</div>
