@@ -79,3 +79,16 @@ comments: false
 </div>
 ```
 :::
+
+::: {.column-screen .degree-row}
+```{=html}
+<div class="degree-inner">
+  <div class="degree-text">
+    <div class="degree-title">Secondary School Certificate (2011 - 2013)</div>
+    <p><strong>GPA: 5.00 out of 5.00</strong></p>
+    <p>Institution: Balagari High School, Dinajpur, Bangladesh<br>
+    Major: <em>Science</em></p>
+  </div>
+</div>
+```
+:::
