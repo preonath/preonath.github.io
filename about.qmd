@@ -20,6 +20,8 @@ title-block-style: none
 ::: {.intro-row}
 <div class="intro-photo">
   <img src="files/profiles/preonath_profile.jpg" alt="Preonath Chondrow Dev">
+  <a class="cv-button" href="https://drive.google.com/file/d/1m7ppyG8gMTXb38LNC15Oz4xCl_xi5L7t/view" target="_blank" rel="noopener">Curriculum Vitae</a>
+  <p class="cv-note">Access on request: click, then press “Request access”.</p>
 </div>
 
 <div class="intro-text">

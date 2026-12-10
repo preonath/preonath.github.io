@@ -5,8 +5,11 @@ comments: false
 ---
 
 ::: {.callout-note appearance="simple" icon=false}
-**My full CV is available on request.** Please email me at
-<preonath2838@gmail.com> and I will be happy to share it.
+**My full CV is available on request.** Click the button below and press
+**Request access**. I will review your request and share it with you. You can also
+email me at <preonath2838@gmail.com>.
+
+<a class="cv-button cv-button-inline" href="https://drive.google.com/file/d/1m7ppyG8gMTXb38LNC15Oz4xCl_xi5L7t/view" target="_blank" rel="noopener">Curriculum Vitae</a>
 :::
 
 ## Current position

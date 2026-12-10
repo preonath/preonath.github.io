@@ -312,3 +312,13 @@ body.has-banner:not(.scrolled) #quarto-header .quarto-color-scheme-toggle .bi::b
 
 // Academics as its own page: banner starts at the very top, under the transparent menu
 body.has-banner .page-top-banner { margin-top: calc(-1rem - 30px) !important; min-height: 340px; }
+
+// ---- "Curriculum Vitae" button under the profile photo (Atiya-style); links to a restricted Drive file
+.cv-button {
+  display: block; margin-top: 1.6rem; padding: .5rem 1rem; text-align: center;
+  background: $brown-band; color: #fff !important; text-decoration: none !important;
+  font-family: $serif; font-weight: 700; font-size: 1.05rem; border-radius: 3px;
+}
+.cv-button:hover { background: darken($brown-band, 8%); }
+.cv-button-inline { display: inline-block; margin-top: .8rem; padding: .45rem 1.6rem; }
+.cv-note { font-size: .78rem; color: $text-muted; text-align: center; margin: .45rem 0 0; }
