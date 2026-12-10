@@ -23,8 +23,13 @@ comments: false
     <p>Institution: <a href="https://www.sust.edu/">Shahjalal University of Science and Technology (SUST), Sylhet, Bangladesh</a><br>
     School of Life Sciences<br>
     Major: <em>Biochemistry and Molecular Biology</em></p>
+    <p class="degree-thesis"><strong>Thesis:</strong> <em>Development of a disease detection tool from metagenomic sequence data utilizing k‑mer frequency based algorithms: A gut microbiome study</em><br>
+    Carried out at the National Gene Bank, <a href="http://nib.gov.bd/">National Institute of Biotechnology (NIB)</a>, Dhaka</p>
   </div>
-  <img class="degree-logo" src="sust.jpg" alt="SUST logo">
+  <div class="degree-logos">
+    <img class="degree-logo" src="sust.jpg" alt="SUST logo">
+    <img class="degree-logo" src="nib.jpg" alt="NIB logo">
+  </div>
 </div>
 ```
 :::

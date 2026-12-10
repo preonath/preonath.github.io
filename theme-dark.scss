@@ -341,3 +341,8 @@ body.has-banner .page-top-banner { margin-top: calc(-1rem - 30px) !important; mi
 .degree-text li { margin-bottom: .3rem; }
 .degree-inner .degree-logo { align-self: flex-start; margin-top: .4rem; }
 
+
+.degree-logos { display: flex; flex-direction: column; gap: 1rem; align-items: center; flex: 0 0 auto; align-self: flex-start; }
+.degree-logos .degree-logo { margin-top: 0; }
+.degree-thesis { margin-top: .6rem; }
+@media (max-width: 575.98px) { .degree-logos { flex-direction: row; } }
