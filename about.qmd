@@ -6,14 +6,15 @@ image: files/profiles/preonath_profile.jpg
 title-block-style: none
 ---
 
-::: {.column-screen .hero-banner}
+::: {.column-screen .hero-banner title="Cover: 10x Genomics Visium mouse brain sagittal sections (CC BY 4.0), clustered with Scanpy"}
 ```{=html}
 <div class="hero-inner">
   <div class="hero-name" role="heading" aria-level="1">Preonath Chondrow Dev</div>
   <div class="hero-bar"></div>
   <p class="hero-sub">Research Officer and Bioinformatician</p>
+  <p class="hero-sub hero-org">Child Health Research Foundation, Bangladesh</p>
 </div>
-<p class="hero-credit">Cover: spatial transcriptomics of a mouse brain (10x Genomics Visium sagittal sections, CC BY 4.0), clustered with Scanpy</p>
+
 ```
 :::
 

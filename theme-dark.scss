@@ -322,3 +322,5 @@ body.has-banner .page-top-banner { margin-top: calc(-1rem - 30px) !important; mi
 .cv-button:hover { background: darken($brown-band, 8%); }
 .cv-button-inline { display: inline-block; margin-top: .8rem; padding: .45rem 1.6rem; }
 .cv-note { font-size: .78rem; color: $text-muted; text-align: center; margin: .45rem 0 0; }
+
+.hero-org { font-weight: 400 !important; font-style: italic; font-size: 1rem !important; margin-top: .35rem !important; opacity: .92; }
