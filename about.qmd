@@ -59,6 +59,11 @@ I am a **Bioinformatician** at the [Child Health Research Foundation](https://ch
   <em class="recent-tag">2026 · Shalek Lab</em>
   <span>From Single-Cell to Card Games with the Shalek Lab</span>
 </a>
+<a class="recent-card" href="https://www.thedailystar.net/campus/interviews/news/how-chrf-redefining-single-cell-genomics-bangladesh-3589771" target="_blank" rel="noopener">
+  <img src="files/img/front_page/daily_star_chrf_single_cell_2024.jpg" alt="CHRF single-cell genomics team (photo: The Daily Star)" loading="lazy" title="Photo: The Daily Star">
+  <em class="recent-tag">2024 · In the news</em>
+  <span>How CHRF is redefining single-cell genomics in Bangladesh (The Daily Star)</span>
+</a>
 </div>
 ```
 

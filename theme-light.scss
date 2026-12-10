@@ -340,3 +340,6 @@ body.has-banner .page-top-banner { margin-top: calc(-1rem - 30px) !important; mi
 .degree-text ul { margin: .6rem 0 0; padding-left: 1.2rem; }
 .degree-text li { margin-bottom: .3rem; }
 .degree-inner .degree-logo { align-self: flex-start; margin-top: .4rem; }
+
+// Five cards fit in one row on wide screens
+@media (min-width: 1100px) { .recent-grid { grid-template-columns: repeat(5, minmax(0, 1fr)) !important; gap: 1.2rem; } }
