@@ -462,3 +462,14 @@ body.has-banner .hero-banner, body.has-banner .photo-banner { min-height: min(68
   background: transparent; color: $brown-text; font-family: $serif; font-style: italic; font-size: .88rem; cursor: pointer;
 }
 .show-more:hover { background: $brown-text; color: $body-bg; }
+
+// Covers show the WHOLE photo (no crop, no zoom); a blurred copy fills the empty sides
+.cover-slide { animation: none !important; background: #000 !important; }
+.cs-bg, .cs-fg { position: absolute; inset: 0; background-repeat: no-repeat; background-position: center; }
+.cs-fg { background-size: contain; }
+.cs-bg {
+  background-size: cover; filter: blur(28px) brightness(.55) saturate(1.1); transform: scale(1.15);
+  animation: cover-bg-drift 24s ease-in-out infinite alternate;
+}
+@keyframes cover-bg-drift { from { background-position: 40% 50%; } to { background-position: 60% 50%; } }
+@media (prefers-reduced-motion: reduce) { .cs-bg { animation: none; } }

@@ -84,15 +84,24 @@
     wrap.className = "cover-slides";
     wrap.setAttribute("aria-hidden", "true");
     list.forEach(function (s, i) {
+      // whole photo, never cropped (fg), over a blurred copy of itself that fills the sides (bg)
       var d = document.createElement("div");
       d.className = "cover-slide" + (i === 0 ? " on" : "");
-      d.style.backgroundPosition = s[1] || "center";
-      if (s[2]) d.style.backgroundSize = s[2];
-      d.style.animationDelay = (-i * 4) + "s"; // each photo drifts in a different phase
+      var bg = document.createElement("div"), fg = document.createElement("div");
+      bg.className = "cs-bg"; fg.className = "cs-fg";
+      if (s[2] === "contain") bg.style.display = "none"; // brain map already sits on black
+      bg.style.animationDelay = (-i * 4) + "s";
+      d.appendChild(bg); d.appendChild(fg);
+      d._layers = [bg, fg];
       d._src = s[0];
       wrap.appendChild(d); slides.push(d);
     });
-    var load = function (d) { if (d && !d._loaded) { d.style.backgroundImage = 'url("' + d._src + '")'; d._loaded = true; } };
+    var load = function (d) {
+      if (d && !d._loaded) {
+        d._layers.forEach(function (l) { l.style.backgroundImage = 'url("' + d._src + '")'; });
+        d._loaded = true;
+      }
+    };
     load(slides[0]); load(slides[1]); // only the next photo is fetched ahead of time
     b.insertBefore(wrap, b.firstChild);
     b.classList.add("has-slides");
