@@ -66,16 +66,16 @@ website:
         file: index.qmd
       - text: "Academics"
         file: academics.qmd
+      - text: "Experience"
+        file: experience.qmd
       - text: "Research"
         file: research.qmd
       - text: "Publications"
         file: publications.qmd
-      - text: "Experience"
-        file: experience.qmd
-      - text: "Teaching"
-        file: teaching.qmd
       - text: "Conference"
         file: conference.qmd
+      - text: "Teaching"
+        file: teaching.qmd
       - text: "Training"
         file: training.qmd
       - text: "More"
