@@ -358,3 +358,9 @@ body.has-banner .page-top-banner { margin-top: calc(-1rem - 30px) !important; mi
 // "More" dropdown in the navbar
 .navbar .dropdown-menu { font-family: $font-family-sans-serif; border-radius: 0; border: 1px solid rgba(0,0,0,.1); min-width: 11rem; }
 .navbar .dropdown-item:hover, .navbar .dropdown-item:focus { background: $band-bg; color: $brown-text; }
+
+// Same cover height on every page as the homepage
+body.has-banner .hero-banner, body.has-banner .photo-banner { min-height: 520px !important; }
+@media (max-width: 575.98px) {
+  body.has-banner .hero-banner, body.has-banner .photo-banner { min-height: 360px !important; }
+}
