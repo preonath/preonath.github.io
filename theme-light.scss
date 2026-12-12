@@ -425,9 +425,9 @@ body.has-banner .hero-banner, body.has-banner .photo-banner { min-height: 520px 
 }
 .hero-banner::before, .photo-banner::before { z-index: -1; }
 @keyframes cover-drift {
-  0%   { transform: scale(1.02) translate(0, 0); }
-  50%  { transform: scale(1.10) translate(-1.5%, -1%); }
-  100% { transform: scale(1.16) translate(1.5%, 1%); }
+  0%   { transform: scale(1.00) translate(0, 0); }
+  50%  { transform: scale(1.03) translate(-.6%, -.4%); }
+  100% { transform: scale(1.06) translate(.6%, .4%); }
 }
 @media (prefers-reduced-motion: reduce) {
   .hero-banner::after, .photo-banner::after { animation: none; }
@@ -443,3 +443,9 @@ body.has-banner .hero-banner, body.has-banner .photo-banner { min-height: 520px 
 .cover-slide.on { opacity: 1; }
 .has-slides::after { display: none !important; }
 @media (prefers-reduced-motion: reduce) { .cover-slide { animation: none; transition: none; } }
+
+// Taller covers (all pages, same height as the homepage)
+body.has-banner .hero-banner, body.has-banner .photo-banner { min-height: min(680px, 86vh) !important; }
+@media (max-width: 767.98px) {
+  body.has-banner .hero-banner, body.has-banner .photo-banner { min-height: 440px !important; }
+}
