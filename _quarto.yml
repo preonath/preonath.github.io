@@ -111,6 +111,7 @@ format:
           })();
         </script>
         <script src="/files/js/cover-slides.js"></script>
+        <script src="/files/js/show-more.js"></script>
     page-layout: full
     toc: false
     code-link: true

@@ -29,10 +29,6 @@ listing:
 ```
 :::
 
-```{=html}
-<nav class="jump-links"><a href="#journal-articles">Journal Articles</a><a href="#preprints-band">Preprints</a></nav>
-```
-
 ::: {.column-screen .band #journal-articles}
 <h2 class="band-title">Journal Articles</h2>
 :::

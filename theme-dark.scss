@@ -449,3 +449,16 @@ body.has-banner .hero-banner, body.has-banner .photo-banner { min-height: min(68
 @media (max-width: 767.98px) {
   body.has-banner .hero-banner, body.has-banner .photo-banner { min-height: 440px !important; }
 }
+
+// Research: collapsible project descriptions (files/js/show-more.js)
+.proj-abstract.collapsed { max-height: 8.6em; overflow: hidden; position: relative; }
+.proj-abstract.collapsed::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3.2em;
+  background: linear-gradient(to bottom, rgba($body-bg, 0), $body-bg);
+}
+.proj-row.alt .proj-abstract.collapsed::after { background: linear-gradient(to bottom, rgba($band-bg, 0), $band-bg); }
+.show-more {
+  margin: .5rem 0 .6rem; padding: .25rem .9rem; border: 1px solid $brown-text; border-radius: 999px;
+  background: transparent; color: $brown-text; font-family: $serif; font-style: italic; font-size: .88rem; cursor: pointer;
+}
+.show-more:hover { background: $brown-text; color: $body-bg; }
