@@ -354,3 +354,7 @@ body.has-banner .page-top-banner { margin-top: calc(-1rem - 30px) !important; mi
 .hero-org a, .hero-org a:hover { color: inherit !important; text-decoration: none !important; }
 .recent-card-shalek .recent-tag { white-space: nowrap; font-size: .68rem; letter-spacing: .02em; }
 @media (max-width: 767.98px) { .recent-card-shalek .recent-tag, .recent-card-poster .recent-tag { white-space: normal; } }
+
+// "More" dropdown in the navbar
+.navbar .dropdown-menu { font-family: $font-family-sans-serif; border-radius: 0; border: 1px solid rgba(0,0,0,.1); min-width: 11rem; }
+.navbar .dropdown-item:hover, .navbar .dropdown-item:focus { background: $band-bg; color: $brown-text; }

@@ -64,24 +64,26 @@ website:
     right:
       - text: "Home"
         file: index.qmd
-      - text: "Academics"
-        file: academics.qmd
-      - text: "Experience"
-        file: experience.qmd
       - text: "Research"
         file: research.qmd
       - text: "Publications"
         file: publications.qmd
-      - text: "Conference"
-        href: conference.qmd
-      - text: "Training"
-        href: training.qmd
+      - text: "Experience"
+        file: experience.qmd
+      - text: "Academics"
+        file: academics.qmd
       - text: "Teaching"
         file: teaching.qmd
-      - text: "Skills"
-        file: skill.qmd
-      - text: "Achievements"
-        file: achievements.qmd
+      - text: "Conference"
+        file: conference.qmd
+      - text: "Training"
+        file: training.qmd
+      - text: "More"
+        menu:
+          - text: "Skills"
+            file: skill.qmd
+          - text: "Achievements"
+            file: achievements.qmd
 
 format:
   html:
