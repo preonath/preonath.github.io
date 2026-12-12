@@ -2,12 +2,12 @@
   {
     "listing": "/training.html",
     "items": [
-      "/training/Advanced_Bioinformatics_Training_Sanger_Institute/index.html",
-      "/training/NIB WorkShop/index.html",
       "/training/HCA_Single_Cell_Omics_in_person_Computational_and_Experimental_Design_Workshop/index.html",
       "/training/Industrial_training/index.html",
       "/training/Nasal Swab Dissociation Livestream/index.html",
-      "/training/Serocalculator_Workshop/index.html"
+      "/training/Serocalculator_Workshop/index.html",
+      "/training/Advanced_Bioinformatics_Training_Sanger_Institute/index.html",
+      "/training/NIB WorkShop/index.html"
     ]
   },
   {
@@ -32,12 +32,12 @@
   {
     "listing": "/conference.html",
     "items": [
-      "/conferences/single_cell_atlas_RSV_and_SARS_CoV_2/index.html",
-      "/conferences/single_cell_atlas/index.html",
-      "/conferences/Paratyphi_B/index.html",
       "/conferences/CZI_NP_Swab_single_cell/index.html",
       "/conferences/PCV_single_cell/index.html",
-      "/conferences/Paratyphi_A/index.html"
+      "/conferences/single_cell_atlas_RSV_and_SARS_CoV_2/index.html",
+      "/conferences/single_cell_atlas/index.html",
+      "/conferences/Paratyphi_A/index.html",
+      "/conferences/Paratyphi_B/index.html"
     ]
   },
   {
@@ -47,10 +47,10 @@
   {
     "listing": "/teaching.html",
     "items": [
-      "/teaching/AI_in_Public_Health/index.html",
+      "/teaching/Single_cell_RN_Sequencing_Analysis_Workshop/index.html",
       "/teaching/Bacterial_Genomics_&_Antimicrobial_Resistance_Workshop/index.html",
-      "/teaching/Bioinformatics_for_Biotechnology_Research/index.html",
-      "/teaching/Single_cell_RN_Sequencing_Analysis_Workshop/index.html"
+      "/teaching/AI_in_Public_Health/index.html",
+      "/teaching/Bioinformatics_for_Biotechnology_Research/index.html"
     ]
   }
 ]

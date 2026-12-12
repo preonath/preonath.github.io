@@ -8,7 +8,7 @@
 
 <meta name="description" content="Personal Website for Preonath Chondrow Dev (Bioinformatician, Data Analyst)">
 
-<title>Training | Preonath – Preonath Chondrow Dev</title>
+<title>Training | Preonath Chondrow Dev – Preonath Chondrow Dev</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -47,9 +47,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-de63f62b328812d8e578a4d74e282472.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-e30126c7ac5b8400cf4e419cf7368150.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-0655fd3300b0dc9865e7b8095fea1114.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-e30126c7ac5b8400cf4e419cf7368150.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-5c5a8aa2e0f1678db9a32b11e0599e20.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-27ad6a5c9609f47b91345d2decf2d112.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-5c5a8aa2e0f1678db9a32b11e0599e20.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -80,20 +80,20 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    const listingTargetEl = window.document.querySelector('#listing-items .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-date','listing-title','listing-author','listing-image','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-project','listing-execute','listing-description-meta','listing-engine','listing-website','listing-format','listing-engines','listing-_quarto-vars','listing-language','listing-title','listing-description','listing-date','listing-image','listing-path','listing-outputHref','listing-date-modified','listing-author','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description","listing-categories"],
+      searchColumns: ["listing-project","listing-execute","listing-description-meta","listing-engine","listing-website","listing-format","listing-engines","listing-_quarto-vars","listing-language","listing-title","listing-description","listing-date","listing-image","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+    window['quarto-listings']['listing-items'] = new List('listing-items', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -141,11 +141,13 @@ window.Quarto = {
 };
 </script>
 
-<meta property="og:title" content="Training | Preonath">
-<meta property="og:image" content="https://preonath.github.io/training/Advanced_Bioinformatics_Training_Sanger_Institute/Workshop_India.jpeg">
+<meta property="og:title" content="Training | Preonath Chondrow Dev">
+<meta property="og:image" content="https://preonath.github.io/training/HCA_Single_Cell_Omics_in_person_Computational_and_Experimental_Design_Workshop/HSCOpCEDW.jpg">
 <meta property="og:site_name" content="Preonath Chondrow Dev">
-<meta name="twitter:title" content="Training | Preonath">
-<meta name="twitter:image" content="https://preonath.github.io/training/Advanced_Bioinformatics_Training_Sanger_Institute/Workshop_India.jpeg">
+<meta property="og:image:alt" content="HCA Thailand 2024 Workshop">
+<meta name="twitter:title" content="Training | Preonath Chondrow Dev">
+<meta name="twitter:image" content="https://preonath.github.io/training/HCA_Single_Cell_Omics_in_person_Computational_and_Experimental_Design_Workshop/HSCOpCEDW.jpg">
+<meta name="twitter:image:alt" content="HCA Thailand 2024 Workshop">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -387,169 +389,115 @@ window.Quarto = {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(6)</span></div></div></div>
+    
 <!-- main -->
-<main class="content column-page-left" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+<main class="content page-columns page-full column-body" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
 
 
 
 
 
+<div class="column-screen photo-banner training-banner page-top-banner">
+<div class="photo-banner-inner">
+  <div class="photo-banner-title" role="heading" aria-level="1">Training</div>
+  <div class="hero-bar"></div>
+</div>
+</div>
+<div id="listing-items" class="column-screen quarto-listing quarto-listing-container-custom">
+<div class="event-rows list">
 
-
-
-
-<div class="quarto-listing quarto-listing-container-default" id="listing-listing">
-<div class="listing-actions-group">
-   <div class="input-group input-group-sm quarto-listing-sort">
-    <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
-    <select id="listing-listing-sort" class="form-select" aria-label="Order By" onchange="window['quarto-listings']['listing-listing'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
-      <option value="" disabled="" selected="" hidden="">Order By</option>
-      <option value="index" data-direction="asc">Default</option>
-      <option value="listing-title" data-direction="asc">
-        Title
-      </option>
-      <option value="listing-date-sort" data-direction="asc">
-        Date - Oldest
-      </option>
-      <option value="listing-date-sort" data-direction="desc">
-        Date - Newest
-      </option>
-      <option value="listing-author" data-direction="asc">
-        Author
-      </option>
-    </select>
-  </div>
-    <div class="input-group input-group-sm quarto-listing-filter">
-      <span class="input-group-text"><i class="bi bi-search"></i></span>
-      <input type="text" class="search form-control" placeholder="Filter">
+  <div data-index="0" data-listing-file-modified-sort="1796806535611" data-listing-reading-time-sort="9" data-listing-word-count-sort="1619" class="event-row">
+    <div class="event-inner">
+      
+      <a class="event-media" href="./training/HCA_Single_Cell_Omics_in_person_Computational_and_Experimental_Design_Workshop/index.html"><img src="./training/HCA_Single_Cell_Omics_in_person_Computational_and_Experimental_Design_Workshop/HSCOpCEDW.jpg" alt="HCA Thailand 2024 Workshop" loading="lazy"></a>
+      
+      <div class="event-text">
+        
+        <a class="event-title" href="./training/HCA_Single_Cell_Omics_in_person_Computational_and_Experimental_Design_Workshop/index.html">HCA Thailand 2024 Workshop</a>
+        <p class="event-desc">Computational and Experimental Design Workshop</p>
+        <p class="pub-links"><a href="./training/HCA_Single_Cell_Omics_in_person_Computational_and_Experimental_Design_Workshop/index.html">Read more</a></p>
+      </div>
     </div>
-</div>
-<div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-listing-date-sort="1676138400000" data-listing-file-modified-sort="1796806535604" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1499">
-<div class="thumbnail"><a href="./training/Advanced_Bioinformatics_Training_Sanger_Institute/index.html" class="no-external">
+  </div>
 
-<img loading="lazy" src="./training/Advanced_Bioinformatics_Training_Sanger_Institute/Workshop_India.jpeg" class="thumbnail-image">
+  <div data-index="1" data-listing-file-modified-sort="1796806535614" data-listing-reading-time-sort="4" data-listing-word-count-sort="629" class="event-row alt">
+    <div class="event-inner">
+      
+      <a class="event-media" href="./training/Industrial_training/index.html"><img src="./training/Industrial_training/IdT.jpg" alt="Industrial Training (Academic)" loading="lazy"></a>
+      
+      <div class="event-text">
+        
+        <a class="event-title" href="./training/Industrial_training/index.html">Industrial Training (Academic)</a>
+        <p class="event-desc">Bangladesh Council of Scientific and Industrial Research (BCSIR), National Forensic DNA Profiling Laboratory ( NFDPL), Delta Pharma Ltd.</p>
+        <p class="pub-links"><a href="./training/Industrial_training/index.html">Read more</a></p>
+      </div>
+    </div>
+  </div>
 
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./training/Advanced_Bioinformatics_Training_Sanger_Institute/index.html" class="no-external">Advanced Bioinformatics Training</a>
-</h3>
-<div class="delink listing-description"><a href="./training/Advanced_Bioinformatics_Training_Sanger_Institute/index.html" class="no-external">
-<p>Wellcome Sanger Institute</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./training/Advanced_Bioinformatics_Training_Sanger_Institute/index.html" class="no-external">
-<div class="listing-date">
-Feb 12, 2023
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="1" data-listing-date-sort="1665770400000" data-listing-file-modified-sort="1796806535615" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="901">
-<div class="thumbnail"><a href="./training/NIB WorkShop/index.html" class="no-external">
+  <div data-index="2" data-listing-file-modified-sort="1796806535616" data-listing-reading-time-sort="11" data-listing-word-count-sort="2157" class="event-row">
+    <div class="event-inner">
+      
+      <a class="event-media" href="./training/Nasal Swab Dissociation Livestream/index.html"><img src="./training/Nasal Swab Dissociation Livestream/NSCI_32.jpg" alt="Nasal Swab Cell Isolation, scRNA Sequencing and Analysis" loading="lazy"></a>
+      
+      <div class="event-text">
+        
+        <a class="event-title" href="./training/Nasal Swab Dissociation Livestream/index.html">Nasal Swab Cell Isolation, scRNA Sequencing and Analysis</a>
+        <p class="event-desc">Ordovas-Montanes Lab, Boston Children's Hospital</p>
+        <p class="pub-links"><a href="./training/Nasal Swab Dissociation Livestream/index.html">Read more</a></p>
+      </div>
+    </div>
+  </div>
 
-<img loading="lazy" src="./training/NIB WorkShop/AdNGS_3.jpeg" class="thumbnail-image">
+  <div data-index="3" data-listing-file-modified-sort="1796806535617" data-listing-reading-time-sort="8" data-listing-word-count-sort="1478" class="event-row alt">
+    <div class="event-inner">
+      
+      <a class="event-media" href="./training/Serocalculator_Workshop/index.html"><img src="./training/Serocalculator_Workshop/SCW.jpeg" alt="SeroCalculator Workshop" loading="lazy"></a>
+      
+      <div class="event-text">
+        
+        <a class="event-title" href="./training/Serocalculator_Workshop/index.html">SeroCalculator Workshop</a>
+        <p class="event-desc">University of California, Davis; Sabin Vaccine Institute</p>
+        <p class="pub-links"><a href="./training/Serocalculator_Workshop/index.html">Read more</a></p>
+      </div>
+    </div>
+  </div>
 
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./training/NIB WorkShop/index.html" class="no-external">Advanced Next Generation Sequencing and Analysis</a>
-</h3>
-<div class="delink listing-description"><a href="./training/NIB WorkShop/index.html" class="no-external">
-<p>Ministry of Science and Technology, Bangladesh</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./training/NIB WorkShop/index.html" class="no-external">
-<div class="listing-date">
-Oct 15, 2022
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="2" data-listing-file-modified-sort="1796806535611" data-listing-reading-time-sort="9" data-listing-word-count-sort="1619">
-<div class="thumbnail"><a href="./training/HCA_Single_Cell_Omics_in_person_Computational_and_Experimental_Design_Workshop/index.html" class="no-external">
+  <div data-index="4" data-listing-date-sort="1676138400000" data-listing-file-modified-sort="1796806535604" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1499" class="event-row">
+    <div class="event-inner">
+      
+      <a class="event-media" href="./training/Advanced_Bioinformatics_Training_Sanger_Institute/index.html"><img src="./training/Advanced_Bioinformatics_Training_Sanger_Institute/Workshop_India.jpeg" alt="Advanced Bioinformatics Training" loading="lazy"></a>
+      
+      <div class="event-text">
+        <p class="event-date">February 2023</p>
+        <a class="event-title" href="./training/Advanced_Bioinformatics_Training_Sanger_Institute/index.html">Advanced Bioinformatics Training</a>
+        <p class="event-desc">Wellcome Sanger Institute</p>
+        <p class="pub-links"><a href="./training/Advanced_Bioinformatics_Training_Sanger_Institute/index.html">Read more</a></p>
+      </div>
+    </div>
+  </div>
 
-<img loading="lazy" src="./training/HCA_Single_Cell_Omics_in_person_Computational_and_Experimental_Design_Workshop/HSCOpCEDW.jpg" class="thumbnail-image">
+  <div data-index="5" data-listing-date-sort="1665770400000" data-listing-file-modified-sort="1796806535615" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="901" class="event-row alt">
+    <div class="event-inner">
+      
+      <a class="event-media" href="./training/NIB WorkShop/index.html"><img src="./training/NIB WorkShop/AdNGS_3.jpeg" alt="Advanced Next Generation Sequencing and Analysis" loading="lazy"></a>
+      
+      <div class="event-text">
+        <p class="event-date">October 2022</p>
+        <a class="event-title" href="./training/NIB WorkShop/index.html">Advanced Next Generation Sequencing and Analysis</a>
+        <p class="event-desc">Ministry of Science and Technology, Bangladesh</p>
+        <p class="pub-links"><a href="./training/NIB WorkShop/index.html">Read more</a></p>
+      </div>
+    </div>
+  </div>
 
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./training/HCA_Single_Cell_Omics_in_person_Computational_and_Experimental_Design_Workshop/index.html" class="no-external">HCA Thailand 2024 Workshop</a>
-</h3>
-<div class="delink listing-description"><a href="./training/HCA_Single_Cell_Omics_in_person_Computational_and_Experimental_Design_Workshop/index.html" class="no-external">
-<p>Computational and Experimental Design Workshop</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./training/HCA_Single_Cell_Omics_in_person_Computational_and_Experimental_Design_Workshop/index.html" class="no-external">
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="3" data-listing-file-modified-sort="1796806535614" data-listing-reading-time-sort="4" data-listing-word-count-sort="629">
-<div class="thumbnail"><a href="./training/Industrial_training/index.html" class="no-external">
-
-<img loading="lazy" src="./training/Industrial_training/IdT.jpg" class="thumbnail-image">
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./training/Industrial_training/index.html" class="no-external">Industrial Training (Academic)</a>
-</h3>
-<div class="delink listing-description"><a href="./training/Industrial_training/index.html" class="no-external">
-<p>Bangladesh Council of Scientific and Industrial Research (BCSIR), National Forensic DNA Profiling Laboratory ( NFDPL), Delta Pharma Ltd.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./training/Industrial_training/index.html" class="no-external">
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="4" data-listing-file-modified-sort="1796806535616" data-listing-reading-time-sort="11" data-listing-word-count-sort="2157">
-<div class="thumbnail"><a href="./training/Nasal Swab Dissociation Livestream/index.html" class="no-external">
-
-<img loading="lazy" src="./training/Nasal Swab Dissociation Livestream/NSCI_32.jpg" class="thumbnail-image">
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./training/Nasal Swab Dissociation Livestream/index.html" class="no-external">Nasal Swab Cell Isolation, scRNA Sequencing and Analysis</a>
-</h3>
-<div class="delink listing-description"><a href="./training/Nasal Swab Dissociation Livestream/index.html" class="no-external">
-<p>Ordovas-Montanes Lab, Boston Children’s Hospital</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./training/Nasal Swab Dissociation Livestream/index.html" class="no-external">
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="5" data-listing-file-modified-sort="1796806535617" data-listing-reading-time-sort="8" data-listing-word-count-sort="1478">
-<div class="thumbnail"><a href="./training/Serocalculator_Workshop/index.html" class="no-external">
-
-<img loading="lazy" src="./training/Serocalculator_Workshop/SCW.jpeg" class="thumbnail-image">
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./training/Serocalculator_Workshop/index.html" class="no-external">SeroCalculator Workshop</a>
-</h3>
-<div class="delink listing-description"><a href="./training/Serocalculator_Workshop/index.html" class="no-external">
-<p>University of California, Davis; Sabin Vaccine Institute</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./training/Serocalculator_Workshop/index.html" class="no-external">
-</a>
-</div>
-</div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
-</div></main> <!-- /main -->
+</div>
+
+
+
+
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right

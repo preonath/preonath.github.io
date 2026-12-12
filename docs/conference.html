@@ -8,7 +8,7 @@
 
 <meta name="description" content="Personal Website for Preonath Chondrow Dev (Bioinformatician, Data Analyst)">
 
-<title>Conferences | Preonath – Preonath Chondrow Dev</title>
+<title>Conference | Preonath Chondrow Dev – Preonath Chondrow Dev</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -47,9 +47,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-de63f62b328812d8e578a4d74e282472.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-e30126c7ac5b8400cf4e419cf7368150.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-0655fd3300b0dc9865e7b8095fea1114.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-e30126c7ac5b8400cf4e419cf7368150.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-5c5a8aa2e0f1678db9a32b11e0599e20.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-27ad6a5c9609f47b91345d2decf2d112.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-5c5a8aa2e0f1678db9a32b11e0599e20.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -80,20 +80,20 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    const listingTargetEl = window.document.querySelector('#listing-items .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-date','listing-title','listing-author','listing-image','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-project','listing-execute','listing-description-meta','listing-engine','listing-website','listing-format','listing-engines','listing-_quarto-vars','listing-language','listing-title','listing-description','listing-date','listing-image','listing-path','listing-outputHref','listing-date-modified','listing-author','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description","listing-categories"],
+      searchColumns: ["listing-project","listing-execute","listing-description-meta","listing-engine","listing-website","listing-format","listing-engines","listing-_quarto-vars","listing-language","listing-title","listing-description","listing-date","listing-image","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+    window['quarto-listings']['listing-items'] = new List('listing-items', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -141,11 +141,13 @@ window.Quarto = {
 };
 </script>
 
-<meta property="og:title" content="Conferences | Preonath">
-<meta property="og:image" content="https://preonath.github.io/conferences/single_cell_atlas_RSV_and_SARS_CoV_2/HCA_2025_13.jpeg">
+<meta property="og:title" content="Conference | Preonath Chondrow Dev">
+<meta property="og:image" content="https://preonath.github.io/conferences/CZI_NP_Swab_single_cell/HCA_2025_5.jpg">
 <meta property="og:site_name" content="Preonath Chondrow Dev">
-<meta name="twitter:title" content="Conferences | Preonath">
-<meta name="twitter:image" content="https://preonath.github.io/conferences/single_cell_atlas_RSV_and_SARS_CoV_2/HCA_2025_13.jpeg">
+<meta property="og:image:alt" content="Harnessing single cell genomics to understand pathophysiology of RSV infection in the nasal mucosa of children">
+<meta name="twitter:title" content="Conference | Preonath Chondrow Dev">
+<meta name="twitter:image" content="https://preonath.github.io/conferences/CZI_NP_Swab_single_cell/HCA_2025_5.jpg">
+<meta name="twitter:image:alt" content="Harnessing single cell genomics to understand pathophysiology of RSV infection in the nasal mucosa of children">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -387,156 +389,115 @@ window.Quarto = {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(6)</span></div></div></div>
+    
 <!-- main -->
-<main class="content column-page-left" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+<main class="content page-columns page-full column-body" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
 
 
 
 
 
+<div class="column-screen photo-banner conference-banner page-top-banner">
+<div class="photo-banner-inner">
+  <div class="photo-banner-title" role="heading" aria-level="1">Conference</div>
+  <div class="hero-bar"></div>
+</div>
+</div>
+<div id="listing-items" class="column-screen quarto-listing quarto-listing-container-custom">
+<div class="event-rows list">
 
+  <div data-index="0" data-listing-date-sort="1749405600000" data-listing-file-modified-sort="1796806532958" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="978" class="event-row">
+    <div class="event-inner">
+      
+      <a class="event-media" href="./conferences/CZI_NP_Swab_single_cell/index.html"><img src="./conferences/CZI_NP_Swab_single_cell/HCA_2025_5.jpg" alt="Harnessing single cell genomics to understand pathophysiology of RSV infection in the nasal mucosa of children" loading="lazy"></a>
+      
+      <div class="event-text">
+        <p class="event-date">June 2025</p>
+        <a class="event-title" href="./conferences/CZI_NP_Swab_single_cell/index.html">Harnessing single cell genomics to understand pathophysiology of RSV infection in the nasal mucosa of children</a>
+        <p class="event-desc">2025 Human Cell Atlas General Meeting, Singapore</p>
+        <p class="pub-links"><a href="./conferences/CZI_NP_Swab_single_cell/index.html">Read more</a></p>
+      </div>
+    </div>
+  </div>
 
+  <div data-index="1" data-listing-date-sort="1749405600000" data-listing-file-modified-sort="1796806532962" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="940" class="event-row alt">
+    <div class="event-inner">
+      
+      <a class="event-media" href="./conferences/PCV_single_cell/index.html"><img src="./conferences/PCV_single_cell/HCA_2025_11.jpeg" alt="Impact of PCV‑10 vaccination on the immune cell population of pre‑term infants in rural Bangladesh." loading="lazy"></a>
+      
+      <div class="event-text">
+        <p class="event-date">June 2025</p>
+        <a class="event-title" href="./conferences/PCV_single_cell/index.html">Impact of PCV‑10 vaccination on the immune cell population of pre‑term infants in rural Bangladesh.</a>
+        <p class="event-desc">2025 Human Cell Atlas General Meeting, Singapore.</p>
+        <p class="pub-links"><a href="./conferences/PCV_single_cell/index.html">Read more</a></p>
+      </div>
+    </div>
+  </div>
 
+  <div data-index="2" data-listing-date-sort="1749405600000" data-listing-file-modified-sort="1796806532965" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="972" class="event-row">
+    <div class="event-inner">
+      
+      <a class="event-media" href="./conferences/single_cell_atlas_RSV_and_SARS_CoV_2/index.html"><img src="./conferences/single_cell_atlas_RSV_and_SARS_CoV_2/HCA_2025_13.jpeg" alt="Building a single‑cell atlas of the nasopharyngeal mucosa to investigate RSV and SARS‑CoV‑2 infection" loading="lazy"></a>
+      
+      <div class="event-text">
+        <p class="event-date">June 2025</p>
+        <a class="event-title" href="./conferences/single_cell_atlas_RSV_and_SARS_CoV_2/index.html">Building a single‑cell atlas of the nasopharyngeal mucosa to investigate RSV and SARS‑CoV‑2 infection</a>
+        <p class="event-desc">2025 Human Cell Atlas General Meeting, Singapore.</p>
+        <p class="pub-links"><a href="./conferences/single_cell_atlas_RSV_and_SARS_CoV_2/index.html">Read more</a></p>
+      </div>
+    </div>
+  </div>
 
-<div class="quarto-listing quarto-listing-container-default" id="listing-listing">
-<div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-listing-date-sort="1749405600000" data-listing-file-modified-sort="1796806532965" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="972">
-<div class="thumbnail"><a href="./conferences/single_cell_atlas_RSV_and_SARS_CoV_2/index.html" class="no-external">
+  <div data-index="3" data-listing-date-sort="1719165600000" data-listing-file-modified-sort="1796806532963" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1098" class="event-row alt">
+    <div class="event-inner">
+      
+      <a class="event-media" href="./conferences/single_cell_atlas/index.html"><img src="./conferences/single_cell_atlas/hca.jpeg" alt="Building a single‑cell atlas of the nasopharyngeal mucosa to investigate SARS‑CoV‑2 infection" loading="lazy"></a>
+      
+      <div class="event-text">
+        <p class="event-date">June 2024</p>
+        <a class="event-title" href="./conferences/single_cell_atlas/index.html">Building a single‑cell atlas of the nasopharyngeal mucosa to investigate SARS‑CoV‑2 infection</a>
+        <p class="event-desc">2024 HCA Single‑Cell Omics in‑person Computational and Experimental Design Workshop</p>
+        <p class="pub-links"><a href="./conferences/single_cell_atlas/index.html">Read more</a></p>
+      </div>
+    </div>
+  </div>
 
-<img loading="lazy" src="./conferences/single_cell_atlas_RSV_and_SARS_CoV_2/HCA_2025_13.jpeg" class="thumbnail-image">
+  <div data-index="4" data-listing-date-sort="1701712800000" data-listing-file-modified-sort="1796806532963" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1209" class="event-row">
+    <div class="event-inner">
+      
+      <a class="event-media" href="./conferences/Paratyphi_A/index.html"><img src="./conferences/Paratyphi_A/cat.jpeg" alt="Paratype v1.1: Recent Updates to the Genotyping Tool for Paratyphoid Fever Surveillance" loading="lazy"></a>
+      
+      <div class="event-text">
+        <p class="event-date">December 2023</p>
+        <a class="event-title" href="./conferences/Paratyphi_A/index.html">Paratype v1.1: Recent Updates to the Genotyping Tool for Paratyphoid Fever Surveillance</a>
+        <p class="event-desc">13th International Conference on Typhoid and Other Invasive Salmonelloses</p>
+        <p class="pub-links"><a href="./conferences/Paratyphi_A/index.html">Read more</a></p>
+      </div>
+    </div>
+  </div>
 
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./conferences/single_cell_atlas_RSV_and_SARS_CoV_2/index.html" class="no-external">Building a single‑cell atlas of the nasopharyngeal mucosa to investigate RSV and SARS‑CoV‑2 infection</a>
-</h3>
-<div class="delink listing-description"><a href="./conferences/single_cell_atlas_RSV_and_SARS_CoV_2/index.html" class="no-external">
-<p>2025 Human Cell Atlas General Meeting, Singapore.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./conferences/single_cell_atlas_RSV_and_SARS_CoV_2/index.html" class="no-external">
-<div class="listing-date">
-Jun 9, 2025
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="1" data-listing-date-sort="1719165600000" data-listing-file-modified-sort="1796806532963" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1098">
-<div class="thumbnail"><a href="./conferences/single_cell_atlas/index.html" class="no-external">
+  <div data-index="5" data-listing-date-sort="1701712800000" data-listing-file-modified-sort="1796806532963" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1195" class="event-row alt">
+    <div class="event-inner">
+      
+      <a class="event-media" href="./conferences/Paratyphi_B/index.html"><img src="./conferences/Paratyphi_B/cat.jpeg" alt="Genomic Epidemiology of Salmonella Paratyphi B Isolates from Bangladesh" loading="lazy"></a>
+      
+      <div class="event-text">
+        <p class="event-date">December 2023</p>
+        <a class="event-title" href="./conferences/Paratyphi_B/index.html">Genomic Epidemiology of Salmonella Paratyphi B Isolates from Bangladesh</a>
+        <p class="event-desc">13th International Conference on Typhoid and Other Invasive Salmonelloses</p>
+        <p class="pub-links"><a href="./conferences/Paratyphi_B/index.html">Read more</a></p>
+      </div>
+    </div>
+  </div>
 
-<img loading="lazy" src="./conferences/single_cell_atlas/hca.jpeg" class="thumbnail-image">
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./conferences/single_cell_atlas/index.html" class="no-external">Building a single‑cell atlas of the nasopharyngeal mucosa to investigate SARS‑CoV‑2 infection</a>
-</h3>
-<div class="delink listing-description"><a href="./conferences/single_cell_atlas/index.html" class="no-external">
-<p>2024 HCA Single‑Cell Omics in‑person Computational and Experimental Design Workshop</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./conferences/single_cell_atlas/index.html" class="no-external">
-<div class="listing-date">
-Jun 24, 2024
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="2" data-listing-date-sort="1701712800000" data-listing-file-modified-sort="1796806532963" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1195">
-<div class="thumbnail"><a href="./conferences/Paratyphi_B/index.html" class="no-external">
-
-<img loading="lazy" src="./conferences/Paratyphi_B/cat.jpeg" class="thumbnail-image">
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./conferences/Paratyphi_B/index.html" class="no-external">Genomic Epidemiology of Salmonella Paratyphi B Isolates from Bangladesh</a>
-</h3>
-<div class="delink listing-description"><a href="./conferences/Paratyphi_B/index.html" class="no-external">
-<p>13th International Conference on Typhoid and Other Invasive Salmonelloses</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./conferences/Paratyphi_B/index.html" class="no-external">
-<div class="listing-date">
-Dec 5, 2023
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="3" data-listing-date-sort="1749405600000" data-listing-file-modified-sort="1796806532958" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="978">
-<div class="thumbnail"><a href="./conferences/CZI_NP_Swab_single_cell/index.html" class="no-external">
-
-<img loading="lazy" src="./conferences/CZI_NP_Swab_single_cell/HCA_2025_5.jpg" class="thumbnail-image">
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./conferences/CZI_NP_Swab_single_cell/index.html" class="no-external">Harnessing single cell genomics to understand pathophysiology of RSV infection in the nasal mucosa of children</a>
-</h3>
-<div class="delink listing-description"><a href="./conferences/CZI_NP_Swab_single_cell/index.html" class="no-external">
-<p>2025 Human Cell Atlas General Meeting, Singapore</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./conferences/CZI_NP_Swab_single_cell/index.html" class="no-external">
-<div class="listing-date">
-Jun 9, 2025
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="4" data-listing-date-sort="1749405600000" data-listing-file-modified-sort="1796806532962" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="940">
-<div class="thumbnail"><a href="./conferences/PCV_single_cell/index.html" class="no-external">
-
-<img loading="lazy" src="./conferences/PCV_single_cell/HCA_2025_11.jpeg" class="thumbnail-image">
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./conferences/PCV_single_cell/index.html" class="no-external">Impact of PCV‑10 vaccination on the immune cell population of pre‑term infants in rural Bangladesh.</a>
-</h3>
-<div class="delink listing-description"><a href="./conferences/PCV_single_cell/index.html" class="no-external">
-<p>2025 Human Cell Atlas General Meeting, Singapore.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./conferences/PCV_single_cell/index.html" class="no-external">
-<div class="listing-date">
-Jun 9, 2025
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="5" data-listing-date-sort="1701712800000" data-listing-file-modified-sort="1796806532963" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1209">
-<div class="thumbnail"><a href="./conferences/Paratyphi_A/index.html" class="no-external">
-
-<img loading="lazy" src="./conferences/Paratyphi_A/cat.jpeg" class="thumbnail-image">
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./conferences/Paratyphi_A/index.html" class="no-external">Paratype v1.1: Recent Updates to the Genotyping Tool for Paratyphoid Fever Surveillance</a>
-</h3>
-<div class="delink listing-description"><a href="./conferences/Paratyphi_A/index.html" class="no-external">
-<p>13th International Conference on Typhoid and Other Invasive Salmonelloses</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./conferences/Paratyphi_A/index.html" class="no-external">
-<div class="listing-date">
-Dec 5, 2023
-</div>
-</a>
-</div>
-</div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
-</div></main> <!-- /main -->
+</div>
+
+
+
+
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right

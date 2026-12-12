@@ -1,0 +1,19 @@
+```{=html}
+<div class="event-rows list">
+<% for (let i = 0; i < items.length; i++) { const item = items[i]; %>
+  <div <%= metadataAttrs(item) %> class="event-row<%= i % 2 ? ' alt' : '' %>">
+    <div class="event-inner">
+      <% if (item.image) { %>
+      <a class="event-media" href="<%- item.path %>"><img src="<%- item.image %>" alt="<%= item.title %>" loading="lazy"></a>
+      <% } %>
+      <div class="event-text">
+        <% if (item.date) { %><p class="event-date"><%= item.date %></p><% } %>
+        <a class="event-title" href="<%- item.path %>"><%= item.title %></a>
+        <% if (item.description) { %><p class="event-desc"><%= item.description %></p><% } %>
+        <p class="pub-links"><a href="<%- item.path %>">Read more</a></p>
+      </div>
+    </div>
+  </div>
+<% } %>
+</div>
+```

@@ -1,15 +1,29 @@
 ---
-pagetitle: "What I Use | Preonath"
-title: "What I Use"
+pagetitle: "Skills | Preonath Chondrow Dev"
 page-layout: full
-title-block-banner: false
+title-block-style: none
 comments: false
+toc: false
 ---
 
-::: panel-tabset
+::: {.column-screen .photo-banner .skills-banner .page-top-banner}
+```{=html}
+<div class="photo-banner-inner">
+  <div class="photo-banner-title" role="heading" aria-level="1">Skills</div>
+  <div class="hero-bar"></div>
+</div>
+```
+:::
 
-# Technical Skills
+```{=html}
+<nav class="jump-links"><a href="#technical-skills">Technical Skills</a><a href="#bash">Bash</a><a href="#python-biopython">Python &amp; Biopython</a><a href="#r">R</a><a href="#nextflow">Nextflow</a><a href="#deep-learning">Deep Learning</a><a href="#wet-lab">Wet Lab</a><a href="#genomics-single-cell-genomics">Genomics &amp; Single-Cell Genomics</a></nav>
+```
 
+::: {.column-screen .band #technical-skills}
+<h2 class="band-title">Technical Skills</h2>
+:::
+
+:::: {.skill-section .skill-grid}
 ### **Languages:**
   - Python
   - Bash
@@ -60,9 +74,13 @@ comments: false
   - ClusterProfiler
   - ggplot2
   - Bioconductor
+::::
 
+::: {.column-screen .band #bash}
+<h2 class="band-title">Bash</h2>
+:::
 
-# Bash
+:::: {.skill-section}
 ## Key Bash Commands and Tools for Bioinformatics:
     
 ### **1. File Management and Text Processing:**
@@ -114,8 +132,13 @@ comments: false
 ### **8. Software Installation:**
   - **`conda`**: Package and environment manager for installing bioinformatics tools and managing dependencies.
   - **`docker`**: Containerization platform for running bioinformatics tools in isolated environments.
+::::
 
-# Python & Biopython
+::: {.column-screen .band #python-biopython}
+<h2 class="band-title">Python &amp; Biopython</h2>
+:::
+
+:::: {.skill-section}
 - **Biopython**: A comprehensive library for biological computation, supporting sequence analysis, file parsing (FASTA, GenBank), phylogenetics, and more. Widely used in genomics, protein analysis, and molecular biology.
 **Table of contents with Tools:**
 
@@ -147,8 +170,13 @@ comments: false
   - **PyCaret**: An open-source, low-code machine learning library that automates machine learning workflows for classification, regression, and clustering.
   - **TensorFlow**: An end-to-end open-source platform for machine learning, especially for building and training deep learning models.
   - **Keras**: A high-level API for building and training neural networks, running on top of TensorFlow for deep learning tasks.
+::::
 
-# R 
+::: {.column-screen .band #r}
+<h2 class="band-title">R</h2>
+:::
+
+:::: {.skill-section}
 ## Data Wrangling 
   - [readxl](https://readxl.tidyverse.org/) for importing data into R.
   - dplyr, tidyr, and others from the [tidyverse](https://www.tidyverse.org/) for data preparation. 
@@ -168,8 +196,13 @@ comments: false
 
 ## Statistical Modeling 
 Static modeling in SPSS entails building and evaluating models that represent relationships within a dataset at a particular point in time. Common methods include ANOVA, descriptive statistics, and regression analysis. Data preparation, variable selection, model construction, and evaluation are part of the process. Coefficients, p-values, and R-squared help interpret output to determine the significance and strength of relationships. Applications include business analytics, social sciences, and market research.
+::::
 
-# Nextflow
+::: {.column-screen .band #nextflow}
+<h2 class="band-title">Nextflow</h2>
+:::
+
+:::: {.skill-section}
 ## Workflow Management and Pipeline Development:
   - Nextflow is used to create reproducible and scalable data analysis pipelines.
   - Integrates with software such as Docker, Singularity, and Conda for environment management.
@@ -203,9 +236,13 @@ Static modeling in SPSS entails building and evaluating models that represent re
   - Whole Genome Sequencing (WGS)
   - Single-cell RNA-Seq analysis
   - Metagenomics analysis
+::::
 
+::: {.column-screen .band #deep-learning}
+<h2 class="band-title">Deep Learning</h2>
+:::
 
-# Deep Learning
+:::: {.skill-section}
 ## Deep Learning Frameworks and Libraries:
   - **TensorFlow**: An open-source framework for deep learning developed by Google. TensorFlow supports building and training neural networks, including tasks such as image classification, natural language processing, and more.
   - **Keras**: A high-level neural networks API that runs on top of TensorFlow, simplifying the construction of deep learning models with minimal code.
@@ -238,8 +275,13 @@ Static modeling in SPSS entails building and evaluating models that represent re
   - **Speech Recognition**: Deep learning models like DeepSpeech are widely used in converting speech to text and understanding spoken commands.
   - **Medical Imaging**: Using deep learning for detecting and diagnosing diseases through X-rays, MRIs, and CT scans. CNNs and GANs are often applied for tasks like tumor detection and segmentation.
   - **Autonomous Vehicles**: Deep learning models are used in self-driving cars for tasks like object detection, lane detection, and decision-making processes.
-  
-# Wet Lab
+::::
+
+::: {.column-screen .band #wet-lab}
+<h2 class="band-title">Wet Lab</h2>
+:::
+
+:::: {.skill-section}
 ### **Molecular Biology:**
   - Agarose & Polyacrylamide Gel Electrophoresis and Imaging
   - Blotting techniques
@@ -258,12 +300,13 @@ Static modeling in SPSS entails building and evaluating models that represent re
   - Catalase, Coagulase, Optochin sensitivity, CAMP, Bile solubility, Oxidase, Biochemical (TSI, MIU, Citrate)
   - Satellitism, X-V factor
   - Antibiotic susceptibility test
+::::
 
-  
+::: {.column-screen .band #genomics-single-cell-genomics}
+<h2 class="band-title">Genomics &amp; Single-Cell Genomics</h2>
+:::
 
-
-# Genomics & Single-Cell Genomics 
-
+:::: {.skill-section}
 ## Genomics
   - **Illumina:** , Sample sheet preparation, Converting (BCL2fastq), Quality checking (FastQC, MultiQC, Quast), Quality control (Trimmomatic), Assembly (Unicycler, Spades, Megahit).
   - **Annotation:** Kraken2, Prokka, Seroba, AMRFinderPlus, Abricate, SRST, MLST, Snippy, Mafft, fasta2phylip, Raxml-ng, Poppunk, PlasmidFinder, ResFinder, BLAST, Pharokka.
@@ -331,5 +374,4 @@ Static modeling in SPSS entails building and evaluating models that represent re
 
 <!-- - [learnr](https://rstudio.github.io/learnr/) - R package for developing interactive web-based R tutorials. -->
 - **Research Fellow:** Developed ML-based pipeline for shotgun sequencing, 16S rRNA sequencing using QIIME2, RNA-seq using DESeq2, stats, ggplot, corrplot, pheatmap, EDASeq, gProfileR.
-
-:::
+::::

@@ -4,110 +4,117 @@
     "href": "training.html",
     "title": "Preonath Chondrow Dev",
     "section": "",
-    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nAdvanced Bioinformatics Training\n\n\nWellcome Sanger Institute\n\n\n\n\n\nFeb 12, 2023\n\n\n\n\n\n\n\n\n\n\n\n\nAdvanced Next Generation Sequencing and Analysis\n\n\nMinistry of Science and Technology, Bangladesh\n\n\n\n\n\nOct 15, 2022\n\n\n\n\n\n\n\n\n\n\n\n\nHCA Thailand 2024 Workshop\n\n\nComputational and Experimental Design Workshop\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIndustrial Training (Academic)\n\n\nBangladesh Council of Scientific and Industrial Research (BCSIR), National Forensic DNA Profiling Laboratory ( NFDPL), Delta Pharma Ltd.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNasal Swab Cell Isolation, scRNA Sequencing and Analysis\n\n\nOrdovas-Montanes Lab, Boston Children’s Hospital\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSeroCalculator Workshop\n\n\nUniversity of California, Davis; Sabin Vaccine Institute\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "Training\n  \n\n\n\n\n\n  \n    \n      \n      \n      \n      \n        \n        HCA Thailand 2024 Workshop\n        Computational and Experimental Design Workshop\n        Read more\n      \n    \n  \n\n  \n    \n      \n      \n      \n      \n        \n        Industrial Training (Academic)\n        Bangladesh Council of Scientific and Industrial Research (BCSIR), National Forensic DNA Profiling Laboratory ( NFDPL), Delta Pharma Ltd.\n        Read more\n      \n    \n  \n\n  \n    \n      \n      \n      \n      \n        \n        Nasal Swab Cell Isolation, scRNA Sequencing and Analysis\n        Ordovas-Montanes Lab, Boston Children's Hospital\n        Read more\n      \n    \n  \n\n  \n    \n      \n      \n      \n      \n        \n        SeroCalculator Workshop\n        University of California, Davis; Sabin Vaccine Institute\n        Read more\n      \n    \n  \n\n  \n    \n      \n      \n      \n      \n        February 2023\n        Advanced Bioinformatics Training\n        Wellcome Sanger Institute\n        Read more\n      \n    \n  \n\n  \n    \n      \n      \n      \n      \n        October 2022\n        Advanced Next Generation Sequencing and Analysis\n        Ministry of Science and Technology, Bangladesh\n        Read more\n      \n    \n  \n\n\nNo matching items"
+  },
+  {
+    "objectID": "skill.html",
+    "href": "skill.html",
+    "title": "Preonath Chondrow Dev",
+    "section": "",
+    "text": "Skills"
   },
   {
     "objectID": "skill.html#key-bash-commands-and-tools-for-bioinformatics",
     "href": "skill.html#key-bash-commands-and-tools-for-bioinformatics",
-    "title": "What I Use",
+    "title": "Preonath Chondrow Dev",
     "section": "Key Bash Commands and Tools for Bioinformatics:",
     "text": "Key Bash Commands and Tools for Bioinformatics:\n\n1. File Management and Text Processing:\n\ngrep: For searching and filtering text data from large files (e.g., logs, sequence data).\nawk: Used for text processing and pattern scanning, often in sequence data files like FASTA, FASTQ, or SAM.\nsed: Stream editor for basic text transformations in bioinformatics pipelines.\ncut: For extracting columns from text files such as tabular data (e.g., VCF or expression matrices).\nsort and uniq: To sort and filter unique lines in large datasets.\nfind: Locating files and directories based on name, size, or modification time.\n\n\n\n2. Sequence Data Handling:\n\nfastqc: Quality control tool for high-throughput sequence data (FASTQ files).\nmultiqc: Aggregates results from multiple fastqc reports into a single summary report.\nbwa: Burrows-Wheeler Aligner for mapping low-divergent sequences against a large reference genome.\nsamtools: Utilities for processing SAM, BAM, and CRAM files (e.g., sorting, indexing, and converting formats).\nbcftools: Tools for variant calling and manipulating VCF files, used in variant calling workflows.\nbedtools: Suite of tools for performing a wide range of genomic operations on BED files.\ncutadapt: Used for trimming adapter sequences from reads in FASTQ files.\ntrimmomatic: Tool for trimming low-quality regions and adapters from high-throughput sequencing reads.\n\n\n\n3. Data Compression and Decompression:\n\ngzip / gunzip: For compressing and decompressing sequence files (e.g., FASTQ, BAM).\ntar: To compress and extract multiple files or directories (often used with gzip).\nbgzip: Used for compressing VCF and other large text files, often combined with tabix for indexing.\nzcat / bzcat: For reading compressed files without decompressing them.\n\n\n\n4. Pipeline and Workflow Automation:\n\nNextflow: Workflow manager for reproducible and scalable bioinformatics pipelines, designed to work with cloud resources and clusters.\n\n\n\n5. Genomic Data Handling:\n\nbcl2fastq: Converts raw Illumina BCL data files into FASTQ format for downstream analysis.\nkraken2: For taxonomic classification of metagenomic sequence data.\nprokka: For genome annotation of bacterial sequences.\npilon: Tool for improving genome assemblies by correcting sequence errors.\nunicycler: Hybrid assembly pipeline optimized for bacterial genomes.\nquast: For quality assessment of genome assemblies.\n\n\n\n6. Visualization:\n\nIGV: Command-line interface for the Integrative Genomics Viewer, useful for visualizing sequence data.\nsamtools tview: A text-based alignment viewer for BAM files.\n\n\n\n7. Monitoring and Resource Management:\n\ntop: Monitor system resource usage (CPU, memory).\nhtop: A more interactive version of top for monitoring system performance.\ndf and du: For checking disk space and usage, ensuring enough storage is available for large sequencing datasets.\n\n\n\n8. Software Installation:\n\nconda: Package and environment manager for installing bioinformatics tools and managing dependencies.\ndocker: Containerization platform for running bioinformatics tools in isolated environments."
   },
   {
     "objectID": "skill.html#additional-tools-for-specialized-tasks",
     "href": "skill.html#additional-tools-for-specialized-tasks",
-    "title": "What I Use",
+    "title": "Preonath Chondrow Dev",
     "section": "Additional Tools for Specialized Tasks:",
     "text": "Additional Tools for Specialized Tasks:\n\nPyCaret: An open-source, low-code machine learning library that automates machine learning workflows for classification, regression, and clustering.\nTensorFlow: An end-to-end open-source platform for machine learning, especially for building and training deep learning models.\nKeras: A high-level API for building and training neural networks, running on top of TensorFlow for deep learning tasks."
   },
   {
     "objectID": "skill.html#data-wrangling",
     "href": "skill.html#data-wrangling",
-    "title": "What I Use",
+    "title": "Preonath Chondrow Dev",
     "section": "Data Wrangling",
     "text": "Data Wrangling\n\nreadxl for importing data into R.\ndplyr, tidyr, and others from the tidyverse for data preparation."
   },
   {
     "objectID": "skill.html#data-visualization",
     "href": "skill.html#data-visualization",
-    "title": "What I Use",
+    "title": "Preonath Chondrow Dev",
     "section": "Data Visualization",
     "text": "Data Visualization\n\nggplot2 for the majority of the graphics, together with the hrbrtheme for styling.\npatchwork to combine graphics.\nggraph and igraph for most network-related graphics.\nplotly and other HTML widgets for interactive graphics.\nRColorBrewer, viridis, and colormap for color control in charts.\nggrepel and other ggplot2 extensions for simplifying plotting tasks.\nheatmaply for heatmaps."
   },
   {
     "objectID": "skill.html#reproducible-research",
     "href": "skill.html#reproducible-research",
-    "title": "What I Use",
+    "title": "Preonath Chondrow Dev",
     "section": "Reproducible Research",
     "text": "Reproducible Research\n\nR Markdown to produce statistical reports.\nQuarto to build websites for courses and more."
   },
   {
     "objectID": "skill.html#statistical-modeling",
     "href": "skill.html#statistical-modeling",
-    "title": "What I Use",
+    "title": "Preonath Chondrow Dev",
     "section": "Statistical Modeling",
     "text": "Statistical Modeling\nStatic modeling in SPSS entails building and evaluating models that represent relationships within a dataset at a particular point in time. Common methods include ANOVA, descriptive statistics, and regression analysis. Data preparation, variable selection, model construction, and evaluation are part of the process. Coefficients, p-values, and R-squared help interpret output to determine the significance and strength of relationships. Applications include business analytics, social sciences, and market research."
   },
   {
     "objectID": "skill.html#workflow-management-and-pipeline-development",
     "href": "skill.html#workflow-management-and-pipeline-development",
-    "title": "What I Use",
+    "title": "Preonath Chondrow Dev",
     "section": "Workflow Management and Pipeline Development:",
     "text": "Workflow Management and Pipeline Development:\n\nNextflow is used to create reproducible and scalable data analysis pipelines.\nIntegrates with software such as Docker, Singularity, and Conda for environment management.\nIdeal for processing large-scale data, especially in genomics and bioinformatics.\nCan manage complex workflows involving multiple tools like FastQC, STAR, HISAT2, DESeq2, and more."
   },
   {
     "objectID": "skill.html#key-tools-in-nextflow-pipelines",
     "href": "skill.html#key-tools-in-nextflow-pipelines",
-    "title": "What I Use",
+    "title": "Preonath Chondrow Dev",
     "section": "Key Tools in Nextflow Pipelines:",
     "text": "Key Tools in Nextflow Pipelines:\n\nFastQC: For quality control of raw sequence data.\nTrimmomatic: For trimming low-quality reads and adapters.\nSTAR/HISAT2: For read alignment to reference genomes.\nDESeq2/edgeR: For differential expression analysis.\nMultiQC: To aggregate results across multiple samples for easy interpretation.\nARIBA: Rapid antimicrobial resistance genotyping directly from sequencing reads.\nBCFtools: For variant calling and manipulating VCF/BCF files.\nSAMtools: For handling BAM/SAM files.\nBWA: For sequence alignment.\nDocker Images (StaPH-B): Pre-built containerized environments with bioinformatics tools like ARIBA, BCFtools, Kraken 2, and more.\nfastp: Ultra-fast all-in-one FASTQ preprocessor.\nKraken 2: For metagenomic analysis and taxonomy assignment.\nmlst: For multi-locus sequence typing.\nPopPUNK: Bacterial genomic epidemiology analysis tool.\nQUAST: For genome assembly evaluation.\nSeroBA: High-throughput serotyping of Streptococcus pneumoniae.\nUnicycler: Bacterial genome assembly tool.\nSPN-PBP-AMR: Predicts penicillin resistance in Streptococcus pneumoniae."
   },
   {
     "objectID": "skill.html#example-use-cases",
     "href": "skill.html#example-use-cases",
-    "title": "What I Use",
+    "title": "Preonath Chondrow Dev",
     "section": "Example Use Cases:",
     "text": "Example Use Cases:\n\nGPS Pipeline\nKPN pipeline\nRNA-Seq pipelines\nWhole Genome Sequencing (WGS)\nSingle-cell RNA-Seq analysis\nMetagenomics analysis"
   },
   {
     "objectID": "skill.html#deep-learning-frameworks-and-libraries",
     "href": "skill.html#deep-learning-frameworks-and-libraries",
-    "title": "What I Use",
+    "title": "Preonath Chondrow Dev",
     "section": "Deep Learning Frameworks and Libraries:",
     "text": "Deep Learning Frameworks and Libraries:\n\nTensorFlow: An open-source framework for deep learning developed by Google. TensorFlow supports building and training neural networks, including tasks such as image classification, natural language processing, and more.\nKeras: A high-level neural networks API that runs on top of TensorFlow, simplifying the construction of deep learning models with minimal code.\nPyTorch: Developed by Facebook, PyTorch is a widely used deep learning library with a dynamic computational graph, making it easier for research and experimentation. It’s highly popular in the research community for developing new models.\nTheano: An older deep learning framework, originally developed to enable efficient computation of mathematical expressions, including neural networks. While it’s less commonly used now, Theano laid the foundation for many modern deep learning tools.\nMXNet: A scalable deep learning framework supporting both imperative and symbolic programming. It’s often used for training deep learning models on large datasets in distributed environments.\nChainer: A flexible deep learning framework known for its support of dynamic computation graphs, which makes it easier to implement complex models.\nFastai: A deep learning library that simplifies training models using PyTorch. It provides easy-to-use functions and pre-built models for tasks such as computer vision and natural language processing.\nDLib: A toolkit for developing machine learning and deep learning models, often used for computer vision tasks like face recognition and object detection."
   },
   {
     "objectID": "skill.html#deep-learning-tools-and-applications",
     "href": "skill.html#deep-learning-tools-and-applications",
-    "title": "What I Use",
+    "title": "Preonath Chondrow Dev",
     "section": "Deep Learning Tools and Applications:",
     "text": "Deep Learning Tools and Applications:\n\nAutoencoders: Used for unsupervised learning and dimensionality reduction, autoencoders learn compressed representations of data. They are often used in tasks such as anomaly detection, data denoising, and generative models.\nConvolutional Neural Networks (CNNs): Deep learning models primarily used for tasks like image classification, object detection, and image segmentation. CNNs excel in extracting spatial features from images.\nRecurrent Neural Networks (RNNs): A type of neural network used for sequence data, such as time-series analysis, language modeling, and speech recognition. Variants like LSTM (Long Short-Term Memory) and GRU (Gated Recurrent Unit) help in capturing long-term dependencies.\nGenerative Adversarial Networks (GANs): A powerful framework for generating new data that mimics real datasets. GANs are used for generating images, improving image resolution, and generating synthetic datasets.\nTransfer Learning: A technique where pre-trained deep learning models are fine-tuned for a specific task with fewer data. Popular models include VGG, ResNet, Inception, and BERT.\nReinforcement Learning: Deep learning models that learn by interacting with environments, often used in robotics, game AI, and autonomous systems.\nTransformers: A deep learning model architecture used for tasks like natural language processing (NLP). Models like BERT, GPT, and T5 are transformer-based models."
   },
   {
     "objectID": "skill.html#additional-libraries-for-deep-learning",
     "href": "skill.html#additional-libraries-for-deep-learning",
-    "title": "What I Use",
+    "title": "Preonath Chondrow Dev",
     "section": "Additional Libraries for Deep Learning:",
     "text": "Additional Libraries for Deep Learning:\n\nHorovod: A distributed training framework for TensorFlow, PyTorch, and Keras, designed to enable efficient scaling of deep learning models across multiple GPUs.\nONNX (Open Neural Network Exchange): An open-source format that allows interoperability between different deep learning frameworks, enabling the movement of models between PyTorch, TensorFlow, MXNet, and other frameworks.\nOpenCV: A computer vision library that integrates with deep learning frameworks like TensorFlow and PyTorch for tasks like image recognition, object detection, and video analysis.\nCaffe: A deep learning framework that is particularly popular for computer vision tasks and is known for its speed in deploying deep learning models."
   },
   {
     "objectID": "skill.html#use-cases-in-deep-learning",
     "href": "skill.html#use-cases-in-deep-learning",
-    "title": "What I Use",
+    "title": "Preonath Chondrow Dev",
     "section": "Use Cases in Deep Learning:",
     "text": "Use Cases in Deep Learning:\n\nImage Classification: Using CNNs and pre-trained models like VGG or ResNet to classify images into categories.\nObject Detection: Models like YOLO (You Only Look Once) and Faster R-CNN used for identifying and classifying objects within images.\nNatural Language Processing (NLP): Deep learning models for tasks like sentiment analysis, language translation, and chatbot development using LSTMs, GRUs, or transformers like BERT and GPT.\nSpeech Recognition: Deep learning models like DeepSpeech are widely used in converting speech to text and understanding spoken commands.\nMedical Imaging: Using deep learning for detecting and diagnosing diseases through X-rays, MRIs, and CT scans. CNNs and GANs are often applied for tasks like tumor detection and segmentation.\nAutonomous Vehicles: Deep learning models are used in self-driving cars for tasks like object detection, lane detection, and decision-making processes."
   },
   {
     "objectID": "skill.html#genomics",
     "href": "skill.html#genomics",
-    "title": "What I Use",
+    "title": "Preonath Chondrow Dev",
     "section": "Genomics",
     "text": "Genomics\n\nIllumina: , Sample sheet preparation, Converting (BCL2fastq), Quality checking (FastQC, MultiQC, Quast), Quality control (Trimmomatic), Assembly (Unicycler, Spades, Megahit).\nAnnotation: Kraken2, Prokka, Seroba, AMRFinderPlus, Abricate, SRST, MLST, Snippy, Mafft, fasta2phylip, Raxml-ng, Poppunk, PlasmidFinder, ResFinder, BLAST, Pharokka.\n\n\nData Sources\n\nNCBI\nThe Cancer Genome Atlas (TCGA): Comprehensive multi-dimensional cancer genomics data.\nGene Expression Omnibus (GEO): Public repository for gene expression data, including cancer datasets.\nCELLXGENE"
   },
   {
     "objectID": "skill.html#single-cell-rna-sequence-analysis",
     "href": "skill.html#single-cell-rna-sequence-analysis",
-    "title": "What I Use",
+    "title": "Preonath Chondrow Dev",
     "section": "Single Cell RNA Sequence Analysis",
     "text": "Single Cell RNA Sequence Analysis\n\n1. Data Pre-processing:\n\nScanpy: Preprocessing single-cell RNA-seq data with functions like pp.filter_genes, pp.normalize_total, and pp.log1p for normalization, scaling, and filtering.\nSeurat: Preprocessing with functions such as NormalizeData, ScaleData, and FindVariableFeatures to prepare the data for downstream analysis.\nCell Ranger: Primary analysis pipeline from 10x Genomics for generating FASTQ, aligning reads, and creating expression matrices.\n\n\n\n2. Clustering and Cell Annotation:\n\nScanpy: Clustering with algorithms like Louvain (tl.louvain) and Leiden (tl.leiden). Annotation with marker genes using tl.rank_genes_groups.\nSeurat: Clustering with FindClusters and RunPCA for dimensionality reduction and visualization. Annotation via FindAllMarkers to identify cell-type-specific markers.\nHarmony: Batch correction and integration during clustering to harmonize multiple datasets.\n\n\n\n3. Integration and Batch Correction:\n\nScanpy: Integration tools like tl.bbknn for batch-correction using nearest neighbors and external.pp.harmony_integrate for Harmony integration.\nSeurat: Integration tools such as Canonical Correlation Analysis (FindIntegrationAnchors) and Reciprocal PCA (IntegrateData) for batch correction across datasets.\nHarmony: A flexible tool for integration and batch effect correction during analysis.\nscVI: Scalable Variational Inference for integrating and analyzing multi-modal single-cell datasets.\n\n\n\n4. Cell-Cell Communication:\n\nCellPhoneDB: A Python tool for inferring cell-cell communication based on ligand-receptor interactions.\nNATMI: For predicting ligand-receptor interactions between cell populations.\niTALK: R package for analyzing and visualizing cell-cell communication using scRNA-seq data.\nCellChat: R package for inferring and visualizing intercellular communication networks.\nSingleCellSignalR: An R package for identifying cell-cell communication networks based on receptor-ligand interaction analysis.\n\n\n\n5. BCR Background and 10x Analysis:\n\nCell Ranger: For reconstructing BCR and TCR sequences from 10x Genomics single-cell data.\nVDJtools: Analyzing BCR/TCR repertoires from single-cell RNA-seq data.\nscRepertoire: R package for analyzing TCR/BCR sequences in single-cell datasets, providing clonotype tracking and diversity analysis.\n\n\n\n6. Trajectory Inference:\n\nMonocle3: R package for performing pseudotime analysis and reconstructing cell trajectories.\nSlingshot: R package for lineage inference and trajectory reconstruction from single-cell RNA-seq data.\nScanpy: Trajectory inference using methods like Palantir (tl.palantir) and pseudotime analysis with tl.dpt.\nPAGA: Partition-based graph abstraction for inferring lineage relationships and transitions between cell states in Scanpy.\nVelocyto: A tool for estimating RNA velocity in single cells, predicting the future states of cells in trajectory analysis.\ndynverse: A collection of methods and packages for trajectory inference, integrated with both Seurat and Scanpy workflows.\n\n\n\n7. Differential Abundance:\n\nDAseq: R package for differential abundance analysis of single-cell datasets, identifying significant differences in cell populations.\nMilo: For testing differential abundance of cell neighborhoods across conditions.\nedgeR: For differential expression analysis in scRNA-seq data.\nDESeq2: R package for differential expression analysis in bulk RNA-seq and scRNA-seq data.\n\n\n\n8. Multiomic scATAC:\n\nSignac: An R package built on top of Seurat for integrating scRNA-seq and scATAC-seq data.\nArchR: A comprehensive tool for single-cell ATAC-seq data analysis, including peak calling, dimensionality reduction, and clustering.\nCicero: Tool for inferring co-accessibility networks from scATAC-seq data.\nSnapATAC: For scATAC-seq clustering, visualization, and integration with scRNA-seq datasets.\nscVI: Probabilistic modeling for multi-modal single-cell data, supporting scRNA-seq and scATAC-seq integration.\n\n\n\nResearch Fellow: Developed ML-based pipeline for shotgun sequencing, 16S rRNA sequencing using QIIME2, RNA-seq using DESeq2, stats, ggplot, corrplot, pheatmap, EDASeq, gProfileR."
   },
@@ -417,7 +424,7 @@
     "href": "conference.html",
     "title": "Preonath Chondrow Dev",
     "section": "",
-    "text": "Building a single‑cell atlas of the nasopharyngeal mucosa to investigate RSV and SARS‑CoV‑2 infection\n\n\n2025 Human Cell Atlas General Meeting, Singapore.\n\n\n\n\n\nJun 9, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nBuilding a single‑cell atlas of the nasopharyngeal mucosa to investigate SARS‑CoV‑2 infection\n\n\n2024 HCA Single‑Cell Omics in‑person Computational and Experimental Design Workshop\n\n\n\n\n\nJun 24, 2024\n\n\n\n\n\n\n\n\n\n\n\n\nGenomic Epidemiology of Salmonella Paratyphi B Isolates from Bangladesh\n\n\n13th International Conference on Typhoid and Other Invasive Salmonelloses\n\n\n\n\n\nDec 5, 2023\n\n\n\n\n\n\n\n\n\n\n\n\nHarnessing single cell genomics to understand pathophysiology of RSV infection in the nasal mucosa of children\n\n\n2025 Human Cell Atlas General Meeting, Singapore\n\n\n\n\n\nJun 9, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nImpact of PCV‑10 vaccination on the immune cell population of pre‑term infants in rural Bangladesh.\n\n\n2025 Human Cell Atlas General Meeting, Singapore.\n\n\n\n\n\nJun 9, 2025\n\n\n\n\n\n\n\n\n\n\n\n\nParatype v1.1: Recent Updates to the Genotyping Tool for Paratyphoid Fever Surveillance\n\n\n13th International Conference on Typhoid and Other Invasive Salmonelloses\n\n\n\n\n\nDec 5, 2023\n\n\n\n\n\nNo matching items"
+    "text": "Conference\n  \n\n\n\n\n\n  \n    \n      \n      \n      \n      \n        June 2025\n        Harnessing single cell genomics to understand pathophysiology of RSV infection in the nasal mucosa of children\n        2025 Human Cell Atlas General Meeting, Singapore\n        Read more\n      \n    \n  \n\n  \n    \n      \n      \n      \n      \n        June 2025\n        Impact of PCV‑10 vaccination on the immune cell population of pre‑term infants in rural Bangladesh.\n        2025 Human Cell Atlas General Meeting, Singapore.\n        Read more\n      \n    \n  \n\n  \n    \n      \n      \n      \n      \n        June 2025\n        Building a single‑cell atlas of the nasopharyngeal mucosa to investigate RSV and SARS‑CoV‑2 infection\n        2025 Human Cell Atlas General Meeting, Singapore.\n        Read more\n      \n    \n  \n\n  \n    \n      \n      \n      \n      \n        June 2024\n        Building a single‑cell atlas of the nasopharyngeal mucosa to investigate SARS‑CoV‑2 infection\n        2024 HCA Single‑Cell Omics in‑person Computational and Experimental Design Workshop\n        Read more\n      \n    \n  \n\n  \n    \n      \n      \n      \n      \n        December 2023\n        Paratype v1.1: Recent Updates to the Genotyping Tool for Paratyphoid Fever Surveillance\n        13th International Conference on Typhoid and Other Invasive Salmonelloses\n        Read more\n      \n    \n  \n\n  \n    \n      \n      \n      \n      \n        December 2023\n        Genomic Epidemiology of Salmonella Paratyphi B Isolates from Bangladesh\n        13th International Conference on Typhoid and Other Invasive Salmonelloses\n        Read more\n      \n    \n  \n\n\nNo matching items"
   },
   {
     "objectID": "dashboards.html",
@@ -830,7 +837,7 @@
     "href": "teaching.html",
     "title": "Preonath Chondrow Dev",
     "section": "",
-    "text": "AI in Public Health Workshop\n\n\nTeaching Instructor\n\n\n\n\n\nSep 6, 2023\n\n\n\n\n\n\n\n\n\n\n\n\nBacterial Genomics & Antimicrobial Resistance Workshop\n\n\nTeaching Instructor\n\n\n\n\n\nJun 30, 2024\n\n\n\n\n\n\n\n\n\n\n\n\nBioinformatics Division, National Institute of Biotechnology (NIB)\n\n\nTeaching Instructor\n\n\n\n\n\nJun 11, 2022\n\n\n\n\n\n\n\n\n\n\n\n\nSingle-cell RNA Sequencing Analysis Workshop\n\n\nTeaching Instructor\n\n\n\n\n\nJan 6, 2026\n\n\n\n\n\nNo matching items"
+    "text": "Teaching\n  \n\n\n\n\n\n  \n    \n      \n      \n      \n      \n        January 2026\n        Single-cell RNA Sequencing Analysis Workshop\n        Teaching Instructor\n        Read more\n      \n    \n  \n\n  \n    \n      \n      \n      \n      \n        June 2024\n        Bacterial Genomics & Antimicrobial Resistance Workshop\n        Teaching Instructor\n        Read more\n      \n    \n  \n\n  \n    \n      \n      \n      \n      \n        September 2023\n        AI in Public Health Workshop\n        Teaching Instructor\n        Read more\n      \n    \n  \n\n  \n    \n      \n      \n      \n      \n        June 2022\n        Bioinformatics Division, National Institute of Biotechnology (NIB)\n        Teaching Instructor\n        Read more\n      \n    \n  \n\n\nNo matching items"
   },
   {
     "objectID": "teaching/Bacterial_Genomics_&_Antimicrobial_Resistance_Workshop/index.html",

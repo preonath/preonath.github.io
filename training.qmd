@@ -1,15 +1,26 @@
 ---
-pagetitle: "Training | Preonath"
-listing:
-  contents: training
-  sort: "title"
-  type: default
-  grid-item-border: true 
-  categories: true
-  sort-ui: true 
-  filter-ui: true  
+pagetitle: "Training | Preonath Chondrow Dev"
 page-layout: full
-title-block-banner: false
+title-block-style: none
 comments: false
+toc: false
+listing:
+  - id: items
+    contents: training
+    template: ./ejs/event-rows.ejs
+    sort: "date desc"
+    date-format: "MMMM YYYY"
+    page-size: 50
 ---
 
+::: {.column-screen .photo-banner .training-banner .page-top-banner}
+```{=html}
+<div class="photo-banner-inner">
+  <div class="photo-banner-title" role="heading" aria-level="1">Training</div>
+  <div class="hero-bar"></div>
+</div>
+```
+:::
+
+::: {#items .column-screen}
+:::

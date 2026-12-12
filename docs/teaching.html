@@ -8,7 +8,7 @@
 
 <meta name="description" content="Personal Website for Preonath Chondrow Dev (Bioinformatician, Data Analyst)">
 
-<title>Teaching | Preonath – Preonath Chondrow Dev</title>
+<title>Teaching | Preonath Chondrow Dev – Preonath Chondrow Dev</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -47,9 +47,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-de63f62b328812d8e578a4d74e282472.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-e30126c7ac5b8400cf4e419cf7368150.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-0655fd3300b0dc9865e7b8095fea1114.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-e30126c7ac5b8400cf4e419cf7368150.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-5c5a8aa2e0f1678db9a32b11e0599e20.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-27ad6a5c9609f47b91345d2decf2d112.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-5c5a8aa2e0f1678db9a32b11e0599e20.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -80,20 +80,20 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    const listingTargetEl = window.document.querySelector('#listing-items .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-date','listing-title','listing-author','listing-image','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-project','listing-execute','listing-description-meta','listing-engine','listing-website','listing-format','listing-engines','listing-_quarto-vars','listing-language','listing-title','listing-image','listing-description','listing-date','listing-text-align','listing-path','listing-outputHref','listing-date-modified','listing-author','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description","listing-categories"],
+      searchColumns: ["listing-project","listing-execute","listing-description-meta","listing-engine","listing-website","listing-format","listing-engines","listing-_quarto-vars","listing-language","listing-title","listing-image","listing-description","listing-date","listing-text-align","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+    window['quarto-listings']['listing-items'] = new List('listing-items', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -141,11 +141,13 @@ window.Quarto = {
 };
 </script>
 
-<meta property="og:title" content="Teaching | Preonath">
-<meta property="og:image" content="https://preonath.github.io/teaching/AI_in_Public_Health/ai_teaching.jpeg">
+<meta property="og:title" content="Teaching | Preonath Chondrow Dev">
+<meta property="og:image" content="https://preonath.github.io/teaching/Single_cell_RN_Sequencing_Analysis_Workshop/single_cell_workshop_1.jpg">
 <meta property="og:site_name" content="Preonath Chondrow Dev">
-<meta name="twitter:title" content="Teaching | Preonath">
-<meta name="twitter:image" content="https://preonath.github.io/teaching/AI_in_Public_Health/ai_teaching.jpeg">
+<meta property="og:image:alt" content="Single-cell RNA Sequencing Analysis Workshop">
+<meta name="twitter:title" content="Teaching | Preonath Chondrow Dev">
+<meta name="twitter:image" content="https://preonath.github.io/teaching/Single_cell_RN_Sequencing_Analysis_Workshop/single_cell_workshop_1.jpg">
+<meta name="twitter:image:alt" content="Single-cell RNA Sequencing Analysis Workshop">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -387,112 +389,87 @@ window.Quarto = {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(4)</span></div></div></div>
+    
 <!-- main -->
-<main class="content column-page-left" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+<main class="content page-columns page-full column-body" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
 
 
 
 
 
-
-
-
-
-<div class="quarto-listing quarto-listing-container-default" id="listing-listing">
-<div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-listing-date-sort="1693936800000" data-listing-file-modified-sort="1796806535600" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1333">
-<div class="thumbnail"><a href="./teaching/AI_in_Public_Health/index.html" class="no-external">
-
-<img loading="lazy" src="./teaching/AI_in_Public_Health/ai_teaching.jpeg" class="thumbnail-image">
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./teaching/AI_in_Public_Health/index.html" class="no-external">AI in Public Health Workshop</a>
-</h3>
-<div class="delink listing-description"><a href="./teaching/AI_in_Public_Health/index.html" class="no-external">
-<p>Teaching Instructor</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./teaching/AI_in_Public_Health/index.html" class="no-external">
-<div class="listing-date">
-Sep 6, 2023
-</div>
-</a>
+<div class="column-screen photo-banner teaching-banner page-top-banner">
+<div class="photo-banner-inner">
+  <div class="photo-banner-title" role="heading" aria-level="1">Teaching</div>
+  <div class="hero-bar"></div>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-listing-date-sort="1719684000000" data-listing-file-modified-sort="1796806535601" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1219">
-<div class="thumbnail"><a href="./teaching/Bacterial_Genomics_&amp;_Antimicrobial_Resistance_Workshop/index.html" class="no-external">
+<div id="listing-items" class="column-screen quarto-listing quarto-listing-container-custom">
+<div class="event-rows list">
 
-<img loading="lazy" src="./teaching/Bacterial_Genomics_&amp;_Antimicrobial_Resistance_Workshop/teaching_ngs.jpeg" class="thumbnail-image">
+  <div data-index="0" data-listing-date-sort="1767636000000" data-listing-file-modified-sort="1796806535602" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1085" class="event-row">
+    <div class="event-inner">
+      
+      <a class="event-media" href="./teaching/Single_cell_RN_Sequencing_Analysis_Workshop/index.html"><img src="./teaching/Single_cell_RN_Sequencing_Analysis_Workshop/single_cell_workshop_1.jpg" alt="Single-cell RNA Sequencing Analysis Workshop" loading="lazy"></a>
+      
+      <div class="event-text">
+        <p class="event-date">January 2026</p>
+        <a class="event-title" href="./teaching/Single_cell_RN_Sequencing_Analysis_Workshop/index.html">Single-cell RNA Sequencing Analysis Workshop</a>
+        <p class="event-desc">Teaching Instructor</p>
+        <p class="pub-links"><a href="./teaching/Single_cell_RN_Sequencing_Analysis_Workshop/index.html">Read more</a></p>
+      </div>
+    </div>
+  </div>
 
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./teaching/Bacterial_Genomics_&amp;_Antimicrobial_Resistance_Workshop/index.html" class="no-external">Bacterial Genomics &amp; Antimicrobial Resistance Workshop</a>
-</h3>
-<div class="delink listing-description"><a href="./teaching/Bacterial_Genomics_&amp;_Antimicrobial_Resistance_Workshop/index.html" class="no-external">
-<p>Teaching Instructor</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./teaching/Bacterial_Genomics_&amp;_Antimicrobial_Resistance_Workshop/index.html" class="no-external">
-<div class="listing-date">
-Jun 30, 2024
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="2" data-listing-date-sort="1654884000000" data-listing-file-modified-sort="1796806535601" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1076">
-<div class="thumbnail"><a href="./teaching/Bioinformatics_for_Biotechnology_Research/index.html" class="no-external">
+  <div data-index="1" data-listing-date-sort="1719684000000" data-listing-file-modified-sort="1796806535601" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1219" class="event-row alt">
+    <div class="event-inner">
+      
+      <a class="event-media" href="./teaching/Bacterial_Genomics_&amp;_Antimicrobial_Resistance_Workshop/index.html"><img src="./teaching/Bacterial_Genomics_&amp;_Antimicrobial_Resistance_Workshop/teaching_ngs.jpeg" alt="Bacterial Genomics &amp; Antimicrobial Resistance Workshop" loading="lazy"></a>
+      
+      <div class="event-text">
+        <p class="event-date">June 2024</p>
+        <a class="event-title" href="./teaching/Bacterial_Genomics_&amp;_Antimicrobial_Resistance_Workshop/index.html">Bacterial Genomics &amp; Antimicrobial Resistance Workshop</a>
+        <p class="event-desc">Teaching Instructor</p>
+        <p class="pub-links"><a href="./teaching/Bacterial_Genomics_&amp;_Antimicrobial_Resistance_Workshop/index.html">Read more</a></p>
+      </div>
+    </div>
+  </div>
 
-<img loading="lazy" src="./teaching/Bioinformatics_for_Biotechnology_Research/nib_traning.jpg" class="thumbnail-image">
+  <div data-index="2" data-listing-date-sort="1693936800000" data-listing-file-modified-sort="1796806535600" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1333" class="event-row">
+    <div class="event-inner">
+      
+      <a class="event-media" href="./teaching/AI_in_Public_Health/index.html"><img src="./teaching/AI_in_Public_Health/ai_teaching.jpeg" alt="AI in Public Health Workshop" loading="lazy"></a>
+      
+      <div class="event-text">
+        <p class="event-date">September 2023</p>
+        <a class="event-title" href="./teaching/AI_in_Public_Health/index.html">AI in Public Health Workshop</a>
+        <p class="event-desc">Teaching Instructor</p>
+        <p class="pub-links"><a href="./teaching/AI_in_Public_Health/index.html">Read more</a></p>
+      </div>
+    </div>
+  </div>
 
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./teaching/Bioinformatics_for_Biotechnology_Research/index.html" class="no-external">Bioinformatics Division, National Institute of Biotechnology (NIB)</a>
-</h3>
-<div class="delink listing-description"><a href="./teaching/Bioinformatics_for_Biotechnology_Research/index.html" class="no-external">
-<p>Teaching Instructor</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./teaching/Bioinformatics_for_Biotechnology_Research/index.html" class="no-external">
-<div class="listing-date">
-Jun 11, 2022
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="3" data-listing-date-sort="1767636000000" data-listing-file-modified-sort="1796806535602" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1085">
-<div class="thumbnail"><a href="./teaching/Single_cell_RN_Sequencing_Analysis_Workshop/index.html" class="no-external">
+  <div data-index="3" data-listing-date-sort="1654884000000" data-listing-file-modified-sort="1796806535601" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1076" class="event-row alt">
+    <div class="event-inner">
+      
+      <a class="event-media" href="./teaching/Bioinformatics_for_Biotechnology_Research/index.html"><img src="./teaching/Bioinformatics_for_Biotechnology_Research/nib_traning.jpg" alt="Bioinformatics Division, National Institute of Biotechnology (NIB)" loading="lazy"></a>
+      
+      <div class="event-text">
+        <p class="event-date">June 2022</p>
+        <a class="event-title" href="./teaching/Bioinformatics_for_Biotechnology_Research/index.html">Bioinformatics Division, National Institute of Biotechnology (NIB)</a>
+        <p class="event-desc">Teaching Instructor</p>
+        <p class="pub-links"><a href="./teaching/Bioinformatics_for_Biotechnology_Research/index.html">Read more</a></p>
+      </div>
+    </div>
+  </div>
 
-<img loading="lazy" src="./teaching/Single_cell_RN_Sequencing_Analysis_Workshop/single_cell_workshop_1.jpg" class="thumbnail-image">
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./teaching/Single_cell_RN_Sequencing_Analysis_Workshop/index.html" class="no-external">Single-cell RNA Sequencing Analysis Workshop</a>
-</h3>
-<div class="delink listing-description"><a href="./teaching/Single_cell_RN_Sequencing_Analysis_Workshop/index.html" class="no-external">
-<p>Teaching Instructor</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./teaching/Single_cell_RN_Sequencing_Analysis_Workshop/index.html" class="no-external">
-<div class="listing-date">
-Jan 6, 2026
-</div>
-</a>
-</div>
-</div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
-</div></main> <!-- /main -->
+</div>
+
+
+
+
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right

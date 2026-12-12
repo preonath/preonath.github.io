@@ -1,13 +1,26 @@
 ---
-pagetitle: "Conferences | Preonath"
-listing:
-  contents: conferences 
-  sort: "title"
-  type: default
-  categories: true
-  sort-ui: false
-  filter-ui: false
+pagetitle: "Conference | Preonath Chondrow Dev"
 page-layout: full
-title-block-banner: false
+title-block-style: none
 comments: false
+toc: false
+listing:
+  - id: items
+    contents: conferences
+    template: ./ejs/event-rows.ejs
+    sort: "date desc"
+    date-format: "MMMM YYYY"
+    page-size: 50
 ---
+
+::: {.column-screen .photo-banner .conference-banner .page-top-banner}
+```{=html}
+<div class="photo-banner-inner">
+  <div class="photo-banner-title" role="heading" aria-level="1">Conference</div>
+  <div class="hero-bar"></div>
+</div>
+```
+:::
+
+::: {#items .column-screen}
+:::
