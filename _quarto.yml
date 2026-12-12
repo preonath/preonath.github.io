@@ -64,14 +64,14 @@ website:
     right:
       - text: "Home"
         file: index.qmd
+      - text: "Academics"
+        file: academics.qmd
       - text: "Research"
         file: research.qmd
       - text: "Publications"
         file: publications.qmd
       - text: "Experience"
         file: experience.qmd
-      - text: "Academics"
-        file: academics.qmd
       - text: "Teaching"
         file: teaching.qmd
       - text: "Conference"
