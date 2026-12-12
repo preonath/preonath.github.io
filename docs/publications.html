@@ -8,7 +8,7 @@
 
 <meta name="description" content="Personal Website for Preonath Chondrow Dev (Bioinformatician, Data Analyst)">
 
-<title>Publications – Preonath Chondrow Dev</title>
+<title>Publications | Preonath Chondrow Dev – Preonath Chondrow Dev</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -47,9 +47,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-de63f62b328812d8e578a4d74e282472.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-e30126c7ac5b8400cf4e419cf7368150.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-0655fd3300b0dc9865e7b8095fea1114.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-e30126c7ac5b8400cf4e419cf7368150.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-a0d5c0063c663c4cefc47392b1138736.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-7ef7bd6a339aa5a888572f05babd6a34.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-a0d5c0063c663c4cefc47392b1138736.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -80,20 +80,48 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-articles .list');
+    const listingTargetEl = window.document.querySelector('#listing-journal .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-project','listing-execute','listing-description-meta','listing-engine','listing-website','listing-format','listing-engines','listing-_quarto-vars','listing-language','listing-title','listing-type','listing-author','listing-year','listing-publication','listing-doi','listing-materials','listing-toc','listing-categories','listing-path','listing-outputHref','listing-description','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-volume','listing-article_number','listing-submission_date','listing-acceptance_date','listing-publication_date','listing-submission_id','listing-corresponding_author','listing-journal','listing-preprint','listing-journal_section','listing-funding_sources','listing-keywords','listing-issue','listing-pages',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-project','listing-execute','listing-description-meta','listing-engine','listing-website','listing-format','listing-engines','listing-_quarto-vars','listing-language','listing-title','listing-type','listing-author','listing-year','listing-publication','listing-doi','listing-materials','listing-toc','listing-categories','listing-path','listing-outputHref','listing-description','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-volume','listing-article_number','listing-submission_date','listing-acceptance_date','listing-publication_date','listing-submission_id','listing-corresponding_author','listing-journal','listing-image','listing-journal_section','listing-funding_sources','listing-keywords','listing-issue','listing-pages',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-title","listing-author","listing-publication","listing-year"],
+      searchColumns: ["listing-project","listing-execute","listing-description-meta","listing-engine","listing-website","listing-format","listing-engines","listing-_quarto-vars","listing-language","listing-title","listing-type","listing-author","listing-year","listing-publication","listing-doi","listing-materials","listing-toc","listing-categories","listing-path","listing-outputHref","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-volume","listing-article_number","listing-submission_date","listing-acceptance_date","listing-publication_date","listing-submission_id","listing-corresponding_author","listing-journal","listing-image","listing-journal_section","listing-funding_sources","listing-keywords","listing-issue","listing-pages"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-articles'] = new List('listing-articles', options);
+    window['quarto-listings']['listing-journal'] = new List('listing-journal', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-preprints .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-project','listing-execute','listing-description-meta','listing-engine','listing-website','listing-format','listing-engines','listing-_quarto-vars','listing-language','listing-title','listing-type','listing-author','listing-year','listing-publication','listing-doi','listing-materials','listing-image','listing-toc','listing-categories','listing-path','listing-outputHref','listing-description','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-preprint',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      
+      searchColumns: ["listing-project","listing-execute","listing-description-meta","listing-engine","listing-website","listing-format","listing-engines","listing-_quarto-vars","listing-language","listing-title","listing-type","listing-author","listing-year","listing-publication","listing-doi","listing-materials","listing-image","listing-toc","listing-categories","listing-path","listing-outputHref","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-preprint"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-preprints'] = new List('listing-preprints', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -141,10 +169,18 @@ window.Quarto = {
 };
 </script>
 
-<meta property="og:title" content="Publications – Preonath Chondrow Dev">
+<meta property="og:title" content="Publications | Preonath Chondrow Dev">
+<meta property="og:image" content="https://preonath.github.io/files/img/research/AI_for_Healthcare/MPOX/figure_01.png">
 <meta property="og:site_name" content="Preonath Chondrow Dev">
-<meta name="twitter:title" content="Publications – Preonath Chondrow Dev">
-<meta name="twitter:card" content="summary">
+<meta property="og:image:alt" content="Identification of Potential Biomarkers for 2022 Mpox Virus Infection: A Transcriptomic Network Analysis and Machine Learning Approach">
+<meta property="og:image:height" content="7933">
+<meta property="og:image:width" content="14247">
+<meta name="twitter:title" content="Publications | Preonath Chondrow Dev">
+<meta name="twitter:image" content="https://preonath.github.io/files/img/research/AI_for_Healthcare/MPOX/figure_01.png">
+<meta name="twitter:image:alt" content="Identification of Potential Biomarkers for 2022 Mpox Virus Infection: A Transcriptomic Network Analysis and Machine Learning Approach">
+<meta name="twitter:image-height" content="7933">
+<meta name="twitter:image-width" content="14247">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
@@ -385,207 +421,170 @@ window.Quarto = {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(7)</span></div><div class="category" data-category="QmFjdGVyaW9waGFnZXM=">Bacteriophages <span class="quarto-category-count">(1)</span></div><div class="category" data-category="QmlvaW5mb3JtYXRpY3M=">Bioinformatics <span class="quarto-category-count">(3)</span></div><div class="category" data-category="RW5kb2NyaW5vbG9neQ==">Endocrinology <span class="quarto-category-count">(1)</span></div><div class="category" data-category="R2Vub21pY3M=">Genomics <span class="quarto-category-count">(2)</span></div><div class="category" data-category="TWFjaGluZSUyMExlYXJuaW5n">Machine Learning <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TWljcm9iaW9sb2d5">Microbiology <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UHVibGljJTIwSGVhbHRo">Public Health <span class="quarto-category-count">(4)</span></div><div class="category" data-category="UmVzZWFyY2g=">Research <span class="quarto-category-count">(4)</span></div><div class="category" data-category="VHlwaG9pZCUyMFJlc2VhcmNo">Typhoid Research <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Vmlyb2xvZ3k=">Virology <span class="quarto-category-count">(3)</span></div></div></div>
+    
 <!-- main -->
-<main class="content column-page-left" id="quarto-document-content">
+<main class="content page-columns page-full column-body" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
 
 
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Publications</h1>
+
+
+
+<div class="column-screen photo-banner publications-banner page-top-banner">
+<div class="photo-banner-inner">
+  <div class="photo-banner-title" role="heading" aria-level="1">Publications</div>
+  <div class="hero-bar"></div>
 </div>
+</div>
+<nav class="jump-links"><a href="#journal-articles">Journal Articles</a><a href="#preprints-band">Preprints</a></nav>
+<div id="journal-articles" class="column-screen band">
+<h2 class="band-title anchored">
+Journal Articles
+</h2>
+</div>
+<div id="listing-journal" class="column-screen quarto-listing quarto-listing-container-custom">
+<div class="pub-rows list">
 
-
-
-<div class="quarto-title-meta column-page-left">
-
-    
-  
-    
-  </div>
-  
-
-
-</header>
-
-
-<div id="listing-articles" class="quarto-listing quarto-listing-container-custom">
-<div class="listing-actions-group">
-   <div class="input-group input-group-sm quarto-listing-sort">
-    <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
-    <select id="listing-articles-sort" class="form-select" aria-label="Order By" onchange="window['quarto-listings']['listing-articles'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
-      <option value="" disabled="" selected="" hidden="">Order By</option>
-      <option value="index" data-direction="asc">Default</option>
-      <option value="listing-title" data-direction="asc">
-        Title
-      </option>
-      <option value="listing-author" data-direction="asc">
-        Author
-      </option>
-      <option value="listing-publication" data-direction="asc">
-        Publication
-      </option>
-      <option value="listing-year" data-direction="asc">
-        Year
-      </option>
-    </select>
-  </div>
-    <div class="input-group input-group-sm quarto-listing-filter">
-      <span class="input-group-text"><i class="bi bi-search"></i></span>
-      <input type="text" class="search form-control" placeholder="Filter">
+  <div data-index="0" data-categories="Vmlyb2xvZ3klMkNCaW9pbmZvcm1hdGljcyUyQ01hY2hpbmUlMjBMZWFybmluZyUyQ1B1YmxpYyUyMEhlYWx0aA==" data-listing-file-modified-sort="1797083148699" data-listing-reading-time-sort="2" data-listing-word-count-sort="241" class="pub-row">
+    <div class="pub-inner">
+      <div class="pub-text">
+        <a class="pub-title" href="./publications/conference/monkeypox.html">Identification of Potential Biomarkers for 2022 Mpox Virus Infection: A Transcriptomic Network Analysis and Machine Learning Approach</a>
+        <p class="pub-authors">J.P. Debnath, K. Hossen, M.S. Khandaker, S.B. Sayed, <strong>Preonath Chondrow Dev*</strong>, S. Sarker*, T. Hossain*</p>
+        <p class="pub-venue"><em>Scientific Reports</em> · 2025 · Journal Article</p>
+        <p class="pub-links">
+          <a href="./publications/conference/monkeypox.html">Details</a>
+          <a href="https://doi.org/10.1038/s41598-024-80519-7" target="_blank" rel="noopener">DOI</a>
+          
+          <a href="publications/conference/mpox.pdf" target="_blank" rel="noopener">PDF</a>
+        </p>
+      </div>
+      
+      <a class="pub-media" href="./publications/conference/monkeypox.html"><img src="./files/img/research/AI_for_Healthcare/MPOX/figure_01.png" alt="Identification of Potential Biomarkers for 2022 Mpox Virus Infection: A Transcriptomic Network Analysis and Machine Learning Approach" loading="lazy"></a>
+      
     </div>
+  </div>
+
+  <div data-index="1" data-categories="QmFjdGVyaW9waGFnZXMlMkNHZW5vbWljcyUyQ1R5cGhvaWQlMjBSZXNlYXJjaA==" data-listing-file-modified-sort="1797083148699" data-listing-reading-time-sort="1" data-listing-word-count-sort="98" class="pub-row alt">
+    <div class="pub-inner">
+      <div class="pub-text">
+        <a class="pub-title" href="./publications/conference/phage.html">Genome sequences of bacteriophages that infect Salmonella Typhi from Bangladesh</a>
+        <p class="pub-authors">Shuborno Islam, Rathindranath Kabiraj, Himadree Sarkar, <strong>Preonath Chondrow Dev</strong>, Afroza Akter Tanni, Deb Purna Keya, Apurba R Malaker, Arif Mohammad Tanmoy, Prof. Samir K Saha, Dr. Yogesh Hooda, Dr. Senjuti Saha (Corresponding Author)</p>
+        <p class="pub-venue"><em>Microbiology Resource Announcements</em> · 2024 · Journal Article (Genome Announcement)</p>
+        <p class="pub-links">
+          <a href="./publications/conference/phage.html">Details</a>
+          <a href="https://doi.org/10.1128/mra.00447-24" target="_blank" rel="noopener">DOI</a>
+          
+          <a href="publications/conference/phage.pdf" target="_blank" rel="noopener">PDF</a>
+        </p>
+      </div>
+      
+      <a class="pub-media" href="./publications/conference/phage.html"><img src="./files/img/research/Genomics/Phages_phylogenetic_tree_1.png" alt="Genome sequences of bacteriophages that infect Salmonella Typhi from Bangladesh" loading="lazy"></a>
+      
+    </div>
+  </div>
+
+  <div data-index="2" data-categories="UmVzZWFyY2glMkNNaWNyb2Jpb2xvZ3klMkNQdWJsaWMlMjBIZWFsdGg=" data-listing-file-modified-sort="1797083148700" data-listing-reading-time-sort="2" data-listing-word-count-sort="319" class="pub-row">
+    <div class="pub-inner">
+      <div class="pub-text">
+        <a class="pub-title" href="./publications/conference/core_genome.html">Exploration of Streptococcus core genome to reveal druggable targets and novel therapeutics against S. pneumoniae</a>
+        <p class="pub-authors">Zeshan Mahmud Chowdhury, Arittra Bhattacharjee, Ishtiaque Ahammad, Mohammad Uzzal Hossain, Abdullah All Jaber, Anisur Rahman, <strong>Preonath Chondrow Dev</strong>, Md. Salimullah, Chaman Ara Keya</p>
+        <p class="pub-venue"><em>PLOS ONE</em> · 2022 · Journal Article</p>
+        <p class="pub-links">
+          <a href="./publications/conference/core_genome.html">Details</a>
+          <a href="https://doi.org/10.1371/journal.pone.0272945" target="_blank" rel="noopener">DOI</a>
+          
+          <a href="publications/conference/core_genome.pdf" target="_blank" rel="noopener">PDF</a>
+        </p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div data-index="3" data-categories="UmVzZWFyY2glMkNFbmRvY3Jpbm9sb2d5JTJDUHVibGljJTIwSGVhbHRo" data-listing-file-modified-sort="1796892896481" data-listing-reading-time-sort="2" data-listing-word-count-sort="295" class="pub-row alt">
+    <div class="pub-inner">
+      <div class="pub-text">
+        <a class="pub-title" href="./publications/conference/type_2_diabetic.html">Prevalence of hyperlipidemia in controlled and uncontrolled type‑2 diabetic patients</a>
+        <p class="pub-authors">Mohammad Abul Hasnat, Farhan Rahman Niloy, Arafat Islam Ashik, Mahedi Hasan, <strong>Preonath Chondrow Dev</strong>, Sharmin Sultana Panna, Md. Waseque Mia, Zafrul Hasan</p>
+        <p class="pub-venue"><em>Journal of Advanced Biotechnology and Experimental Therapeutics</em> · 2022 · Journal Article</p>
+        <p class="pub-links">
+          <a href="./publications/conference/type_2_diabetic.html">Details</a>
+          <a href="https://doi.org/10.5455/jabet.2022.d112" target="_blank" rel="noopener">DOI</a>
+          
+          <a href="publications/conference/type_2_diabetic.pdf" target="_blank" rel="noopener">PDF</a>
+        </p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div data-index="4" data-categories="UmVzZWFyY2glMkNWaXJvbG9neSUyQ0Jpb2luZm9ybWF0aWNz" data-listing-file-modified-sort="1797083148699" data-listing-reading-time-sort="3" data-listing-word-count-sort="463" class="pub-row">
+    <div class="pub-inner">
+      <div class="pub-text">
+        <a class="pub-title" href="./publications/conference/virustaxo.html">VirusTaxo: Taxonomic classification of viruses from the genome sequence using k‑mer enrichment</a>
+        <p class="pub-authors">Rajan Saha Raju, Abdullah Al Nahid, <strong>Preonath Chondrow Dev</strong>, Rashedul Islam</p>
+        <p class="pub-venue"><em>Genomics</em> · 2022 · Journal Article</p>
+        <p class="pub-links">
+          <a href="./publications/conference/virustaxo.html">Details</a>
+          <a href="https://doi.org/10.1016/j.ygeno.2022.110414" target="_blank" rel="noopener">DOI</a>
+          
+          <a href="publications/conference/virustaxo.pdf" target="_blank" rel="noopener">PDF</a>
+        </p>
+      </div>
+      
+      <a class="pub-media" href="./publications/conference/virustaxo.html"><img src="./files/img/research/AI_for_Healthcare/VirusTaxo/virustaxo_1.png" alt="VirusTaxo: Taxonomic classification of viruses from the genome sequence using k‑mer enrichment" loading="lazy"></a>
+      
+    </div>
+  </div>
+
 </div>
-<ul class="pub-list list">
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+<div id="preprints-band" class="column-screen band">
+<h2 class="band-title anchored">
+Preprints
+</h2>
+</div>
+<div id="listing-preprints" class="column-screen quarto-listing quarto-listing-container-custom">
+<div class="pub-rows list">
 
-  <li data-index="0" data-categories="Vmlyb2xvZ3klMkNHZW5vbWljcyUyQ1B1YmxpYyUyMEhlYWx0aA==" data-listing-file-modified-sort="1796893411644" data-listing-reading-time-sort="2" data-listing-word-count-sort="302">
-    <span class="listing-title lead">Neuroinvasive Human Parvovirus 4 is associated with increased mortality in children: a multiyear retrospective observational study</span><br>
-    <span class="listing-author">Deb Purna Keya, Apurba R Malaker, N Kanon, Arif Mohammad Tanmoy, S Reaz, Preonath Chondrow Dev, H Rahman, L Tanvia, A Rahman, Afroza Akter Tanni, DC Das, AB Jui, MMZ Islam, R Mobarak, S Nahar, C Tato, ANU Ahmed, F Imam, JL DeRisi, Samir K Saha, Yogesh Hooda, Senjuti Saha</span><br>
-    <span class="listing-publication fst-italic ">medRxiv</span>
-    <span class="listing-year">(2026)</span><br>
-    <a href="./publications/conference/parv4.html" class="btn btn-primary">
-      Details
-    </a>
-    
-    <a href="https://doi.org/10.64898/2026.03.17.26348513" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
-      DOI
-    </a>
-    
-    
-    <a href="https://www.medrxiv.org/content/10.64898/2026.03.17.26348513v2" class="btn btn-light" target="_blank" rel="noopener noreferrer">
-      <i class="bi bi-file-earmark-text"></i> Preprint
-    </a>
-    
-    
-  </li>
+  <div data-index="0" data-categories="Vmlyb2xvZ3klMkNHZW5vbWljcyUyQ1B1YmxpYyUyMEhlYWx0aA==" data-listing-file-modified-sort="1797083148699" data-listing-reading-time-sort="2" data-listing-word-count-sort="302" class="pub-row">
+    <div class="pub-inner">
+      <div class="pub-text">
+        <a class="pub-title" href="./publications/conference/parv4.html">Neuroinvasive Human Parvovirus 4 is associated with increased mortality in children: a multiyear retrospective observational study</a>
+        <p class="pub-authors">Deb Purna Keya, Apurba R Malaker, N Kanon, Arif Mohammad Tanmoy, S Reaz, <strong>Preonath Chondrow Dev</strong>, H Rahman, L Tanvia, A Rahman, Afroza Akter Tanni, DC Das, AB Jui, MMZ Islam, R Mobarak, S Nahar, C Tato, ANU Ahmed, F Imam, JL DeRisi, Samir K Saha, Yogesh Hooda, Senjuti Saha</p>
+        <p class="pub-venue"><em>medRxiv</em> · 2026 · Preprint</p>
+        <p class="pub-links">
+          <a href="./publications/conference/parv4.html">Details</a>
+          <a href="https://doi.org/10.64898/2026.03.17.26348513" target="_blank" rel="noopener">DOI</a>
+          <a href="https://www.medrxiv.org/content/10.64898/2026.03.17.26348513v2" target="_blank" rel="noopener">Preprint</a>
+          
+        </p>
+      </div>
+      
+      <a class="pub-media" href="./publications/conference/parv4.html"><img src="./files/img/research/Genomics/PARV4_Phylogenetic_tree_1.png" alt="Neuroinvasive Human Parvovirus 4 is associated with increased mortality in children: a multiyear retrospective observational study" loading="lazy"></a>
+      
+    </div>
+  </div>
 
-  <li data-index="1" data-categories="Vmlyb2xvZ3klMkNCaW9pbmZvcm1hdGljcyUyQ01hY2hpbmUlMjBMZWFybmluZyUyQ1B1YmxpYyUyMEhlYWx0aA==" data-listing-file-modified-sort="1796892896562" data-listing-reading-time-sort="2" data-listing-word-count-sort="241">
-    <span class="listing-title lead">Identification of Potential Biomarkers for 2022 Mpox Virus Infection: A Transcriptomic Network Analysis and Machine Learning Approach</span><br>
-    <span class="listing-author">J.P. Debnath, K. Hossen, M.S. Khandaker, S.B. Sayed, Preonath Chondrow Dev*, S. Sarker*, T. Hossain*</span><br>
-    <span class="listing-publication fst-italic ">Scientific Reports</span>
-    <span class="listing-year">(2025)</span><br>
-    <a href="./publications/conference/monkeypox.html" class="btn btn-primary">
-      Details
-    </a>
-    
-    <a href="https://doi.org/10.1038/s41598-024-80519-7" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
-      DOI
-    </a>
-    
-    
-    
-    <a href="publications/conference/mpox.pdf" class="btn btn-light" target="_blank" rel="noopener noreferrer">
-      <i class="bi bi-file-earmark-zip"></i> Materials
-    </a>
-    
-  </li>
+  <div data-index="1" data-categories="UmVzZWFyY2glMkNCaW9pbmZvcm1hdGljcw==" data-listing-file-modified-sort="1797083148699" data-listing-reading-time-sort="2" data-listing-word-count-sort="324" class="pub-row alt">
+    <div class="pub-inner">
+      <div class="pub-text">
+        <a class="pub-title" href="./publications/conference/OmicML.html">omicML: An Integrative Bioinformatics and Machine Learning Framework for Transcriptomic Biomarker Identification</a>
+        <p class="pub-authors">Joy Prokash Debnath, Kabir Hossen, Md. Sayeam Khandaker, Shawon Majid, Md Mehrajul Islam, Siam Arefin, <strong>Preonath Chondrow Dev</strong>, Saifuddin Sarker, Tanvir Hossain</p>
+        <p class="pub-venue"><em>bioRxiv</em> · 2025 · Preprint</p>
+        <p class="pub-links">
+          <a href="./publications/conference/OmicML.html">Details</a>
+          <a href="https://doi.org/10.1101/2025.10.25.684517" target="_blank" rel="noopener">DOI</a>
+          
+          <a href="publications/conference/OmicML.pdf" target="_blank" rel="noopener">PDF</a>
+        </p>
+      </div>
+      
+      <a class="pub-media" href="./publications/conference/OmicML.html"><img src="./files/img/research/AI_for_Healthcare/omicml/3.png" alt="omicML: An Integrative Bioinformatics and Machine Learning Framework for Transcriptomic Biomarker Identification" loading="lazy"></a>
+      
+    </div>
+  </div>
 
-  <li data-index="2" data-categories="UmVzZWFyY2glMkNCaW9pbmZvcm1hdGljcw==" data-listing-file-modified-sort="1796892896536" data-listing-reading-time-sort="2" data-listing-word-count-sort="324">
-    <span class="listing-title lead">omicML: An Integrative Bioinformatics and Machine Learning Framework for Transcriptomic Biomarker Identification</span><br>
-    <span class="listing-author">Joy Prokash Debnath, Kabir Hossen, Md. Sayeam Khandaker, Shawon Majid, Md Mehrajul Islam, Siam Arefin, Preonath Chondrow Dev, Saifuddin Sarker, Tanvir Hossain</span><br>
-    <span class="listing-publication fst-italic ">bioRxiv</span>
-    <span class="listing-year">(2025)</span><br>
-    <a href="./publications/conference/OmicML.html" class="btn btn-primary">
-      Details
-    </a>
-    
-    <a href="https://doi.org/10.1101/2025.10.25.684517" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
-      DOI
-    </a>
-    
-    
-    
-    <a href="publications/conference/OmicML.pdf" class="btn btn-light" target="_blank" rel="noopener noreferrer">
-      <i class="bi bi-file-earmark-zip"></i> Materials
-    </a>
-    
-  </li>
-
-  <li data-index="3" data-categories="QmFjdGVyaW9waGFnZXMlMkNHZW5vbWljcyUyQ1R5cGhvaWQlMjBSZXNlYXJjaA==" data-listing-file-modified-sort="1796892896612" data-listing-reading-time-sort="1" data-listing-word-count-sort="98">
-    <span class="listing-title lead">Genome sequences of bacteriophages that infect Salmonella Typhi from Bangladesh</span><br>
-    <span class="listing-author">Shuborno Islam, Rathindranath Kabiraj, Himadree Sarkar, Preonath Chondrow Dev, Afroza Akter Tanni, Deb Purna Keya, Apurba R Malaker, Arif Mohammad Tanmoy, Prof. Samir K Saha, Dr. Yogesh Hooda, Dr. Senjuti Saha (Corresponding Author)</span><br>
-    <span class="listing-publication fst-italic ">Microbiology Resource Announcements</span>
-    <span class="listing-year">(2024)</span><br>
-    <a href="./publications/conference/phage.html" class="btn btn-primary">
-      Details
-    </a>
-    
-    <a href="https://doi.org/10.1128/mra.00447-24" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
-      DOI
-    </a>
-    
-    
-    
-    <a href="publications/conference/phage.pdf" class="btn btn-light" target="_blank" rel="noopener noreferrer">
-      <i class="bi bi-file-earmark-zip"></i> Materials
-    </a>
-    
-  </li>
-
-  <li data-index="4" data-categories="UmVzZWFyY2glMkNNaWNyb2Jpb2xvZ3klMkNQdWJsaWMlMjBIZWFsdGg=" data-listing-file-modified-sort="1796892896505" data-listing-reading-time-sort="2" data-listing-word-count-sort="319">
-    <span class="listing-title lead">Exploration of Streptococcus core genome to reveal druggable targets and novel therapeutics against S. pneumoniae</span><br>
-    <span class="listing-author">Zeshan Mahmud Chowdhury, Arittra Bhattacharjee, Ishtiaque Ahammad, Mohammad Uzzal Hossain, Abdullah All Jaber, Anisur Rahman, Preonath Chondrow Dev, Md. Salimullah, Chaman Ara Keya</span><br>
-    <span class="listing-publication fst-italic ">PLOS ONE</span>
-    <span class="listing-year">(2022)</span><br>
-    <a href="./publications/conference/core_genome.html" class="btn btn-primary">
-      Details
-    </a>
-    
-    <a href="https://doi.org/10.1371/journal.pone.0272945" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
-      DOI
-    </a>
-    
-    
-    
-    <a href="publications/conference/core_genome.pdf" class="btn btn-light" target="_blank" rel="noopener noreferrer">
-      <i class="bi bi-file-earmark-zip"></i> Materials
-    </a>
-    
-  </li>
-
-  <li data-index="5" data-categories="UmVzZWFyY2glMkNFbmRvY3Jpbm9sb2d5JTJDUHVibGljJTIwSGVhbHRo" data-listing-file-modified-sort="1796892896481" data-listing-reading-time-sort="2" data-listing-word-count-sort="295">
-    <span class="listing-title lead">Prevalence of hyperlipidemia in controlled and uncontrolled type‑2 diabetic patients</span><br>
-    <span class="listing-author">Mohammad Abul Hasnat, Farhan Rahman Niloy, Arafat Islam Ashik, Mahedi Hasan, Preonath Chondrow Dev, Sharmin Sultana Panna, Md. Waseque Mia, Zafrul Hasan</span><br>
-    <span class="listing-publication fst-italic ">Journal of Advanced Biotechnology and Experimental Therapeutics</span>
-    <span class="listing-year">(2022)</span><br>
-    <a href="./publications/conference/type_2_diabetic.html" class="btn btn-primary">
-      Details
-    </a>
-    
-    <a href="https://doi.org/10.5455/jabet.2022.d112" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
-      DOI
-    </a>
-    
-    
-    
-    <a href="publications/conference/type_2_diabetic.pdf" class="btn btn-light" target="_blank" rel="noopener noreferrer">
-      <i class="bi bi-file-earmark-zip"></i> Materials
-    </a>
-    
-  </li>
-
-  <li data-index="6" data-categories="UmVzZWFyY2glMkNWaXJvbG9neSUyQ0Jpb2luZm9ybWF0aWNz" data-listing-file-modified-sort="1796806535597" data-listing-reading-time-sort="3" data-listing-word-count-sort="463">
-    <span class="listing-title lead">VirusTaxo: Taxonomic classification of viruses from the genome sequence using k‑mer enrichment</span><br>
-    <span class="listing-author">Rajan Saha Raju, Abdullah Al Nahid, Preonath Chondrow Dev, Rashedul Islam</span><br>
-    <span class="listing-publication fst-italic ">Genomics</span>
-    <span class="listing-year">(2022)</span><br>
-    <a href="./publications/conference/virustaxo.html" class="btn btn-primary">
-      Details
-    </a>
-    
-    <a href="https://doi.org/10.1016/j.ygeno.2022.110414" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
-      DOI
-    </a>
-    
-    
-    
-    <a href="publications/conference/virustaxo.pdf" class="btn btn-light" target="_blank" rel="noopener noreferrer">
-      <i class="bi bi-file-earmark-zip"></i> Materials
-    </a>
-    
-  </li>
-
-</ul>
+</div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
 

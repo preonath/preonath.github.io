@@ -9,6 +9,7 @@ publication: "bioRxiv"
 # article_number: "110414"
 doi: "https://doi.org/10.1101/2025.10.25.684517"
 materials: "publications/conference/OmicML.pdf"
+image: "../../files/img/research/AI_for_Healthcare/omicml/3.png"
 toc: false
 categories:
   - Research

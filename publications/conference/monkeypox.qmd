@@ -23,6 +23,7 @@ categories:
   - Bioinformatics
   - Machine Learning
   - Public Health
+image: "../../files/img/research/AI_for_Healthcare/MPOX/figure_01.png"
 toc: false
 ---
 

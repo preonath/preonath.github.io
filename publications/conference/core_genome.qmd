@@ -1,5 +1,6 @@
 ---
 title: "Exploration of Streptococcus core genome to reveal druggable targets and novel therapeutics against S. pneumoniae"
+type: "Journal Article"
 author: "Zeshan Mahmud Chowdhury, Arittra Bhattacharjee, Ishtiaque Ahammad, Mohammad Uzzal Hossain, Abdullah All Jaber, Anisur Rahman, Preonath Chondrow Dev, Md. Salimullah, Chaman Ara Keya"
 year: "2022"
 publication: "PLOS ONE"

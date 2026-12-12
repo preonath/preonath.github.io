@@ -14,6 +14,7 @@ categories:
   - Bacteriophages
   - Genomics
   - Typhoid Research
+image: "../../files/img/research/Genomics/Phages_phylogenetic_tree_1.png"
 ---
 
 ## Abstract

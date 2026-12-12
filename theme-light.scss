@@ -364,3 +364,23 @@ body.has-banner .hero-banner, body.has-banner .photo-banner { min-height: 520px 
 @media (max-width: 575.98px) {
   body.has-banner .hero-banner, body.has-banner .photo-banner { min-height: 360px !important; }
 }
+
+// ---- Publications: banner + alternating rows (homepage style)
+.publications-banner { background-image: url("/files/img/front_page/HCA_1.jpeg"); background-position: center 40%; }
+.pub-row { padding: 2.2rem 1.5rem; }
+.pub-row.alt { background: $band-bg; }
+.pub-inner { max-width: 1100px; margin: 0 auto; display: flex; gap: 2rem; align-items: center; }
+.pub-text { flex: 1 1 auto; min-width: 0; }
+.pub-title { display: block; font-family: $serif; font-style: italic; font-weight: 700; font-size: 1.3rem; line-height: 1.35; color: $brown-text !important; text-decoration: none; margin-bottom: .5rem; }
+.pub-title:hover { text-decoration: underline; }
+.pub-authors { font-size: .9rem; margin-bottom: .3rem; }
+.pub-venue { font-size: .9rem; color: $text-muted; margin-bottom: .6rem; }
+.pub-links { margin: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.pub-links a { font-family: $serif; font-style: italic; font-size: .85rem; padding: .25rem .9rem; border: 1px solid $brown-text; border-radius: 999px; color: $brown-text !important; text-decoration: none; }
+.pub-links a:hover { background: $brown-text; color: #fff !important; }
+.pub-media { flex: 0 0 300px; }
+.pub-media img { width: 100%; max-height: 220px; object-fit: contain; background: #fff; border: 1px solid $border-color; padding: .25rem; }
+@media (max-width: 767.98px) {
+  .pub-inner { flex-direction: column; align-items: flex-start; }
+  .pub-media { flex: none; width: 100%; }
+}

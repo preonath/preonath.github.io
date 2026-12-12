@@ -6,6 +6,7 @@ year: "2026"
 publication: "medRxiv"
 doi: "https://doi.org/10.64898/2026.03.17.26348513"
 preprint: "https://www.medrxiv.org/content/10.64898/2026.03.17.26348513v2"
+image: "../../files/img/research/Genomics/PARV4_Phylogenetic_tree_1.png"
 toc: false
 categories:
   - Virology

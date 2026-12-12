@@ -1,0 +1,26 @@
+```{=html}
+<div class="pub-rows list">
+<% for (let i = 0; i < items.length; i++) { const item = items[i];
+     let au = Array.isArray(item.author) ? item.author.join(", ") : (item.author || "");
+     au = au.replace(/Preonath Chondrow Dev\*?/g, m => "<strong>" + m + "</strong>"); %>
+  <div <%= metadataAttrs(item) %> class="pub-row<%= i % 2 ? ' alt' : '' %>">
+    <div class="pub-inner">
+      <div class="pub-text">
+        <a class="pub-title" href="<%- item.path %>"><%= item.title %></a>
+        <p class="pub-authors"><%= au %></p>
+        <p class="pub-venue"><em><%= item.publication %></em> · <%= item.year %><% if (item.type) { %> · <%= item.type %><% } %></p>
+        <p class="pub-links">
+          <a href="<%- item.path %>">Details</a>
+          <% if (item.doi) { %><a href="<%- item.doi %>" target="_blank" rel="noopener">DOI</a><% } %>
+          <% if (item.preprint) { %><a href="<%- item.preprint %>" target="_blank" rel="noopener">Preprint</a><% } %>
+          <% if (item.materials) { %><a href="<%- item.materials %>" target="_blank" rel="noopener">PDF</a><% } %>
+        </p>
+      </div>
+      <% if (item.image) { %>
+      <a class="pub-media" href="<%- item.path %>"><img src="<%- item.image %>" alt="<%= item.title %>" loading="lazy"></a>
+      <% } %>
+    </div>
+  </div>
+<% } %>
+</div>
+```

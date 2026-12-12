@@ -9,6 +9,7 @@ issue: "4"
 article_number: "110414"
 doi: "https://doi.org/10.1016/j.ygeno.2022.110414"
 materials: "publications/conference/virustaxo.pdf"
+image: "../../files/img/research/AI_for_Healthcare/VirusTaxo/virustaxo_1.png"
 toc: false
 categories:
   - Research

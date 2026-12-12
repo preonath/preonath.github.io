@@ -1,21 +1,48 @@
 ---
-title: "Publications"
+pagetitle: "Publications | Preonath Chondrow Dev"
+page-layout: full
+title-block-style: none
 toc: false
 listing:
-  - id: articles
+  - id: journal
     contents: "publications/*/**.qmd"
-    template: ./ejs/article.ejs
-    categories: true
-    sort:
-      - "year desc"
-      - "title"
-    sort-ui: [title,author,publication,year]
-    filter-ui: [title,author,publication,year]
-    page-size: 10
-    field-display-names: 
-      publication: "Publication"
-      year: "Year"
+    template: ./ejs/pub-rows.ejs
+    exclude:
+      type: "Preprint"
+    sort: ["year desc", "title"]
+    page-size: 50
+  - id: preprints
+    contents: "publications/*/**.qmd"
+    template: ./ejs/pub-rows.ejs
+    include:
+      type: "Preprint"
+    sort: ["year desc", "title"]
+    page-size: 50
 ---
 
-:::{#articles}
+::: {.column-screen .photo-banner .publications-banner .page-top-banner}
+```{=html}
+<div class="photo-banner-inner">
+  <div class="photo-banner-title" role="heading" aria-level="1">Publications</div>
+  <div class="hero-bar"></div>
+</div>
+```
+:::
+
+```{=html}
+<nav class="jump-links"><a href="#journal-articles">Journal Articles</a><a href="#preprints-band">Preprints</a></nav>
+```
+
+::: {.column-screen .band #journal-articles}
+<h2 class="band-title">Journal Articles</h2>
+:::
+
+::: {#journal .column-screen}
+:::
+
+::: {.column-screen .band #preprints-band}
+<h2 class="band-title">Preprints</h2>
+:::
+
+::: {#preprints .column-screen}
 :::
