@@ -110,6 +110,7 @@ format:
             window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
           })();
         </script>
+        <script src="/files/js/cover-slides.js"></script>
     page-layout: full
     toc: false
     code-link: true

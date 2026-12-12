@@ -413,3 +413,33 @@ body.has-banner .hero-banner, body.has-banner .photo-banner { min-height: 520px 
 .skill-section h3 strong, .skill-section h4 strong { font-weight: 700; }
 .skill-grid ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .45rem; }
 .skill-grid li { border: 1px solid $brown-text; border-radius: 999px; padding: .2rem .8rem; font-size: .88rem; }
+
+// ---- Moving covers: slow zoom-and-pan ("Ken Burns") on every page banner
+.hero-banner, .photo-banner { overflow: hidden; isolation: isolate; }
+.hero-banner::after, .photo-banner::after {
+  content: ""; position: absolute; inset: 0; z-index: -2;
+  background: inherit;
+  transform-origin: center center;
+  animation: cover-drift 22s ease-in-out infinite alternate;
+  will-change: transform;
+}
+.hero-banner::before, .photo-banner::before { z-index: -1; }
+@keyframes cover-drift {
+  0%   { transform: scale(1.02) translate(0, 0); }
+  50%  { transform: scale(1.10) translate(-1.5%, -1%); }
+  100% { transform: scale(1.16) translate(1.5%, 1%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-banner::after, .photo-banner::after { animation: none; }
+}
+
+// ---- Cover slideshow (files/js/cover-slides.js): 4-5 photos cross-fade, each slowly drifting
+.cover-slides { position: absolute; inset: 0; z-index: -2; overflow: hidden; background: #000; }
+.cover-slide {
+  position: absolute; inset: 0; background: #000 center / cover no-repeat;
+  opacity: 0; transition: opacity 1.8s ease-in-out;
+  animation: cover-drift 22s ease-in-out infinite alternate; will-change: transform, opacity;
+}
+.cover-slide.on { opacity: 1; }
+.has-slides::after { display: none !important; }
+@media (prefers-reduced-motion: reduce) { .cover-slide { animation: none; transition: none; } }
