@@ -31,11 +31,13 @@ aliases:
 
 ## Hi!
 
-Since ancient times, people have wondered where feelings live. Is love born in the beating heart, or in the quiet electrical signals of the brain? Growing up on the bank of a river in northern Bangladesh, I carried this question up to the night sky, wondering how the universe above me and the life inside me were connected.
+I grew up beside a river in northern Bangladesh, fascinated by the night sky and quite convinced that I would grow up to be a physicist. Einstein’s ideas about space and time occupied much of my imagination, although I understood very little of either.
 
-That curiosity carried me to Sylhet, where I studied Biochemistry and Molecular Biology at Shahjalal University of Science and Technology (SUST). There, I found a second sky inside me: my body holds more cells than the Milky Way has stars. When COVID-19 took lives across the world, I fought back the only way I knew, by helping develop VirusTaxo, a tool that identifies viruses from their genome sequences.
+I came to Sylhet hoping to study physics and somehow found myself studying Biochemistry and Molecular Biology at Shahjalal University of Science and Technology (SUST). Lying on a hill on campus beneath thousands of stars, I would often marvel at the thought that my own body housed more cells than the Milky Way had stars. I had discovered a second sky within myself. Meanwhile, my frequent wanderings into the classrooms of Computer Science and Engineering eventually made a bioinformatician out of me. As for my earthly wanderings, I have my bicycle, and for the celestial ones, a telescope that often keeps me awake long past midnight.
 
-Today I lead single-cell genomics as a Research Officer at the [Child Health Research Foundation (CHRF)](https://chrfbd.org/). With collaborators from Harvard and MIT, our atlas of the nasal and oral mucosa revealed a shared epithelial cell state associated with RSV, now under review at *Cell*. Single-cell sequencing has shown me which cells are present. Now I want to see where they live and which neighbours they talk to. That is why I am seeking a PhD in spatial biology: to ask my childhood questions again, one cell at a time.
+Today, as a Research Officer at the [Child Health Research Foundation](https://chrfbd.org/), I study life one cell at a time, from the nasal lining of children to the developing immune systems of preterm babies.
+
+I find myself thinking about space and time again, only this time in micrometres and weeks of embryonic development. As a prospective PhD student, I hope to lose myself in the three-dimensional world of spatial transcriptomics, somewhere between the first neuronal signals and the beginnings of a heartbeat.
 
 </div>
 :::
