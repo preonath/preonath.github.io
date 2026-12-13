@@ -485,3 +485,6 @@ body.has-banner .hero-banner, body.has-banner .photo-banner { min-height: min(68
 @keyframes cover-zoomout-b { from { transform: scale(1.10) translate(1.5%, 1%); } to { transform: none; } }
 @keyframes cover-zoomout-c { from { transform: scale(1.10) translate(0, 1.5%); } to { transform: none; } }
 @media (prefers-reduced-motion: reduce) { .cover-slide.on .cs-fg { animation: none; } }
+
+// Long bio: keep the photo + CV button in view while reading (desktop only)
+@media (min-width: 768px) { .intro-photo { position: sticky; top: 90px; } }

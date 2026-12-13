@@ -20,7 +20,7 @@ aliases:
 ```
 :::
 
-::: {.intro-row}
+::: {.intro-row .column-page}
 <div class="intro-photo">
   <img src="files/profiles/preonath_profile.jpg" alt="Preonath Chondrow Dev">
   <a class="cv-button" href="https://drive.google.com/file/d/1m7ppyG8gMTXb38LNC15Oz4xCl_xi5L7t/view" target="_blank" rel="noopener">Curriculum Vitae</a>
@@ -30,7 +30,15 @@ aliases:
 
 ## Hi!
 
-I am a **Bioinformatician** at the [Child Health Research Foundation](https://chrfbd.org/) specializing in genomics and single-cell genomics. I also work to develop deep learning models using pediatric X-Ray samples to advance child health through computational analysis. By combining my expertise in biochemistry, molecular biology, and computer science, I aim to better understand disease genomics.
+Since ancient times, people have wondered where feelings live. Is love born in the beating heart, or in the quiet electrical signals of the brain? Growing up on the bank of a river in northern Bangladesh, I carried this question everywhere, and at night I took it up to the sky. Looking at the stars, I felt that the universe above me and the life inside me were part of the same mystery, and I wanted to understand both.
+
+Life rarely moves in a straight line. My curiosity carried me to Sylhet, a city of rain and hills, where I began studying Biochemistry and Molecular Biology at Shahjalal University of Science and Technology (SUST). There, I found a second sky inside me: my body holds more cells than the Milky Way has stars, each one running its own quiet chemistry. My hunger to learn did not stop at the walls of my department. Driven by nothing but passion, I sat in on Computer Science classes with no degree to gain. I also served on the executive committee of the astronomy society, and in 2017 my team was named an "Accomplished Competitor" in the University Physics Competition. I continued at SUST for my Master of Science. As COVID-19 took lives across the world, I wanted to fight back in the only way I knew. Alongside my thesis at the National Institute of Biotechnology (NIB), I helped develop VirusTaxo, a tool that accurately identifies viruses from their genome sequences.
+
+All of these threads came together at the [Child Health Research Foundation (CHRF)](https://chrfbd.org/), where I joined as a bioinformatician and now lead single-cell genomics as a Research Officer. Working with collaborators from Harvard and MIT, our atlas of the nasal and oral mucosa revealed a shared epithelial cell state associated with RSV, and the study is now under review at *Cell*. The pandemic taught me that joy can cover grief but never erase it, and the body, too, remembers what it has survived. In infant blood cells (PBMCs), I study how babies respond to the pneumococcal vaccine, a glimpse of an immune system still learning to remember.
+
+Single-cell sequencing has shown me which cells are present. Now I want to see where they live and which neighbours they talk to. That is why I am seeking a PhD in spatial biology: to ask my childhood questions once again, this time at the scale of cells. Einstein's ideas of space and time have always fascinated me, and I find their echo in the embryo, where a cell's place and timing decide what it becomes.
+
+Outside the lab, the night sky is still my favourite place. From the hills of Sylhet I watched thousands of stars on clear nights, and a bicycle and a telescope took me further still. Even now, I stay up past midnight to talk with the stars. They have kept my questions alive since childhood, and I hope to spend my life answering a few of them, one cell at a time.
 
 </div>
 :::
