@@ -1,6 +1,7 @@
 ---
-pagetitle: "Home | Preonath Chondrow Dev"
-description: "Preonath Chondrow Dev, Research Officer and Bioinformatician at the Child Health Research Foundation, Dhaka."
+pagetitle: "Preonath Chondrow Dev"
+description: "Preonath Chondrow Dev (Preonath), Research Officer at the Child Health Research Foundation, Bangladesh: single-cell and spatial transcriptomics, pathogen genomics."
+description-meta: "Preonath Chondrow Dev (Preonath), Research Officer at the Child Health Research Foundation, Bangladesh: single-cell and spatial transcriptomics, pathogen genomics."
 page-layout: full
 image: files/profiles/preonath_profile.jpg
 title-block-style: none
@@ -66,4 +67,17 @@ Today I lead single-cell genomics as a Research Officer at the [Child Health Res
   <span>How CHRF is redefining single-cell genomics in Bangladesh</span>
 </a>
 </div>
+```
+
+```{=html}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person",
+ "name":"Preonath Chondrow Dev","alternateName":["Preonath","Preonath Dev","Preonath Shuvo"],
+ "url":"https://preonath.github.io/","image":"https://preonath.github.io/files/profiles/preonath_profile.jpg",
+ "jobTitle":"Research Officer",
+ "worksFor":{"@type":"Organization","name":"Child Health Research Foundation","url":"https://chrfbd.org/"},
+ "alumniOf":{"@type":"CollegeOrUniversity","name":"Shahjalal University of Science and Technology"},
+ "knowsAbout":["Single-cell RNA sequencing","Spatial transcriptomics","Bioinformatics","Pathogen genomics"],
+ "sameAs":["https://orcid.org/0000-0001-9323-4997","https://github.com/preonath","https://www.linkedin.com/in/preonath-shuvo-26aa1416b/","https://twitter.com/PreonathShuvo","https://www.youtube.com/@preonath"]}
+</script>
 ```
