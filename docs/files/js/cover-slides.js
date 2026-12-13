@@ -12,11 +12,13 @@
       [I + "covers/bkk_group_talk.jpg", "center 40%"]
     ],
     "academics-banner": [
-      [I + "academics/sust_main_entrance.jpg", "center 60%"],
+      [I + "covers/sust_main_gate_wide.jpg", "center 55%"],
+      [I + "covers/sust_shaheed_minar.jpg", "center 55%"],
+      [I + "covers/sust_chetona71.jpg", "center 35%"],
+      [I + "covers/sust_1km_road.jpg", "center 60%"],
+      [I + "covers/sust_central_auditorium.jpg", "center 45%"],
       [I + "cam_sust/cam_sust_1.jpg", "center 40%"],
-      [I + "shikhon/shikhon_1.jpg", "center 45%"],
-      [I + "sust_science_arena/74664538_3151679878237170_4013333508578607104_n.jpg", "center 45%"],
-      [I + "shikhon/shikhon_2.jpg", "center 40%"]
+      [I + "shikhon/shikhon_1.jpg", "center 45%"]
     ],
     "experience-banner": [
       [I + "covers/bkk_computer_you.jpg", "center 40%"],
@@ -85,15 +87,16 @@
     wrap.className = "cover-slides";
     wrap.setAttribute("aria-hidden", "true");
     list.forEach(function (s, i) {
-      // whole photo, never cropped (fg), over a blurred copy of itself that fills the sides (bg)
+      // photo fills the whole cover (no zoom animation); s[1] keeps the subject in frame.
+      // Spatial maps ("contain") sit whole on black.
       var d = document.createElement("div");
       d.className = "cover-slide" + (i === 0 ? " on" : "");
-      var bg = document.createElement("div"), fg = document.createElement("div");
-      bg.className = "cs-bg"; fg.className = "cs-fg";
-      if (s[2] === "contain") bg.style.display = "none"; // brain map already sits on black
-      bg.style.animationDelay = (-i * 4) + "s";
-      d.appendChild(bg); d.appendChild(fg);
-      d._layers = [bg, fg];
+      var fg = document.createElement("div");
+      fg.className = "cs-fg";
+      fg.style.backgroundSize = s[2] || "cover";
+      fg.style.backgroundPosition = s[1] || "center";
+      d.appendChild(fg);
+      d._layers = [fg];
       d._src = s[0];
       wrap.appendChild(d); slides.push(d);
     });

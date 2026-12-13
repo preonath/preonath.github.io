@@ -473,3 +473,6 @@ body.has-banner .hero-banner, body.has-banner .photo-banner { min-height: min(68
 }
 @keyframes cover-bg-drift { from { background-position: 40% 50%; } to { background-position: 60% 50%; } }
 @media (prefers-reduced-motion: reduce) { .cs-bg { animation: none; } }
+
+// Covers fill the full width again (user preference); no zoom, only cross-fade
+.cs-bg { display: none !important; }

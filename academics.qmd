@@ -5,7 +5,7 @@ title-block-style: none
 comments: false
 ---
 
-::: {.column-screen .photo-banner .academics-banner .page-top-banner title="Photo: SUST main entrance, by Rocky Masum, Wikimedia Commons, CC BY-SA 4.0"}
+::: {.column-screen .photo-banner .academics-banner .page-top-banner title="Photos: Rocky Masum, Russell Khan Akteruzzaman, Shahriar Kabir Pavel (Wikimedia Commons, CC BY-SA 4.0)"}
 ```{=html}
 <div class="photo-banner-inner">
   <div class="photo-banner-title" role="heading" aria-level="1">Academics</div>
