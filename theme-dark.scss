@@ -476,3 +476,12 @@ body.has-banner .hero-banner, body.has-banner .photo-banner { min-height: min(68
 
 // Covers fill the full width again (user preference); no zoom, only cross-fade
 .cs-bg { display: none !important; }
+
+// Moving covers: each photo slowly ZOOMS OUT to the full picture while drifting, then cross-fades
+.cover-slide.on .cs-fg { animation: cover-zoomout-a 8s ease-out forwards; }
+.cover-slide:nth-child(2n).on .cs-fg { animation-name: cover-zoomout-b; }
+.cover-slide:nth-child(3n).on .cs-fg { animation-name: cover-zoomout-c; }
+@keyframes cover-zoomout-a { from { transform: scale(1.10) translate(-1.5%, -1%); } to { transform: none; } }
+@keyframes cover-zoomout-b { from { transform: scale(1.10) translate(1.5%, 1%); } to { transform: none; } }
+@keyframes cover-zoomout-c { from { transform: scale(1.10) translate(0, 1.5%); } to { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .cover-slide.on .cs-fg { animation: none; } }
