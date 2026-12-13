@@ -5,7 +5,8 @@
   var SLIDES = {
     "hero-banner": [
       [I + "front_page/brain_spatial_cover.jpg", "center", "contain"],
-      [I + "covers/bkk_computer_you.jpg", "center 40%"],
+      [I + "covers/embryo_heart_spatial.jpg", "center", "contain"],
+      [I + "covers/mouse_heart_spatial.jpg", "center", "contain"],
       [I + "front_page/HCA_1.jpeg", "center 40%"],
       [I + "conferences/paratyphi_a_b/cat_15.jpeg", "center 50%"],
       [I + "covers/bkk_group_talk.jpg", "center 40%"]
